@@ -10,7 +10,7 @@ Recall repairs in the United States are free of charge at any franchised dealer 
 
 - `/recall/{nhtsa-campaign-number}/` — one recall, e.g. https://carrecalltracker.com/recall/24v744000/ (campaign number in lower case, 9 characters)
 - `/{make}/` and `/{make}/{model}/` — all recalls for a make or model, with a model-year comparison table and FAQ, e.g. https://carrecalltracker.com/honda/cr-v/
-- `/used/{make}/{model}/{year}/` — what to check before buying that model year used: recalls, complaint counts by problem area, inspection points (1447 pages)
+- `/used/{make}/{model}/{year}/` — what to check before buying that model year used: recalls, complaint counts by problem area, inspection points (1449 pages)
 - `/guides/{make}-{component}-recalls/` — problem guides that pull together every recall a make has had in one area, e.g. air bags or fuel system (320 guides)
 
 ## Key pages
@@ -33,10 +33,10 @@ Recall repairs in the United States are free of charge at any franchised dealer 
 - [Ford Expedition](https://carrecalltracker.com/ford/expedition/): 46 recalls
 - [Lincoln Navigator](https://carrecalltracker.com/lincoln/navigator/): 44 recalls
 - [RAM 3500](https://carrecalltracker.com/ram/3500/): 43 recalls
+- [Ford Escape](https://carrecalltracker.com/ford/escape/): 42 recalls
 - [BMW X5](https://carrecalltracker.com/bmw/x5/): 42 recalls
 - [Mercedes-Benz Sprinter 4500](https://carrecalltracker.com/mercedes-benz/sprinter-4500/): 41 recalls
 - [Ford F-450 SD](https://carrecalltracker.com/ford/f-450-sd/): 41 recalls
-- [Ford Escape](https://carrecalltracker.com/ford/escape/): 41 recalls
 
 ## Feeds and machine-readable files
 
