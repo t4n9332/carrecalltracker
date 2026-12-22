@@ -59,7 +59,7 @@ ol.rank li{counter-increment:r;padding:6px 0;border-bottom:1px solid var(--line)
 ol.steps li{margin:8px 0}
 .btn{font:inherit;padding:7px 14px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--acc);cursor:pointer}
 @media print{header.top nav,footer,.noprint,.crumb,details>summary{display:none}details>*{display:block}body{font-size:12pt}a{color:inherit;text-decoration:none}.verdict,.card,.action,.contact{break-inside:avoid}}
-@media(max-width:560px){nav{font-size:.93rem;white-space:nowrap}nav a{margin:0 9px 0 0}}
+@media(max-width:560px){nav{font-size:.93rem;text-wrap:balance}nav a{margin:0 9px 0 0;white-space:nowrap;display:inline-block}}
 
 .save{font:inherit;padding:6px 14px;border:1px solid var(--acc);border-radius:999px;background:var(--bg);color:var(--acc);cursor:pointer}.save[aria-pressed=true]{background:var(--acc);color:var(--bg)}
 #garage-list li{display:flex;flex-wrap:wrap;gap:8px;align-items:center}#garage-list .new{background:var(--red-bg);color:var(--red);border-radius:999px;padding:1px 8px;font-size:.8rem;font-weight:600}#garage-list button{margin-left:auto;font:inherit;font-size:.8rem;border:0;background:none;color:var(--mut);cursor:pointer;text-decoration:underline}
@@ -103,7 +103,13 @@ footer{margin-top:56px;padding-block:24px 32px;line-height:1.7}footer a{color:va
 .bars{display:flex;align-items:flex-end;gap:6px;padding:8px 4px 0;margin:10px 0 4px;max-width:520px}
 .bars>div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;min-width:0}
 .bar{display:block;flex:none;width:100%;max-width:44px;background:var(--acc);border-radius:5px 5px 0 0;opacity:.85}.bar-n{font-size:.75rem;color:var(--mut);font-variant-numeric:tabular-nums}.bar-y{font-size:.75rem;color:var(--mut);margin-top:4px}
-@media(max-width:560px){.hero{padding:6px 16px 16px}.hero h1{font-size:1.75rem}h1{font-size:1.55rem}body>header.top{position:static}nav a{padding:4px 6px;margin:0}}
+@media(max-width:560px){.hero{padding:6px 16px 16px}.hero h1{font-size:1.75rem}h1{font-size:1.55rem}body>header.top{position:static}nav a{padding:6px 7px;margin:0}}
 @media print{body>header.top{position:static}.card,.hero,ul.grid li{box-shadow:none}.bars{display:none}}
 table.facts th{width:38%;text-transform:none;font-size:.9rem;background:var(--soft);border-right:1px solid var(--line)}table.facts{max-width:640px}
 .tablewrap{overflow-x:auto;margin:10px 0}
+
+/* ---- 12-22 접근성·모바일 보완 ---- */
+.skip{position:absolute;left:-999px;top:0;z-index:20;background:var(--bg);color:var(--acc);padding:8px 14px;border-radius:0 0 8px 0;font-weight:600}.skip:focus{left:0}
+main{overflow-wrap:break-word}dl.notice dd{overflow-wrap:anywhere}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+@media print{.skip{display:none}}
