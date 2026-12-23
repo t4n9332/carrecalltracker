@@ -306,8 +306,8 @@
 <url><loc>https://carrecalltracker.com/hyundai/kona-electric/</loc><lastmod>2026-11-03</lastmod></url>
 <url><loc>https://carrecalltracker.com/hyundai/kona-n/</loc><lastmod>2024-07-12</lastmod></url>
 <url><loc>https://carrecalltracker.com/hyundai/nexo/</loc><lastmod>2024-10-11</lastmod></url>
-<url><loc>https://carrecalltracker.com/hyundai/palisade/</loc><lastmod>2026-03-20</lastmod></url>
-<url><loc>https://carrecalltracker.com/hyundai/palisade-hybrid/</loc><lastmod>2026-03-20</lastmod></url>
+<url><loc>https://carrecalltracker.com/hyundai/palisade/</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://carrecalltracker.com/hyundai/palisade-hybrid/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://carrecalltracker.com/hyundai/santa-cruz/</loc><lastmod>2026-05-19</lastmod></url>
 <url><loc>https://carrecalltracker.com/hyundai/santa-fe/</loc><lastmod>2026-04-06</lastmod></url>
 <url><loc>https://carrecalltracker.com/hyundai/santa-fe-hybrid/</loc><lastmod>2026-04-06</lastmod></url>
@@ -3005,6 +3005,7 @@
 <url><loc>https://carrecalltracker.com/recall/26v777000/</loc><lastmod>2026-11-24</lastmod></url>
 <url><loc>https://carrecalltracker.com/recall/26v805000/</loc><lastmod>2026-12-10</lastmod></url>
 <url><loc>https://carrecalltracker.com/recall/26v821000/</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://carrecalltracker.com/recall/26v825000/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://carrecalltracker.com/guides/acura-back-over-prevention-recalls/</loc><lastmod>2026-05-14</lastmod></url>
 <url><loc>https://carrecalltracker.com/guides/acura-fuel-system-gasoline-recalls/</loc><lastmod>2025-01-23</lastmod></url>
 <url><loc>https://carrecalltracker.com/guides/acura-seats-recalls/</loc><lastmod>2026-01-29</lastmod></url>
@@ -3144,7 +3145,7 @@
 <url><loc>https://carrecalltracker.com/guides/hyundai-seats-recalls/</loc><lastmod>2026-09-11</lastmod></url>
 <url><loc>https://carrecalltracker.com/guides/hyundai-service-brakes-hydraulic-recalls/</loc><lastmod>2025-04-11</lastmod></url>
 <url><loc>https://carrecalltracker.com/guides/hyundai-steering-recalls/</loc><lastmod>2026-02-06</lastmod></url>
-<url><loc>https://carrecalltracker.com/guides/hyundai-suspension-recalls/</loc><lastmod>2026-10-20</lastmod></url>
+<url><loc>https://carrecalltracker.com/guides/hyundai-suspension-recalls/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://carrecalltracker.com/guides/hyundai-trailer-hitches-recalls/</loc><lastmod>2025-12-19</lastmod></url>
 <url><loc>https://carrecalltracker.com/guides/infiniti-air-bags-recalls/</loc><lastmod>2024-02-27</lastmod></url>
 <url><loc>https://carrecalltracker.com/guides/infiniti-back-over-prevention-recalls/</loc><lastmod>2025-11-26</lastmod></url>
@@ -3747,6 +3748,13 @@
 <url><loc>https://carrecalltracker.com/contact/</loc></url>
 <url><loc>https://carrecalltracker.com/recall-help/</loc></url>
 <url><loc>https://carrecalltracker.com/articles/</loc></url>
+<url><loc>https://carrecalltracker.com/articles/air-bag-inflator-recalls/</loc><lastmod>2026-12-23</lastmod></url>
+<url><loc>https://carrecalltracker.com/articles/ev-battery-recalls/</loc><lastmod>2026-12-23</lastmod></url>
+<url><loc>https://carrecalltracker.com/articles/recall-repair-did-not-fix/</loc><lastmod>2026-12-23</lastmod></url>
+<url><loc>https://carrecalltracker.com/articles/tire-recalls/</loc><lastmod>2026-12-23</lastmod></url>
+<url><loc>https://carrecalltracker.com/articles/car-seat-recalls/</loc><lastmod>2026-12-23</lastmod></url>
+<url><loc>https://carrecalltracker.com/articles/rental-car-open-recalls/</loc><lastmod>2026-12-23</lastmod></url>
+<url><loc>https://carrecalltracker.com/articles/leased-car-recalls/</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://carrecalltracker.com/articles/recall-data/</loc><lastmod>2026-10-10</lastmod></url>
 <url><loc>https://carrecalltracker.com/articles/how-a-car-recall-happens/</loc><lastmod>2026-10-10</lastmod></url>
 <url><loc>https://carrecalltracker.com/articles/recall-parts-not-available/</loc><lastmod>2026-10-10</lastmod></url>
