@@ -23,16 +23,21 @@
 <link rel="apple-touch-icon" href="/static/icon-180.png">
 <link rel="manifest" href="/static/site.webmanifest">
 <meta name="theme-color" content="#0b5cad">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3358414473818222" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="/static/style.css">
+<meta name="google-adsense-account" content="ca-pub-3358414473818222">
+
+
+<link rel="stylesheet" href="/static/style.css?v=20261231">
 <link rel="alternate" type="application/rss+xml" title="Car Recall Tracker — new recalls" href="/feed.xml">
-<script src="/static/app.js" defer></script>
+<script src="/static/app.js?v=20261231" defer></script>
+<script src="/static/alerts.js?v=20261231" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How many recalls does the Lincoln Nautilus have?","acceptedAnswer":{"@type":"Answer","text":"NHTSA lists 25 safety recalls covering the 2019\u20132026 Lincoln Nautilus. 16 of them are rated high or critical on this site. The most recent is \"Lincoln Nautilus Tire and Weight Labels May Be Missing\" (NHTSA campaign 26V778000), reported Nov 24, 2026."}},{"@type":"Question","name":"Which Lincoln Nautilus model year has the most recalls?","acceptedAnswer":{"@type":"Answer","text":"The 2019 Lincoln Nautilus has the most, with 9 recalls. The 2026 model year has the fewest of the years we cover, with 1. Newer model years have had less time to collect recalls, so a low count on a recent year is not a guarantee."}},{"@type":"Question","name":"Is there a do-not-drive or park-outside recall on the Lincoln Nautilus?","acceptedAnswer":{"@type":"Answer","text":"No. None of the 25 Lincoln Nautilus recalls on file carries a do-not-drive or park-outside advisory from NHTSA."}},{"@type":"Question","name":"How do I check whether my Lincoln Nautilus has an open recall?","acceptedAnswer":{"@type":"Answer","text":"Enter your 17-character VIN at nhtsa.gov/recalls. A recall often applies to only some vehicles of a model year, and the VIN lookup shows the ones still unrepaired on your car. Recall repairs are free at any franchised Lincoln dealer, including for second owners."}}]}</script>
+<link rel="stylesheet" href="/static/compare.css">
+<script src="/static/compare.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><a class="brand" href="/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M16 5 7 8.5v7c0 5.6 3.8 10.4 9 12 5.2-1.6 9-6.400 9-12v-7z" fill="var(--bg)"/><path d="m11.5 16 3.2 3.2 5.8-6.400" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"/></svg>Car Recall Tracker</a>
-<nav aria-label="Main"><a href="/#makes">Makes</a> <a href="/guides/">Guides</a> <a href="/articles/">Articles</a> <a href="/latest/">Latest</a> <a href="/do-not-drive/">Do not drive</a> <a href="/recall-help/">Help</a></nav></header>
+<nav aria-label="Main"><a href="/#makes">Makes</a> <a href="/used/">Used cars</a> <a href="/guides/">Guides</a> <a href="/articles/">Articles</a> <a href="/latest/">Latest</a> <a href="/do-not-drive/">Do not drive</a> <a href="/recall-help/">Help</a></nav></header>
 <main id="main">
 
 <p class="crumb"><a href="/">Home</a> › <a href="/lincoln/">Lincoln</a> › Nautilus</p>
@@ -40,10 +45,11 @@
 <p class="lead">25 recalls covering model years 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026. To check whether <em>your</em> vehicle is affected, look up your 17-character VIN at <a href="https://www.nhtsa.gov/recalls" rel="nofollow">nhtsa.gov/recalls</a> — a recall may apply only to some vehicles of a given year.</p>
 <p><button type="button" class="save" id="garage-save" data-mk="LINCOLN" data-mo="NAUTILUS" data-n="25" hidden>☆ Save to My Garage</button> <small class="meta" id="garage-note"></small></p>
 <ul class="stats"><li><strong>25</strong> recalls</li><li><strong>16</strong> rated high or critical</li><li><strong>231</strong> owner complaints</li><li><strong>Nov 24, 2026</strong> newest recall</li></ul>
+<p class="year-jump noprint"><a href="#year-comparison">Compare Nautilus model years <span aria-hidden="true">↓</span></a></p>
 <div class="chips" role="group" aria-label="Filter by model year"><button type="button" data-year-chip="" aria-pressed="true">All years</button><button type="button" data-year-chip="2019" aria-pressed="false">2019 <small>9</small></button><button type="button" data-year-chip="2020" aria-pressed="false">2020 <small>5</small></button><button type="button" data-year-chip="2021" aria-pressed="false">2021 <small>2</small></button><button type="button" data-year-chip="2022" aria-pressed="false">2022 <small>2</small></button><button type="button" data-year-chip="2023" aria-pressed="false">2023 <small>3</small></button><button type="button" data-year-chip="2024" aria-pressed="false">2024 <small>7</small></button><button type="button" data-year-chip="2025" aria-pressed="false">2025 <small>7</small></button><button type="button" data-year-chip="2026" aria-pressed="false">2026 <small>1</small></button></div>
 <p id="year-count" class="meta" role="status"></p>
 
-<article class="card card-high" data-years="2025 2026">
+<article class="card card-high" data-years="2025 2026" data-system="Equipment">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 2 20h20zM12 10v5M12 17.5v.5"/></svg><a href="/recall/26v778000/">Lincoln Nautilus Tire and Weight Labels May Be Missing</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Nov 24, 2026 · Campaign 26V778000 · Model years: 2025, 2026</p>
@@ -51,7 +57,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2019">
+<article class="card card-high" data-years="2019" data-system="Electrical System">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><a href="/recall/26v777000/">Lincoln Nautilus and Navigator Dashboard Display May Go Blank</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Nov 24, 2026 · Campaign 26V777000 · Model years: 2019</p>
@@ -59,7 +65,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2019">
+<article class="card card-high" data-years="2019" data-system="Lane Departure">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 10a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM3.5 10.5 10 12M20.5 10.5 14 12M12 14v7"/></svg><a href="/recall/26v377000/">Lincoln Nautilus Lane Assist May Miss Hands-Off Alert</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Jun 9, 2026 · Campaign 26V377000 · Model years: 2019</p>
@@ -67,7 +73,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2019">
+<article class="card card-high" data-years="2019" data-system="Electrical System">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><a href="/recall/26v372000/">Ford Mustang, Lincoln Nautilus, Navigator Instrument Cluster Blank</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Jun 9, 2026 · Campaign 26V372000 · Model years: 2019</p>
@@ -75,7 +81,7 @@
 
 </article>
 
-<article class="card card-medium" data-years="2024 2025">
+<article class="card card-medium" data-years="2024 2025" data-system="Back Over Prevention">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h3l2-3h6l2 3h3v11H4zM12 10a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z"/></svg><a href="/recall/26v165000/">Ford Explorer and Lincoln Models Camera and ADAS Loss</a>
 <span class="sev sev-medium">medium</span></h2>
 <p class="meta">Reported Mar 19, 2026 · Campaign 26V165000 · Model years: 2024, 2025</p>
@@ -83,7 +89,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2025">
+<article class="card card-high" data-years="2025" data-system="Engine and Engine Cooling">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 8h8l2 3h3v6h-3l-2 2H8l-2-2H4v-5h2zM9 8V5h4v3"/></svg><a href="/recall/26v122000/">Ford Explorer, Mustang, Nautilus EGR Valve Failure</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Mar 3, 2026 · Campaign 26V122000 · Model years: 2025</p>
@@ -91,7 +97,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2025">
+<article class="card card-high" data-years="2025" data-system="Exterior Lighting">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg><a href="/recall/25v519000/">Ford Mustang, Lincoln Nautilus Headlights May Fail</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Aug 8, 2025 · Campaign 25V519000 · Model years: 2025</p>
@@ -99,7 +105,7 @@
 
 </article>
 
-<article class="card card-medium" data-years="2024 2025">
+<article class="card card-medium" data-years="2024 2025" data-system="Visibility">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 17a14 14 0 0 1 18 0M3 17h18M12 17 7 8"/></svg><a href="/recall/25v518000/">Lincoln Nautilus Power Windows May Pinch Occupants</a>
 <span class="sev sev-medium">medium</span></h2>
 <p class="meta">Reported Aug 8, 2025 · Campaign 25V518000 · Model years: 2024, 2025</p>
@@ -107,7 +113,7 @@
 
 </article>
 
-<article class="card card-medium" data-years="2019 2020">
+<article class="card card-medium" data-years="2019 2020" data-system="Back Over Prevention">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h3l2-3h6l2 3h3v11H4zM12 10a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z"/></svg><a href="/recall/25v442000/">Ford and Lincoln rearview cameras may show blank image</a>
 <span class="sev sev-medium">medium</span></h2>
 <p class="meta">Reported Jun 27, 2025 · Campaign 25V442000 · Model years: 2019, 2020</p>
@@ -115,7 +121,7 @@
 
 </article>
 
-<article class="card card-critical" data-years="2024 2025">
+<article class="card card-critical" data-years="2024 2025" data-system="Electrical System">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><a href="/recall/25v343000/">Ford Escape and Lincoln block heater may overheat</a>
 <span class="sev sev-critical">critical</span></h2>
 <p class="meta">Reported May 23, 2025 · Campaign 25V343000 · Model years: 2024, 2025</p>
@@ -123,7 +129,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2024">
+<article class="card card-high" data-years="2024" data-system="Electrical System">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><a href="/recall/25v337000/">Lincoln Nautilus Software Bug Can Blank Displays</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported May 23, 2025 · Campaign 25V337000 · Model years: 2024</p>
@@ -131,7 +137,7 @@
 
 </article>
 
-<article class="card card-medium" data-years="2021 2022 2023">
+<article class="card card-medium" data-years="2021 2022 2023" data-system="Back Over Prevention">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h3l2-3h6l2 3h3v11H4zM12 10a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z"/></svg><a href="/recall/25v315000/">Ford and Lincoln rearview camera image may freeze</a>
 <span class="sev sev-medium">medium</span></h2>
 <p class="meta">Reported May 9, 2025 · Campaign 25V315000 · Model years: 2021, 2022, 2023</p>
@@ -139,7 +145,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2024">
+<article class="card card-high" data-years="2024" data-system="Visibility">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 17a14 14 0 0 1 18 0M3 17h18M12 17 7 8"/></svg><a href="/recall/25v237000/">Lincoln Nautilus Power Windows May Not Reverse</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Apr 11, 2025 · Campaign 25V237000 · Model years: 2024</p>
@@ -147,7 +153,7 @@
 
 </article>
 
-<article class="card card-medium" data-years="2024 2025">
+<article class="card card-medium" data-years="2024 2025" data-system="Visibility">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 17a14 14 0 0 1 18 0M3 17h18M12 17 7 8"/></svg><a href="/recall/24v953000/">Lincoln Nautilus Power Windows May Pinch</a>
 <span class="sev sev-medium">medium</span></h2>
 <p class="meta">Reported Dec 20, 2024 · Campaign 24V953000 · Model years: 2024, 2025</p>
@@ -155,7 +161,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2021 2022">
+<article class="card card-high" data-years="2021 2022" data-system="Engine and Engine Cooling">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 8h8l2 3h3v6h-3l-2 2H8l-2-2H4v-5h2zM9 8V5h4v3"/></svg><a href="/recall/24v635000/">Ford Bronco, Explorer, Lincoln Aviator Engine Valve Failure</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Aug 23, 2024 · Campaign 24V635000 · Model years: 2021, 2022</p>
@@ -163,7 +169,7 @@
 
 </article>
 
-<article class="card card-medium" data-years="2024">
+<article class="card card-medium" data-years="2024" data-system="Visibility">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 17a14 14 0 0 1 18 0M3 17h18M12 17 7 8"/></svg><a href="/recall/24v597000/">Lincoln Nautilus windows may not reverse when blocked</a>
 <span class="sev sev-medium">medium</span></h2>
 <p class="meta">Reported Aug 9, 2024 · Campaign 24V597000 · Model years: 2024</p>
@@ -171,7 +177,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2023">
+<article class="card card-high" data-years="2023" data-system="Suspension">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3h8M8 21h8M8 6l8 2-8 3 8 3-8 3 8 1"/></svg><a href="/recall/23v439000/">Lincoln Nautilus Rear Shock Absorbers May Cause Damage</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Jun 23, 2023 · Campaign 23V439000 · Model years: 2023</p>
@@ -179,7 +185,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2023">
+<article class="card card-high" data-years="2023" data-system="Child Seat">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 2 20h20zM12 10v5M12 17.5v.5"/></svg><a href="/recall/23v198000/">Ford Edge, Lincoln Nautilus child seat anchor welds weak</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Mar 24, 2023 · Campaign 23V198000 · Model years: 2023</p>
@@ -187,7 +193,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2020">
+<article class="card card-high" data-years="2020" data-system="Power Train">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zM12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg><a href="/recall/21v011000/">Ford, Lincoln Crossovers Rear Drive Axle Seizure</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Jan 15, 2021 · Campaign 21V011000 · Model years: 2020</p>
@@ -195,7 +201,7 @@
 
 </article>
 
-<article class="card card-medium" data-years="2020">
+<article class="card card-medium" data-years="2020" data-system="Back Over Prevention">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h3l2-3h6l2 3h3v11H4zM12 10a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z"/></svg><a href="/recall/20v575000/">Ford and Lincoln rearview camera image may cut out</a>
 <span class="sev sev-medium">medium</span></h2>
 <p class="meta">Reported Sep 23, 2020 · Campaign 20V575000 · Model years: 2020</p>
@@ -203,7 +209,7 @@
 
 </article>
 
-<article class="card card-critical" data-years="2019 2020">
+<article class="card card-critical" data-years="2019 2020" data-system="Power Train">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zM12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg><a href="/recall/20v550000/">Ford, Lincoln transmission bolts may leak, risk fire</a>
 <span class="sev sev-critical">critical</span></h2>
 <p class="meta">Reported Sep 10, 2020 · Campaign 20V550000 · Model years: 2019, 2020</p>
@@ -211,7 +217,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2019 2020">
+<article class="card card-high" data-years="2019 2020" data-system="Seats">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3h4v10h7v3H7zM7 16v5M17 16v5"/></svg><a href="/recall/20v414000/">Lincoln MKX, Nautilus Seat Wiring May Affect Airbag</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Jul 17, 2020 · Campaign 20V414000 · Model years: 2019, 2020</p>
@@ -219,7 +225,7 @@
 
 </article>
 
-<article class="card card-medium" data-years="2019">
+<article class="card card-medium" data-years="2019" data-system="Electrical System">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><a href="/recall/19v076000/">Ford Mustang, Lincoln SUVs Recalled for Blank Cluster</a>
 <span class="sev sev-medium">medium</span></h2>
 <p class="meta">Reported Feb 11, 2019 · Campaign 19V076000 · Model years: 2019</p>
@@ -227,7 +233,7 @@
 
 </article>
 
-<article class="card card-medium" data-years="2019">
+<article class="card card-medium" data-years="2019" data-system="Lane Departure">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 10a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM3.5 10.5 10 12M20.5 10.5 14 12M12 14v7"/></svg><a href="/recall/19v031000/">Lincoln Nautilus Lane Keep System Flaw</a>
 <span class="sev sev-medium">medium</span></h2>
 <p class="meta">Reported Jan 14, 2019 · Campaign 19V031000 · Model years: 2019</p>
@@ -235,7 +241,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2019">
+<article class="card card-high" data-years="2019" data-system="Air Bags">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM5 21v-6l-1-5h4l3 3M16 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/></svg><a href="/recall/18v806000/">Lincoln Nautilus Driver Airbag Cover May Detach</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Nov 14, 2018 · Campaign 18V806000 · Model years: 2019</p>
@@ -245,21 +251,60 @@
 
 <h2>Lincoln problem guides that cover the Nautilus</h2>
 <ul class="list"><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h3l2-3h6l2 3h3v11H4zM12 10a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z"/></svg><a href="/guides/lincoln-back-over-prevention-recalls/">Why Lincoln Rearview Camera Images Go Blank, Distort, or Flicker</a> <small class="meta">· 19 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><a href="/guides/lincoln-electrical-system-recalls/">Lincoln Electrical Recalls Involving Hybrid Batteries, Displays, and Brakes</a> <small class="meta">· 18 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 17a14 14 0 0 1 18 0M3 17h18M12 17 7 8"/></svg><a href="/guides/lincoln-visibility-recalls/">Lincoln Visibility Recalls Cover Power Windows, Wipers and Windshield Defects</a> <small class="meta">· 13 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zM12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg><a href="/guides/lincoln-power-train-recalls/">Lincoln transmission and axle recalls involving rollaway and lost power</a> <small class="meta">· 12 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3h4v10h7v3H7zM7 16v5M17 16v5"/></svg><a href="/guides/lincoln-seats-recalls/">Lincoln seat recalls involving unexpected movement and weakened seat structures</a> <small class="meta">· 10 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg><a href="/guides/lincoln-exterior-lighting-recalls/">Lincoln Exterior Lighting Recalls Explain Headlight and Rear Light Failures</a> <small class="meta">· 6 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3h8M8 21h8M8 6l8 2-8 3 8 3-8 3 8 1"/></svg><a href="/guides/lincoln-suspension-recalls/">Lincoln Suspension Recalls Involving Rear Links, Bolts, Springs and Shocks</a> <small class="meta">· 6 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM5 21v-6l-1-5h4l3 3M16 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/></svg><a href="/guides/lincoln-air-bags-recalls/">Lincoln Air Bag Recalls Involving Covers, Attachments, Sensors, and Deployment</a> <small class="meta">· 5 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 8h8l2 3h3v6h-3l-2 2H8l-2-2H4v-5h2zM9 8V5h4v3"/></svg><a href="/guides/lincoln-engine-and-engine-cooling-recalls/">Lincoln Engine Recalls Involving Oil Leaks and Lost Drive Power</a> <small class="meta">· 5 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 2 20h20zM12 10v5M12 17.5v.5"/></svg><a href="/guides/lincoln-equipment-recalls/">Lincoln Equipment Recalls Cover Block Heaters, Labels, and Manuals</a> <small class="meta">· 4 recalls</small></li></ul>
-<h2>Nautilus model years compared</h2>
-<p>Recalls and NHTSA owner complaints for each model year, side by side. Complaints are unverified owner reports, and better-selling or older years naturally collect more — read this as a record, not a ranking.</p>
-<div class="scroll"><table class="data"><tr><th>Model year</th><th>Recalls</th><th>High / critical</th><th>Do-not-drive / park-outside</th><th>Complaints</th><th>Crashes</th><th>Fires</th><th>Injuries</th></tr>
-<tr><td><a href="/used/lincoln/nautilus/2019/">2019</a></td><td>9</td><td>6</td><td>0</td><td>101</td><td>2</td><td>0</td><td>0</td></tr><tr><td><a href="/used/lincoln/nautilus/2020/">2020</a></td><td>5</td><td>3</td><td>0</td><td>33</td><td>2</td><td>0</td><td>1</td></tr><tr><td><a href="/used/lincoln/nautilus/2021/">2021</a></td><td>2</td><td>1</td><td>0</td><td>21</td><td>1</td><td>0</td><td>0</td></tr><tr><td><a href="/used/lincoln/nautilus/2022/">2022</a></td><td>2</td><td>1</td><td>0</td><td>13</td><td>1</td><td>0</td><td>0</td></tr><tr><td><a href="/used/lincoln/nautilus/2023/">2023</a></td><td>3</td><td>2</td><td>0</td><td>8</td><td>1</td><td>0</td><td>0</td></tr><tr><td><a href="/used/lincoln/nautilus/2024/">2024</a></td><td>7</td><td>3</td><td>0</td><td>23</td><td>2</td><td>0</td><td>1</td></tr><tr><td><a href="/used/lincoln/nautilus/2025/">2025</a></td><td>7</td><td>4</td><td>0</td><td>22</td><td>1</td><td>0</td><td>1</td></tr><tr><td>2026</td><td>1</td><td>1</td><td>0</td><td>10</td><td>0</td><td>0</td><td>0</td></tr></table></div>
+<section id="year-comparison" aria-labelledby="year-heading" tabindex="-1">
 
+<h2 id="year-heading">Lincoln Nautilus model years compared</h2>
+<p>Only years with a recall on file appear here. A campaign can cover several years. <a href="https://www.nhtsa.gov/recalls" rel="nofollow">Check each VIN at NHTSA</a> for unrepaired recalls.</p>
+<p class="meta" id="year-limits">These counts cannot rank safety. Older years have had more time to accumulate reports, and the totals do not account for how many vehicles were sold. Owner complaints are unverified. High and critical ratings come from this site.</p>
+<div id="year-picker" hidden>
+  <table class="year-pair" aria-describedby="year-limits">
+    <caption class="sr">Compare two Nautilus model years</caption>
+    <thead><tr><th scope="col">Model year</th>
+      <th scope="col">
+        <label class="sr" for="compare-1">First model year</label>
+        <select id="compare-1"><option value="2026">2026</option><option value="2025">2025</option><option value="2024">2024</option><option value="2023">2023</option><option value="2022">2022</option><option value="2021">2021</option><option value="2020">2020</option><option value="2019">2019</option></select>
+      </th><th scope="col">
+        <label class="sr" for="compare-2">Second model year</label>
+        <select id="compare-2"><option value="2026">2026</option><option value="2025">2025</option><option value="2024">2024</option><option value="2023">2023</option><option value="2022">2022</option><option value="2021">2021</option><option value="2020">2020</option><option value="2019">2019</option></select>
+      </th>
+    </tr></thead>
+    <tbody></tbody>
+  </table>
+  <p class="sr" role="status" id="year-summary"></p>
+  <div id="year-warnings"></div>
+  <div id="year-overlap"></div>
+</div>
+<h3>All Nautilus model years on file</h3>
+
+<div class="scroll year-archive" role="region" aria-label="Model year records. Scroll horizontally to see all columns." tabindex="0">
+<table class="data" id="year-records">
+<caption class="sr">Recalls and owner complaints for each Nautilus model year</caption>
+<thead><tr><th scope="col">Model year</th><th scope="col" data-metric="Recall campaigns">Recalls</th><th scope="col" data-metric="High or critical">High / critical</th><th scope="col" data-metric="Urgent advisories">Do-not-drive / park-outside</th><th scope="col" data-metric="Owner complaints">Complaints</th><th scope="col" data-metric="Reports of crashes">Crash reports</th><th scope="col" data-metric="Reports of fires">Fire reports</th><th scope="col" data-metric="Reported injuries">Injuries</th></tr></thead>
+<tbody>
+<tr data-model-year="2019"><th scope="row"><a href="/used/lincoln/nautilus/2019/">2019</a></th><td>9</td><td>6</td><td>0</td><td>101</td><td>2</td><td>0</td><td>0</td></tr>
+<tr data-model-year="2020"><th scope="row"><a href="/used/lincoln/nautilus/2020/">2020</a></th><td>5</td><td>3</td><td>0</td><td>33</td><td>2</td><td>0</td><td>1</td></tr>
+<tr data-model-year="2021"><th scope="row"><a href="/used/lincoln/nautilus/2021/">2021</a></th><td>2</td><td>1</td><td>0</td><td>21</td><td>1</td><td>0</td><td>0</td></tr>
+<tr data-model-year="2022"><th scope="row"><a href="/used/lincoln/nautilus/2022/">2022</a></th><td>2</td><td>1</td><td>0</td><td>13</td><td>1</td><td>0</td><td>0</td></tr>
+<tr data-model-year="2023"><th scope="row"><a href="/used/lincoln/nautilus/2023/">2023</a></th><td>3</td><td>2</td><td>0</td><td>8</td><td>1</td><td>0</td><td>0</td></tr>
+<tr data-model-year="2024"><th scope="row"><a href="/used/lincoln/nautilus/2024/">2024</a></th><td>7</td><td>3</td><td>0</td><td>23</td><td>2</td><td>0</td><td>1</td></tr>
+<tr data-model-year="2025"><th scope="row"><a href="/used/lincoln/nautilus/2025/">2025</a></th><td>7</td><td>4</td><td>0</td><td>22</td><td>1</td><td>0</td><td>1</td></tr>
+<tr data-model-year="2026"><th scope="row">2026</th><td>1</td><td>1</td><td>0</td><td>10</td><td>0</td><td>0</td><td>0</td></tr>
+</tbody>
+</table></div>
+
+</section>
 <h2>Lincoln Nautilus recall questions</h2>
 <h3>How many recalls does the Lincoln Nautilus have?</h3><p>NHTSA lists 25 safety recalls covering the 2019–2026 Lincoln Nautilus. 16 of them are rated high or critical on this site. The most recent is &#34;Lincoln Nautilus Tire and Weight Labels May Be Missing&#34; (NHTSA campaign 26V778000), reported Nov 24, 2026.</p><h3>Which Lincoln Nautilus model year has the most recalls?</h3><p>The 2019 Lincoln Nautilus has the most, with 9 recalls. The 2026 model year has the fewest of the years we cover, with 1. Newer model years have had less time to collect recalls, so a low count on a recent year is not a guarantee.</p><h3>Is there a do-not-drive or park-outside recall on the Lincoln Nautilus?</h3><p>No. None of the 25 Lincoln Nautilus recalls on file carries a do-not-drive or park-outside advisory from NHTSA.</p><h3>How do I check whether my Lincoln Nautilus has an open recall?</h3><p>Enter your 17-character VIN at nhtsa.gov/recalls. A recall often applies to only some vehicles of a model year, and the VIN lookup shows the ones still unrepaired on your car. Recall repairs are free at any franchised Lincoln dealer, including for second owners.</p>
 <h2>Buying a used Nautilus?</h2>
 <p>Recalls and complaint record for one model year at a time:</p>
 <ul class="tags"><li><a href="/used/lincoln/nautilus/2019/">2019 Nautilus</a></li><li><a href="/used/lincoln/nautilus/2020/">2020 Nautilus</a></li><li><a href="/used/lincoln/nautilus/2021/">2021 Nautilus</a></li><li><a href="/used/lincoln/nautilus/2022/">2022 Nautilus</a></li><li><a href="/used/lincoln/nautilus/2023/">2023 Nautilus</a></li><li><a href="/used/lincoln/nautilus/2024/">2024 Nautilus</a></li><li><a href="/used/lincoln/nautilus/2025/">2025 Nautilus</a></li></ul>
 
+
 </main>
 <footer>
 <p>Recall data is published by the U.S. National Highway Traffic Safety Administration (NHTSA). Plain-English explanations are generated automatically and may contain errors — always confirm with the official notice and your dealer.</p>
 <p><a href="/recall-help/">How recalls work</a> · <a href="/articles/">Articles</a> · <a href="/articles/recall-data/">Recall data</a> · <a href="/watchlist/">Watchlist</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="https://www.nhtsa.gov/recalls" rel="nofollow">Official NHTSA recall search</a></p>
+
 </footer>
 </body>
 </html>

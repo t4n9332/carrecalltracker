@@ -23,16 +23,21 @@
 <link rel="apple-touch-icon" href="/static/icon-180.png">
 <link rel="manifest" href="/static/site.webmanifest">
 <meta name="theme-color" content="#0b5cad">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3358414473818222" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="/static/style.css">
+<meta name="google-adsense-account" content="ca-pub-3358414473818222">
+
+
+<link rel="stylesheet" href="/static/style.css?v=20261231">
 <link rel="alternate" type="application/rss+xml" title="Car Recall Tracker — new recalls" href="/feed.xml">
-<script src="/static/app.js" defer></script>
+<script src="/static/app.js?v=20261231" defer></script>
+<script src="/static/alerts.js?v=20261231" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How many recalls does the Volvo VNL (4) have?","acceptedAnswer":{"@type":"Answer","text":"NHTSA lists 18 safety recalls covering the 2023\u20132026 Volvo VNL (4). 12 of them are rated high or critical on this site. The most recent is \"Volvo VNL (4) Cabs Have Loose or Missing Bolts\" (NHTSA campaign 26V677000), reported Oct 15, 2026."}},{"@type":"Question","name":"Which Volvo VNL (4) model year has the most recalls?","acceptedAnswer":{"@type":"Answer","text":"The 2026 Volvo VNL (4) has the most, with 16 recalls. The 2023 model year has the fewest of the years we cover, with 1. Newer model years have had less time to collect recalls, so a low count on a recent year is not a guarantee."}},{"@type":"Question","name":"Is there a do-not-drive or park-outside recall on the Volvo VNL (4)?","acceptedAnswer":{"@type":"Answer","text":"Yes. 1 Volvo VNL (4) recall carries a do-not-drive or park-outside advisory from NHTSA: Volvo Trucks Wheel Lug Nuts May Loosen (26V350000). These apply only to the affected vehicles, so check your VIN."}},{"@type":"Question","name":"How do I check whether my Volvo VNL (4) has an open recall?","acceptedAnswer":{"@type":"Answer","text":"Enter your 17-character VIN at nhtsa.gov/recalls. A recall often applies to only some vehicles of a model year, and the VIN lookup shows the ones still unrepaired on your car. Recall repairs are free at any franchised Volvo dealer, including for second owners."}}]}</script>
+<link rel="stylesheet" href="/static/compare.css">
+<script src="/static/compare.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><a class="brand" href="/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M16 5 7 8.5v7c0 5.6 3.8 10.4 9 12 5.2-1.6 9-6.400 9-12v-7z" fill="var(--bg)"/><path d="m11.5 16 3.2 3.2 5.8-6.400" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"/></svg>Car Recall Tracker</a>
-<nav aria-label="Main"><a href="/#makes">Makes</a> <a href="/guides/">Guides</a> <a href="/articles/">Articles</a> <a href="/latest/">Latest</a> <a href="/do-not-drive/">Do not drive</a> <a href="/recall-help/">Help</a></nav></header>
+<nav aria-label="Main"><a href="/#makes">Makes</a> <a href="/used/">Used cars</a> <a href="/guides/">Guides</a> <a href="/articles/">Articles</a> <a href="/latest/">Latest</a> <a href="/do-not-drive/">Do not drive</a> <a href="/recall-help/">Help</a></nav></header>
 <main id="main">
 
 <p class="crumb"><a href="/">Home</a> › <a href="/volvo/">Volvo</a> › VNL (4)</p>
@@ -40,10 +45,11 @@
 <p class="lead">18 recalls covering model years 2023, 2025, 2026. To check whether <em>your</em> vehicle is affected, look up your 17-character VIN at <a href="https://www.nhtsa.gov/recalls" rel="nofollow">nhtsa.gov/recalls</a> — a recall may apply only to some vehicles of a given year.</p>
 <p><button type="button" class="save" id="garage-save" data-mk="VOLVO" data-mo="VNL (4)" data-n="18" hidden>☆ Save to My Garage</button> <small class="meta" id="garage-note"></small></p>
 <ul class="stats"><li><strong>18</strong> recalls</li><li><strong>12</strong> rated high or critical</li><li class="st-warn"><strong>1</strong> do-not-drive / park-outside</li><li><strong>9</strong> owner complaints</li><li><strong>Oct 15, 2026</strong> newest recall</li></ul>
+<p class="year-jump noprint"><a href="#year-comparison">Compare VNL (4) model years <span aria-hidden="true">↓</span></a></p>
 <div class="chips" role="group" aria-label="Filter by model year"><button type="button" data-year-chip="" aria-pressed="true">All years</button><button type="button" data-year-chip="2023" aria-pressed="false">2023 <small>1</small></button><button type="button" data-year-chip="2025" aria-pressed="false">2025 <small>13</small></button><button type="button" data-year-chip="2026" aria-pressed="false">2026 <small>16</small></button></div>
 <p id="year-count" class="meta" role="status"></p>
 
-<article class="card card-high" data-years="2025 2026">
+<article class="card card-high" data-years="2025 2026" data-system="Structure">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 17h18M5 17l2-7h10l2 7M8 10l1-4h6l1 4M7 17v2M17 17v2"/></svg><a href="/recall/26v677000/">Volvo VNL (4) Cabs Have Loose or Missing Bolts</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Oct 15, 2026 · Campaign 26V677000 · Model years: 2025, 2026</p>
@@ -51,7 +57,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2025 2026">
+<article class="card card-high" data-years="2025 2026" data-system="Service Brakes, Electric">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM12 5.5v1M12 17.5v1M5.5 12h1M17.5 12h1"/></svg><a href="/recall/26v619000/">Volvo VNL Trucks: Software Flaw Weakens Braking</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Sep 28, 2026 · Campaign 26V619000 · Model years: 2025, 2026</p>
@@ -59,7 +65,7 @@
 
 </article>
 
-<article class="card card-medium" data-years="2026">
+<article class="card card-medium" data-years="2026" data-system="Exterior Lighting">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg><a href="/recall/26v513000/">Volvo VNL and VNR trucks may lose roof marker lights</a>
 <span class="sev sev-medium">medium</span></h2>
 <p class="meta">Reported Aug 6, 2026 · Campaign 26V513000 · Model years: 2026</p>
@@ -67,7 +73,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2026">
+<article class="card card-high" data-years="2026" data-system="Steering">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 10a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM3.5 10.5 10 12M20.5 10.5 14 12M12 14v7"/></svg><a href="/recall/26v444000/">Volvo Truck Steering Arm May Loosen, Crash Risk</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Jul 9, 2026 · Campaign 26V444000 · Model years: 2026</p>
@@ -75,7 +81,7 @@
 
 </article>
 
-<article class="card card-critical" data-years="2026">
+<article class="card card-critical" data-years="2026" data-system="Wheels" data-stop>
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 3v5M12 16v5M3 12h5M16 12h5"/></svg><a href="/recall/26v350000/">Volvo Trucks Wheel Lug Nuts May Loosen</a>
 <span class="sev sev-critical">critical</span></h2>
 <p class="meta">Reported May 28, 2026 · Campaign 26V350000 · Model years: 2026</p>
@@ -83,7 +89,7 @@
 <p class="warn">⚠ NHTSA advises: do not drive this vehicle until repaired. </p>
 </article>
 
-<article class="card card-high" data-years="2025 2026">
+<article class="card card-high" data-years="2025 2026" data-system="Service Brakes, Air">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM12 5.5v1M12 17.5v1M5.5 12h1M17.5 12h1"/></svg><a href="/recall/26v260000/">Volvo Trucks Rear Brake Modulator Short Circuit Risk</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Apr 23, 2026 · Campaign 26V260000 · Model years: 2025, 2026</p>
@@ -91,7 +97,7 @@
 
 </article>
 
-<article class="card card-medium" data-years="2025 2026">
+<article class="card card-medium" data-years="2025 2026" data-system="Exterior Lighting">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg><a href="/recall/26v208000/">Volvo VNL Turn Signals May Malfunction</a>
 <span class="sev sev-medium">medium</span></h2>
 <p class="meta">Reported Apr 1, 2026 · Campaign 26V208000 · Model years: 2025, 2026</p>
@@ -99,7 +105,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2025 2026">
+<article class="card card-high" data-years="2025 2026" data-system="Service Brakes, Air">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM12 5.5v1M12 17.5v1M5.5 12h1M17.5 12h1"/></svg><a href="/recall/26v186000/">Volvo VNL Trucks Brakes May Release Slowly</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Mar 25, 2026 · Campaign 26V186000 · Model years: 2025, 2026</p>
@@ -107,7 +113,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2025 2026">
+<article class="card card-high" data-years="2025 2026" data-system="Electrical System">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><a href="/recall/26v184000/">Volvo VNL Trucks Instrument Panel May Fail While Driving</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Mar 25, 2026 · Campaign 26V184000 · Model years: 2025, 2026</p>
@@ -115,7 +121,7 @@
 
 </article>
 
-<article class="card card-medium" data-years="2025 2026">
+<article class="card card-medium" data-years="2025 2026" data-system="Parking Brake">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM12 5.5v1M12 17.5v1M5.5 12h1M17.5 12h1"/></svg><a href="/recall/26v076000/">Volvo VNL trucks may lack enough parking brake force</a>
 <span class="sev sev-medium">medium</span></h2>
 <p class="meta">Reported Feb 10, 2026 · Campaign 26V076000 · Model years: 2025, 2026</p>
@@ -123,7 +129,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2025 2026">
+<article class="card card-high" data-years="2025 2026" data-system="Exterior Lighting">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg><a href="/recall/25v804000/">Volvo Trucks Automatic High Beams May Stay On</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Nov 20, 2025 · Campaign 25V804000 · Model years: 2025, 2026</p>
@@ -131,7 +137,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2025 2026">
+<article class="card card-high" data-years="2025 2026" data-system="Equipment">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 2 20h20zM12 10v5M12 17.5v.5"/></svg><a href="/recall/25v802000/">Volvo VNL Trucks May Lose Secured Cargo Bars</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Nov 20, 2025 · Campaign 25V802000 · Model years: 2025, 2026</p>
@@ -139,7 +145,7 @@
 
 </article>
 
-<article class="card card-medium" data-years="2026">
+<article class="card card-medium" data-years="2026" data-system="Exterior Lighting">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg><a href="/recall/25v757000/">Volvo VN trucks roof marker lights may not illuminate</a>
 <span class="sev sev-medium">medium</span></h2>
 <p class="meta">Reported Nov 3, 2025 · Campaign 25V757000 · Model years: 2026</p>
@@ -147,7 +153,7 @@
 
 </article>
 
-<article class="card card-medium" data-years="2025 2026">
+<article class="card card-medium" data-years="2025 2026" data-system="Exterior Lighting">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg><a href="/recall/25v621000/">Volvo VNL trucks: trailer lights may not work</a>
 <span class="sev sev-medium">medium</span></h2>
 <p class="meta">Reported Sep 18, 2025 · Campaign 25V621000 · Model years: 2025, 2026</p>
@@ -155,7 +161,7 @@
 
 </article>
 
-<article class="card card-medium" data-years="2026">
+<article class="card card-medium" data-years="2026" data-system="Latches/Locks/Linkages">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 11h12v10H6zM8 11V7a4 4 0 0 1 8 0v4"/></svg><a href="/recall/25v620000/">Volvo Trucks Door May Not Open From Inside</a>
 <span class="sev sev-medium">medium</span></h2>
 <p class="meta">Reported Sep 18, 2025 · Campaign 25V620000 · Model years: 2026</p>
@@ -163,7 +169,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2025 2026">
+<article class="card card-high" data-years="2025 2026" data-system="Steering">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 10a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM3.5 10.5 10 12M20.5 10.5 14 12M12 14v7"/></svg><a href="/recall/25v520000/">Volvo VNL Truck Steering Assist Malfunction Risk</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Aug 11, 2025 · Campaign 25V520000 · Model years: 2025, 2026</p>
@@ -171,7 +177,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2025">
+<article class="card card-high" data-years="2025" data-system="Engine and Engine Cooling">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 8h8l2 3h3v6h-3l-2 2H8l-2-2H4v-5h2zM9 8V5h4v3"/></svg><a href="/recall/25v257000/">Volvo VN and VNL Trucks Idler Gear Detaches</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Apr 17, 2025 · Campaign 25V257000 · Model years: 2025</p>
@@ -179,7 +185,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2023 2025">
+<article class="card card-high" data-years="2023 2025" data-system="Service Brakes, Air">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM12 5.5v1M12 17.5v1M5.5 12h1M17.5 12h1"/></svg><a href="/recall/25v102000/">Volvo VNL Trucks: Delayed Air Brake Response</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Feb 18, 2025 · Campaign 25V102000 · Model years: 2023, 2025</p>
@@ -189,21 +195,55 @@
 
 <h2>Volvo problem guides that cover the VNL (4)</h2>
 <ul class="list"><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><a href="/guides/volvo-electrical-system-recalls/">Volvo Electrical System Recalls Cover Battery Fires and Equipment Failures</a> <small class="meta">· 9 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg><a href="/guides/volvo-exterior-lighting-recalls/">Volvo Exterior Lighting Recalls Involve Headlights, Signals, and Marker Lights</a> <small class="meta">· 6 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 10a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM3.5 10.5 10 12M20.5 10.5 14 12M12 14v7"/></svg><a href="/guides/volvo-steering-recalls/">Volvo Steering Recalls Cover Loose Fasteners and Steering Lock</a> <small class="meta">· 6 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM12 5.5v1M12 17.5v1M5.5 12h1M17.5 12h1"/></svg><a href="/guides/volvo-service-brakes-air-recalls/">Volvo Air Brake Recalls Cover Delayed Response and Component Failures</a> <small class="meta">· 5 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 2 20h20zM12 10v5M12 17.5v.5"/></svg><a href="/guides/volvo-equipment-recalls/">Volvo Equipment Recalls Address Loose Load Bars and Weight Labels</a> <small class="meta">· 3 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 17h18M5 17l2-7h10l2 7M8 10l1-4h6l1 4M7 17v2M17 17v2"/></svg><a href="/guides/volvo-structure-recalls/">Volvo Structure Recalls Cover Falling Windows, Tailgates and Cab Bolts</a> <small class="meta">· 3 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 3v5M12 16v5M3 12h5M16 12h5"/></svg><a href="/guides/volvo-wheels-recalls/">Volvo Wheel Recalls Include a Stop-Driving Lug Nut Warning</a> <small class="meta">· 3 recalls</small></li></ul>
-<h2>VNL (4) model years compared</h2>
-<p>Recalls and NHTSA owner complaints for each model year, side by side. Complaints are unverified owner reports, and better-selling or older years naturally collect more — read this as a record, not a ranking.</p>
-<div class="scroll"><table class="data"><tr><th>Model year</th><th>Recalls</th><th>High / critical</th><th>Do-not-drive / park-outside</th><th>Complaints</th><th>Crashes</th><th>Fires</th><th>Injuries</th></tr>
-<tr><td>2023</td><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td></tr><tr><td><a href="/used/volvo/vnl-4/2025/">2025</a></td><td>13</td><td>10</td><td>0</td><td>3</td><td>1</td><td>1</td><td>2</td></tr><tr><td><a href="/used/volvo/vnl-4/2026/">2026</a></td><td>16</td><td>10</td><td>1</td><td>5</td><td>0</td><td>0</td><td>0</td></tr></table></div>
+<section id="year-comparison" aria-labelledby="year-heading" tabindex="-1">
 
+<h2 id="year-heading">Volvo VNL (4) model years compared</h2>
+<p>Only years with a recall on file appear here. A campaign can cover several years. <a href="https://www.nhtsa.gov/recalls" rel="nofollow">Check each VIN at NHTSA</a> for unrepaired recalls.</p>
+<p class="meta" id="year-limits">These counts cannot rank safety. Older years have had more time to accumulate reports, and the totals do not account for how many vehicles were sold. Owner complaints are unverified. High and critical ratings come from this site.</p>
+<div id="year-picker" hidden>
+  <table class="year-pair" aria-describedby="year-limits">
+    <caption class="sr">Compare two VNL (4) model years</caption>
+    <thead><tr><th scope="col">Model year</th>
+      <th scope="col">
+        <label class="sr" for="compare-1">First model year</label>
+        <select id="compare-1"><option value="2026">2026</option><option value="2025">2025</option><option value="2023">2023</option></select>
+      </th><th scope="col">
+        <label class="sr" for="compare-2">Second model year</label>
+        <select id="compare-2"><option value="2026">2026</option><option value="2025">2025</option><option value="2023">2023</option></select>
+      </th>
+    </tr></thead>
+    <tbody></tbody>
+  </table>
+  <p class="sr" role="status" id="year-summary"></p>
+  <div id="year-warnings"></div>
+  <div id="year-overlap"></div>
+</div>
+<h3>All VNL (4) model years on file</h3>
+
+<div class="scroll year-archive" role="region" aria-label="Model year records. Scroll horizontally to see all columns." tabindex="0">
+<table class="data" id="year-records">
+<caption class="sr">Recalls and owner complaints for each VNL (4) model year</caption>
+<thead><tr><th scope="col">Model year</th><th scope="col" data-metric="Recall campaigns">Recalls</th><th scope="col" data-metric="High or critical">High / critical</th><th scope="col" data-metric="Urgent advisories">Do-not-drive / park-outside</th><th scope="col" data-metric="Owner complaints">Complaints</th><th scope="col" data-metric="Reports of crashes">Crash reports</th><th scope="col" data-metric="Reports of fires">Fire reports</th><th scope="col" data-metric="Reported injuries">Injuries</th></tr></thead>
+<tbody>
+<tr data-model-year="2023"><th scope="row">2023</th><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td></tr>
+<tr data-model-year="2025"><th scope="row"><a href="/used/volvo/vnl-4/2025/">2025</a></th><td>13</td><td>10</td><td>0</td><td>3</td><td>1</td><td>1</td><td>2</td></tr>
+<tr data-model-year="2026"><th scope="row"><a href="/used/volvo/vnl-4/2026/">2026</a></th><td>16</td><td>10</td><td>1</td><td>5</td><td>0</td><td>0</td><td>0</td></tr>
+</tbody>
+</table></div>
+
+</section>
 <h2>Volvo VNL (4) recall questions</h2>
 <h3>How many recalls does the Volvo VNL (4) have?</h3><p>NHTSA lists 18 safety recalls covering the 2023–2026 Volvo VNL (4). 12 of them are rated high or critical on this site. The most recent is &#34;Volvo VNL (4) Cabs Have Loose or Missing Bolts&#34; (NHTSA campaign 26V677000), reported Oct 15, 2026.</p><h3>Which Volvo VNL (4) model year has the most recalls?</h3><p>The 2026 Volvo VNL (4) has the most, with 16 recalls. The 2023 model year has the fewest of the years we cover, with 1. Newer model years have had less time to collect recalls, so a low count on a recent year is not a guarantee.</p><h3>Is there a do-not-drive or park-outside recall on the Volvo VNL (4)?</h3><p>Yes. 1 Volvo VNL (4) recall carries a do-not-drive or park-outside advisory from NHTSA: Volvo Trucks Wheel Lug Nuts May Loosen (26V350000). These apply only to the affected vehicles, so check your VIN.</p><h3>How do I check whether my Volvo VNL (4) has an open recall?</h3><p>Enter your 17-character VIN at nhtsa.gov/recalls. A recall often applies to only some vehicles of a model year, and the VIN lookup shows the ones still unrepaired on your car. Recall repairs are free at any franchised Volvo dealer, including for second owners.</p>
 <h2>Buying a used VNL (4)?</h2>
 <p>Recalls and complaint record for one model year at a time:</p>
 <ul class="tags"><li><a href="/used/volvo/vnl-4/2025/">2025 VNL (4)</a></li><li><a href="/used/volvo/vnl-4/2026/">2026 VNL (4)</a></li></ul>
 
+
 </main>
 <footer>
 <p>Recall data is published by the U.S. National Highway Traffic Safety Administration (NHTSA). Plain-English explanations are generated automatically and may contain errors — always confirm with the official notice and your dealer.</p>
 <p><a href="/recall-help/">How recalls work</a> · <a href="/articles/">Articles</a> · <a href="/articles/recall-data/">Recall data</a> · <a href="/watchlist/">Watchlist</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="https://www.nhtsa.gov/recalls" rel="nofollow">Official NHTSA recall search</a></p>
+
 </footer>
 </body>
 </html>

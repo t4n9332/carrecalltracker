@@ -23,16 +23,21 @@
 <link rel="apple-touch-icon" href="/static/icon-180.png">
 <link rel="manifest" href="/static/site.webmanifest">
 <meta name="theme-color" content="#0b5cad">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3358414473818222" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="/static/style.css">
+<meta name="google-adsense-account" content="ca-pub-3358414473818222">
+
+
+<link rel="stylesheet" href="/static/style.css?v=20261231">
 <link rel="alternate" type="application/rss+xml" title="Car Recall Tracker — new recalls" href="/feed.xml">
-<script src="/static/app.js" defer></script>
+<script src="/static/app.js?v=20261231" defer></script>
+<script src="/static/alerts.js?v=20261231" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How many recalls does the Acura MDX have?","acceptedAnswer":{"@type":"Answer","text":"NHTSA lists 16 safety recalls covering the 2018\u20132026 Acura MDX. 14 of them are rated high or critical on this site. The most recent is \"Acura MDX and TLX May Lose Power Steering Assistance\" (NHTSA campaign 26V721000), reported Oct 29, 2026."}},{"@type":"Question","name":"Which Acura MDX model year has the most recalls?","acceptedAnswer":{"@type":"Answer","text":"The 2018 Acura MDX has the most, with 10 recalls. The 2026 model year has the fewest of the years we cover, with 1. Newer model years have had less time to collect recalls, so a low count on a recent year is not a guarantee."}},{"@type":"Question","name":"Is there a do-not-drive or park-outside recall on the Acura MDX?","acceptedAnswer":{"@type":"Answer","text":"No. None of the 16 Acura MDX recalls on file carries a do-not-drive or park-outside advisory from NHTSA."}},{"@type":"Question","name":"How do I check whether my Acura MDX has an open recall?","acceptedAnswer":{"@type":"Answer","text":"Enter your 17-character VIN at nhtsa.gov/recalls. A recall often applies to only some vehicles of a model year, and the VIN lookup shows the ones still unrepaired on your car. Recall repairs are free at any franchised Acura dealer, including for second owners."}}]}</script>
+<link rel="stylesheet" href="/static/compare.css">
+<script src="/static/compare.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><a class="brand" href="/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M16 5 7 8.5v7c0 5.6 3.8 10.4 9 12 5.2-1.6 9-6.400 9-12v-7z" fill="var(--bg)"/><path d="m11.5 16 3.2 3.2 5.8-6.400" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"/></svg>Car Recall Tracker</a>
-<nav aria-label="Main"><a href="/#makes">Makes</a> <a href="/guides/">Guides</a> <a href="/articles/">Articles</a> <a href="/latest/">Latest</a> <a href="/do-not-drive/">Do not drive</a> <a href="/recall-help/">Help</a></nav></header>
+<nav aria-label="Main"><a href="/#makes">Makes</a> <a href="/used/">Used cars</a> <a href="/guides/">Guides</a> <a href="/articles/">Articles</a> <a href="/latest/">Latest</a> <a href="/do-not-drive/">Do not drive</a> <a href="/recall-help/">Help</a></nav></header>
 <main id="main">
 
 <p class="crumb"><a href="/">Home</a> › <a href="/acura/">Acura</a> › MDX</p>
@@ -40,10 +45,11 @@
 <p class="lead">16 recalls covering model years 2018, 2019, 2020, 2022, 2023, 2024, 2025, 2026. To check whether <em>your</em> vehicle is affected, look up your 17-character VIN at <a href="https://www.nhtsa.gov/recalls" rel="nofollow">nhtsa.gov/recalls</a> — a recall may apply only to some vehicles of a given year.</p>
 <p><button type="button" class="save" id="garage-save" data-mk="ACURA" data-mo="MDX" data-n="16" hidden>☆ Save to My Garage</button> <small class="meta" id="garage-note"></small></p>
 <ul class="stats"><li><strong>16</strong> recalls</li><li><strong>14</strong> rated high or critical</li><li><strong>998</strong> owner complaints</li><li><strong>Oct 29, 2026</strong> newest recall</li></ul>
+<p class="year-jump noprint"><a href="#year-comparison">Compare MDX model years <span aria-hidden="true">↓</span></a></p>
 <div class="chips" role="group" aria-label="Filter by model year"><button type="button" data-year-chip="" aria-pressed="true">All years</button><button type="button" data-year-chip="2018" aria-pressed="false">2018 <small>10</small></button><button type="button" data-year-chip="2019" aria-pressed="false">2019 <small>9</small></button><button type="button" data-year-chip="2020" aria-pressed="false">2020 <small>8</small></button><button type="button" data-year-chip="2022" aria-pressed="false">2022 <small>3</small></button><button type="button" data-year-chip="2023" aria-pressed="false">2023 <small>3</small></button><button type="button" data-year-chip="2024" aria-pressed="false">2024 <small>3</small></button><button type="button" data-year-chip="2025" aria-pressed="false">2025 <small>3</small></button><button type="button" data-year-chip="2026" aria-pressed="false">2026 <small>1</small></button></div>
 <p id="year-count" class="meta" role="status"></p>
 
-<article class="card card-high" data-years="2022 2023 2024">
+<article class="card card-high" data-years="2022 2023 2024" data-system="Steering">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 10a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM3.5 10.5 10 12M20.5 10.5 14 12M12 14v7"/></svg><a href="/recall/26v721000/">Acura MDX and TLX May Lose Power Steering Assistance</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Oct 29, 2026 · Campaign 26V721000 · Model years: 2022, 2023, 2024</p>
@@ -51,7 +57,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2018 2019 2020">
+<article class="card card-high" data-years="2018 2019 2020" data-system="Structure">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 17h18M5 17l2-7h10l2 7M8 10l1-4h6l1 4M7 17v2M17 17v2"/></svg><a href="/recall/26v365000/">Honda, Acura Rear Subframe May Corrode And Fail</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Jun 4, 2026 · Campaign 26V365000 · Model years: 2018, 2019, 2020</p>
@@ -59,7 +65,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2018 2019 2020 2022 2023 2024 2025 2026">
+<article class="card card-high" data-years="2018 2019 2020 2022 2023 2024 2025 2026" data-system="Air Bags">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM5 21v-6l-1-5h4l3 3M16 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/></svg><a href="/recall/26v332000/">Honda and Acura front passenger airbags may deploy unintentionally</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported May 21, 2026 · Campaign 26V332000 · Model years: 2018, 2019, 2020, 2022, 2023, 2024, 2025, 2026</p>
@@ -67,7 +73,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2023 2024 2025">
+<article class="card card-high" data-years="2023 2024 2025" data-system="Service Brakes, Hydraulic">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM12 5.5v1M12 17.5v1M5.5 12h1M17.5 12h1"/></svg><a href="/recall/25v391000/">Acura, Honda Brake Pedal Pin Can Shift</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Jun 12, 2025 · Campaign 25V391000 · Model years: 2023, 2024, 2025</p>
@@ -75,7 +81,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2018 2019 2020">
+<article class="card card-high" data-years="2018 2019 2020" data-system="Exterior Lighting">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg><a href="/recall/25v259000/">Acura MDX Tailgate Lights May Fail From Moisture</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Apr 17, 2025 · Campaign 25V259000 · Model years: 2018, 2019, 2020</p>
@@ -83,7 +89,7 @@
 
 </article>
 
-<article class="card card-medium" data-years="2025">
+<article class="card card-medium" data-years="2025" data-system="Back Over Prevention">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h3l2-3h6l2 3h3v11H4zM12 10a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z"/></svg><a href="/recall/25v032000/">Acura MDX Touchscreen May Go Blank, Hiding Camera</a>
 <span class="sev sev-medium">medium</span></h2>
 <p class="meta">Reported Jan 23, 2025 · Campaign 25V032000 · Model years: 2025</p>
@@ -91,7 +97,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2020 2022">
+<article class="card card-high" data-years="2020 2022" data-system="Air Bags">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM5 21v-6l-1-5h4l3 3M16 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/></svg><a href="/recall/24v064000/">Honda and Acura passenger seat sensor may crack</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Feb 1, 2024 · Campaign 24V064000 · Model years: 2020, 2022</p>
@@ -99,7 +105,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2018 2019 2020">
+<article class="card card-high" data-years="2018 2019 2020" data-system="Fuel System, Gasoline">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16M3 21h12M6 7h6v4H6zM14 9h2a2 2 0 0 1 2 2v6a1.5 1.5 0 0 0 3 0V9l-3-3"/></svg><a href="/recall/23v858000/">Honda and Acura Fuel Pump May Fail</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Dec 18, 2023 · Campaign 23V858000 · Model years: 2018, 2019, 2020</p>
@@ -107,7 +113,7 @@
 
 </article>
 
-<article class="card card-critical" data-years="2018 2019 2020">
+<article class="card card-critical" data-years="2018 2019 2020" data-system="Engine and Engine Cooling">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 8h8l2 3h3v6h-3l-2 2H8l-2-2H4v-5h2zM9 8V5h4v3"/></svg><a href="/recall/23v751000/">Acura, Honda Engine Bearing May Wear and Seize</a>
 <span class="sev sev-critical">critical</span></h2>
 <p class="meta">Reported Nov 13, 2023 · Campaign 23V751000 · Model years: 2018, 2019, 2020</p>
@@ -115,7 +121,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2020">
+<article class="card card-high" data-years="2020" data-system="Service Brakes, Hydraulic">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM12 5.5v1M12 17.5v1M5.5 12h1M17.5 12h1"/></svg><a href="/recall/23v458000/">Honda, Acura Models: Brake Master Cylinder May Separate</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Jun 29, 2023 · Campaign 23V458000 · Model years: 2020</p>
@@ -123,7 +129,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2019 2020">
+<article class="card card-high" data-years="2019 2020" data-system="Fuel System, Gasoline">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16M3 21h12M6 7h6v4H6zM14 9h2a2 2 0 0 1 2 2v6a1.5 1.5 0 0 0 3 0V9l-3-3"/></svg><a href="/recall/21v215000/">Honda, Acura fuel pump may fail, stall engine</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Mar 25, 2021 · Campaign 21V215000 · Model years: 2019, 2020</p>
@@ -131,7 +137,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2018 2019">
+<article class="card card-high" data-years="2018 2019" data-system="Engine and Engine Cooling">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 8h8l2 3h3v6h-3l-2 2H8l-2-2H4v-5h2zM9 8V5h4v3"/></svg><a href="/recall/19v298000/">Honda and Acura Models: Timing Belt May Fail</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Apr 12, 2019 · Campaign 19V298000 · Model years: 2018, 2019</p>
@@ -139,7 +145,7 @@
 
 </article>
 
-<article class="card card-medium" data-years="2018 2019">
+<article class="card card-medium" data-years="2018 2019" data-system="Exterior Lighting">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg><a href="/recall/19v256000/">Acura MDX Taillights May Fail From Moisture</a>
 <span class="sev sev-medium">medium</span></h2>
 <p class="meta">Reported Mar 28, 2019 · Campaign 19V256000 · Model years: 2018, 2019</p>
@@ -147,7 +153,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2018">
+<article class="card card-high" data-years="2018" data-system="Fuel System, Other">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16M3 21h12M6 7h6v4H6zM14 9h2a2 2 0 0 1 2 2v6a1.5 1.5 0 0 0 3 0V9l-3-3"/></svg><a href="/recall/19v060000/">Acura MDX, TLX Fuel Pump May Cause Engine Stall</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Jan 29, 2019 · Campaign 19V060000 · Model years: 2018</p>
@@ -155,7 +161,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2018 2019">
+<article class="card card-high" data-years="2018 2019" data-system="Service Brakes, Hydraulic">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM12 5.5v1M12 17.5v1M5.5 12h1M17.5 12h1"/></svg><a href="/recall/18v777000/">Acura and Honda Models Have Reduced Brake Performance</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Nov 1, 2018 · Campaign 18V777000 · Model years: 2018, 2019</p>
@@ -163,7 +169,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2018">
+<article class="card card-high" data-years="2018" data-system="Seats">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3h4v10h7v3H7zM7 16v5M17 16v5"/></svg><a href="/recall/18v221000/">Honda and Acura Power Seats May Detach</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Apr 5, 2018 · Campaign 18V221000 · Model years: 2018</p>
@@ -173,21 +179,60 @@
 
 <h2>Acura problem guides that cover the MDX</h2>
 <ul class="list"><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16M3 21h12M6 7h6v4H6zM14 9h2a2 2 0 0 1 2 2v6a1.5 1.5 0 0 0 3 0V9l-3-3"/></svg><a href="/guides/acura-fuel-system-gasoline-recalls/">Acura Fuel System Recalls Involving Stalling, Leaks and Gauge Errors</a> <small class="meta">· 6 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM12 5.5v1M12 17.5v1M5.5 12h1M17.5 12h1"/></svg><a href="/guides/acura-service-brakes-hydraulic-recalls/">Acura Hydraulic Brake Recalls Involving Pressure Loss and Pedal Problems</a> <small class="meta">· 6 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 10a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM3.5 10.5 10 12M20.5 10.5 14 12M12 14v7"/></svg><a href="/guides/acura-steering-recalls/">Acura Steering Problems: Binding Gears and Loss of Power Assist</a> <small class="meta">· 4 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h3l2-3h6l2 3h3v11H4zM12 10a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z"/></svg><a href="/guides/acura-back-over-prevention-recalls/">Acura Rearview Camera Recalls for Blank or Distorted Screens</a> <small class="meta">· 3 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3h4v10h7v3H7zM7 16v5M17 16v5"/></svg><a href="/guides/acura-seats-recalls/">Acura Driver Seat Recalls for Loose Frames and Rivets</a> <small class="meta">· 3 recalls</small></li></ul>
-<h2>MDX model years compared</h2>
-<p>Recalls and NHTSA owner complaints for each model year, side by side. Complaints are unverified owner reports, and better-selling or older years naturally collect more — read this as a record, not a ranking.</p>
-<div class="scroll"><table class="data"><tr><th>Model year</th><th>Recalls</th><th>High / critical</th><th>Do-not-drive / park-outside</th><th>Complaints</th><th>Crashes</th><th>Fires</th><th>Injuries</th></tr>
-<tr><td><a href="/used/acura/mdx/2018/">2018</a></td><td>10</td><td>9</td><td>0</td><td>165</td><td>3</td><td>4</td><td>3</td></tr><tr><td><a href="/used/acura/mdx/2019/">2019</a></td><td>9</td><td>8</td><td>0</td><td>185</td><td>4</td><td>3</td><td>3</td></tr><tr><td><a href="/used/acura/mdx/2020/">2020</a></td><td>8</td><td>8</td><td>0</td><td>220</td><td>3</td><td>0</td><td>2</td></tr><tr><td><a href="/used/acura/mdx/2022/">2022</a></td><td>3</td><td>3</td><td>0</td><td>148</td><td>6</td><td>2</td><td>4</td></tr><tr><td><a href="/used/acura/mdx/2023/">2023</a></td><td>3</td><td>3</td><td>0</td><td>53</td><td>3</td><td>0</td><td>2</td></tr><tr><td><a href="/used/acura/mdx/2024/">2024</a></td><td>3</td><td>3</td><td>0</td><td>51</td><td>1</td><td>0</td><td>4</td></tr><tr><td><a href="/used/acura/mdx/2025/">2025</a></td><td>3</td><td>2</td><td>0</td><td>152</td><td>2</td><td>0</td><td>5</td></tr><tr><td>2026</td><td>1</td><td>1</td><td>0</td><td>24</td><td>0</td><td>0</td><td>1</td></tr></table></div>
+<section id="year-comparison" aria-labelledby="year-heading" tabindex="-1">
 
+<h2 id="year-heading">Acura MDX model years compared</h2>
+<p>Only years with a recall on file appear here. A campaign can cover several years. <a href="https://www.nhtsa.gov/recalls" rel="nofollow">Check each VIN at NHTSA</a> for unrepaired recalls.</p>
+<p class="meta" id="year-limits">These counts cannot rank safety. Older years have had more time to accumulate reports, and the totals do not account for how many vehicles were sold. Owner complaints are unverified. High and critical ratings come from this site.</p>
+<div id="year-picker" hidden>
+  <table class="year-pair" aria-describedby="year-limits">
+    <caption class="sr">Compare two MDX model years</caption>
+    <thead><tr><th scope="col">Model year</th>
+      <th scope="col">
+        <label class="sr" for="compare-1">First model year</label>
+        <select id="compare-1"><option value="2026">2026</option><option value="2025">2025</option><option value="2024">2024</option><option value="2023">2023</option><option value="2022">2022</option><option value="2020">2020</option><option value="2019">2019</option><option value="2018">2018</option></select>
+      </th><th scope="col">
+        <label class="sr" for="compare-2">Second model year</label>
+        <select id="compare-2"><option value="2026">2026</option><option value="2025">2025</option><option value="2024">2024</option><option value="2023">2023</option><option value="2022">2022</option><option value="2020">2020</option><option value="2019">2019</option><option value="2018">2018</option></select>
+      </th>
+    </tr></thead>
+    <tbody></tbody>
+  </table>
+  <p class="sr" role="status" id="year-summary"></p>
+  <div id="year-warnings"></div>
+  <div id="year-overlap"></div>
+</div>
+<h3>All MDX model years on file</h3>
+
+<div class="scroll year-archive" role="region" aria-label="Model year records. Scroll horizontally to see all columns." tabindex="0">
+<table class="data" id="year-records">
+<caption class="sr">Recalls and owner complaints for each MDX model year</caption>
+<thead><tr><th scope="col">Model year</th><th scope="col" data-metric="Recall campaigns">Recalls</th><th scope="col" data-metric="High or critical">High / critical</th><th scope="col" data-metric="Urgent advisories">Do-not-drive / park-outside</th><th scope="col" data-metric="Owner complaints">Complaints</th><th scope="col" data-metric="Reports of crashes">Crash reports</th><th scope="col" data-metric="Reports of fires">Fire reports</th><th scope="col" data-metric="Reported injuries">Injuries</th></tr></thead>
+<tbody>
+<tr data-model-year="2018"><th scope="row"><a href="/used/acura/mdx/2018/">2018</a></th><td>10</td><td>9</td><td>0</td><td>165</td><td>3</td><td>4</td><td>3</td></tr>
+<tr data-model-year="2019"><th scope="row"><a href="/used/acura/mdx/2019/">2019</a></th><td>9</td><td>8</td><td>0</td><td>185</td><td>4</td><td>3</td><td>3</td></tr>
+<tr data-model-year="2020"><th scope="row"><a href="/used/acura/mdx/2020/">2020</a></th><td>8</td><td>8</td><td>0</td><td>220</td><td>3</td><td>0</td><td>2</td></tr>
+<tr data-model-year="2022"><th scope="row"><a href="/used/acura/mdx/2022/">2022</a></th><td>3</td><td>3</td><td>0</td><td>148</td><td>6</td><td>2</td><td>4</td></tr>
+<tr data-model-year="2023"><th scope="row"><a href="/used/acura/mdx/2023/">2023</a></th><td>3</td><td>3</td><td>0</td><td>53</td><td>3</td><td>0</td><td>2</td></tr>
+<tr data-model-year="2024"><th scope="row"><a href="/used/acura/mdx/2024/">2024</a></th><td>3</td><td>3</td><td>0</td><td>51</td><td>1</td><td>0</td><td>4</td></tr>
+<tr data-model-year="2025"><th scope="row"><a href="/used/acura/mdx/2025/">2025</a></th><td>3</td><td>2</td><td>0</td><td>152</td><td>2</td><td>0</td><td>5</td></tr>
+<tr data-model-year="2026"><th scope="row">2026</th><td>1</td><td>1</td><td>0</td><td>24</td><td>0</td><td>0</td><td>1</td></tr>
+</tbody>
+</table></div>
+
+</section>
 <h2>Acura MDX recall questions</h2>
 <h3>How many recalls does the Acura MDX have?</h3><p>NHTSA lists 16 safety recalls covering the 2018–2026 Acura MDX. 14 of them are rated high or critical on this site. The most recent is &#34;Acura MDX and TLX May Lose Power Steering Assistance&#34; (NHTSA campaign 26V721000), reported Oct 29, 2026.</p><h3>Which Acura MDX model year has the most recalls?</h3><p>The 2018 Acura MDX has the most, with 10 recalls. The 2026 model year has the fewest of the years we cover, with 1. Newer model years have had less time to collect recalls, so a low count on a recent year is not a guarantee.</p><h3>Is there a do-not-drive or park-outside recall on the Acura MDX?</h3><p>No. None of the 16 Acura MDX recalls on file carries a do-not-drive or park-outside advisory from NHTSA.</p><h3>How do I check whether my Acura MDX has an open recall?</h3><p>Enter your 17-character VIN at nhtsa.gov/recalls. A recall often applies to only some vehicles of a model year, and the VIN lookup shows the ones still unrepaired on your car. Recall repairs are free at any franchised Acura dealer, including for second owners.</p>
 <h2>Buying a used MDX?</h2>
 <p>Recalls and complaint record for one model year at a time:</p>
 <ul class="tags"><li><a href="/used/acura/mdx/2018/">2018 MDX</a></li><li><a href="/used/acura/mdx/2019/">2019 MDX</a></li><li><a href="/used/acura/mdx/2020/">2020 MDX</a></li><li><a href="/used/acura/mdx/2022/">2022 MDX</a></li><li><a href="/used/acura/mdx/2023/">2023 MDX</a></li><li><a href="/used/acura/mdx/2024/">2024 MDX</a></li><li><a href="/used/acura/mdx/2025/">2025 MDX</a></li></ul>
 
+
 </main>
 <footer>
 <p>Recall data is published by the U.S. National Highway Traffic Safety Administration (NHTSA). Plain-English explanations are generated automatically and may contain errors — always confirm with the official notice and your dealer.</p>
 <p><a href="/recall-help/">How recalls work</a> · <a href="/articles/">Articles</a> · <a href="/articles/recall-data/">Recall data</a> · <a href="/watchlist/">Watchlist</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="https://www.nhtsa.gov/recalls" rel="nofollow">Official NHTSA recall search</a></p>
+
 </footer>
 </body>
 </html>

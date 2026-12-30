@@ -1,0 +1,29 @@
+.finder #vin-form{border-top:1px solid var(--line);margin-top:14px;padding-top:14px}
+#vin-form input{letter-spacing:normal;text-transform:none}
+#vin-scope{font-size:.94rem;margin:10px 0 0}
+#vin-scope a,.owner-tools a:first-child{font-weight:650}
+.owner-tools{display:flex;align-items:center;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;margin:15px 3px 0}
+#garage{border:1px solid var(--line);border-radius:14px;padding:15px 18px;margin:18px 0;scroll-margin-top:1rem}
+#garage h2{margin:0;font-size:1.2rem}
+#garage p{margin:6px 0}
+#garage p:empty{display:none}
+#garage-list{margin:2px 0 12px}
+#garage-list .garage-car{flex:1 1 50%;min-width:0}
+#garage-list .garage-car strong,#garage-list .garage-car small{display:block}
+#garage-list .garage-updates{flex-basis:100%;font-size:.94rem}
+#garage-list .garage-updates a{text-decoration:underline;display:inline-block;margin:4px 10px 4px 0}
+#garage-list button{padding:8px 3px;min-height:40px;font-size:.9rem}
+#garage-list button:hover{color:var(--acc)}
+#garage-controls{padding:12px 14px;border-radius:10px;background:var(--soft);margin-bottom:10px}
+#garage-controls .btn{font-weight:600;line-height:1.35}
+#garage-controls .btn:disabled{cursor:default;color:var(--mut)}
+#garage-controls .btn[aria-pressed=true]{border-color:var(--acc)}
+@media(max-width:520px){
+  .hero .finder,#garage{padding:12px}
+  #vin-form label{flex-basis:100%}
+  #vin-form input{flex:1 1 165px;width:100%}
+  #vin-form button,#finder button{flex-grow:1}
+  #garage-list .garage-car{flex-basis:100%}
+  #garage-list button{margin-left:0;margin-right:12px}
+}
+@media print{.owner-tools{display:none}}

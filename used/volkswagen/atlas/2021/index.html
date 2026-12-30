@@ -23,47 +23,94 @@
 <link rel="apple-touch-icon" href="/static/icon-180.png">
 <link rel="manifest" href="/static/site.webmanifest">
 <meta name="theme-color" content="#0b5cad">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3358414473818222" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="/static/style.css">
+<meta name="google-adsense-account" content="ca-pub-3358414473818222">
+
+
+<link rel="stylesheet" href="/static/style.css?v=20261231">
 <link rel="alternate" type="application/rss+xml" title="Car Recall Tracker — new recalls" href="/feed.xml">
-<script src="/static/app.js" defer></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Buying a used 2021 Volkswagen Atlas? 18 recalls to check first","description":"The 2021 Volkswagen Atlas has 18 recalls in this group. Steering knuckle failure carries a stop-driving instruction for affected vehicles; wheel attachment, fire risks, and airbag deactivation also stand out. Other campaigns cover seat frame welds, headlight aim, cameras, tire pressure...","dateModified":"2026-09-11","mainEntityOfPage":"https://carrecalltracker.com/used/volkswagen/atlas/2021/","image":"https://carrecalltracker.com/static/og.png","author":{"@type":"Organization","name":"Car Recall Tracker","url":"https://carrecalltracker.com/about/"},"publisher":{"@type":"Organization","name":"Car Recall Tracker","logo":{"@type":"ImageObject","url":"https://carrecalltracker.com/static/icon-512.png"}},"about":"2021 Volkswagen Atlas"}</script>
+<script src="/static/app.js?v=20261231" defer></script>
+<script src="/static/alerts.js?v=20261231" defer></script>
+
+<link rel="stylesheet" href="/static/buyer.css">
+<script src="/static/buyer.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Buying a used 2021 Volkswagen Atlas? 18 recalls to check first","description":"The 2021 Volkswagen Atlas has 18 recalls in this group. Steering knuckle failure carries a stop-driving instruction for affected vehicles; wheel attachment, fire risks, and airbag deactivation also stand out. Other campaigns cover seat frame welds, headlight aim, cameras, tire pressure...","dateModified":"2026-12-31","mainEntityOfPage":"https://carrecalltracker.com/used/volkswagen/atlas/2021/","image":"https://carrecalltracker.com/static/og.png","author":{"@type":"Organization","name":"Car Recall Tracker","url":"https://carrecalltracker.com/about/"},"publisher":{"@type":"Organization","name":"Car Recall Tracker","logo":{"@type":"ImageObject","url":"https://carrecalltracker.com/static/icon-512.png"}},"about":"2021 Volkswagen Atlas"}</script>
+
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><a class="brand" href="/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M16 5 7 8.5v7c0 5.6 3.8 10.4 9 12 5.2-1.6 9-6.400 9-12v-7z" fill="var(--bg)"/><path d="m11.5 16 3.2 3.2 5.8-6.400" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"/></svg>Car Recall Tracker</a>
-<nav aria-label="Main"><a href="/#makes">Makes</a> <a href="/guides/">Guides</a> <a href="/articles/">Articles</a> <a href="/latest/">Latest</a> <a href="/do-not-drive/">Do not drive</a> <a href="/recall-help/">Help</a></nav></header>
+<nav aria-label="Main"><a href="/#makes">Makes</a> <a href="/used/">Used cars</a> <a href="/guides/">Guides</a> <a href="/articles/">Articles</a> <a href="/latest/">Latest</a> <a href="/do-not-drive/">Do not drive</a> <a href="/recall-help/">Help</a></nav></header>
 <main id="main">
 
 <p class="crumb"><a href="/">Home</a> › <a href="/volkswagen/">Volkswagen</a> › <a href="/volkswagen/atlas/">Atlas</a> › Used 2021</p>
 <h1>Buying a used 2021 Volkswagen Atlas? Check these 18 recalls first</h1>
 <p class="meta">18 NHTSA recalls · 470 owner complaints on file · 1 do-not-drive</p>
+<div class="buyer-links">
+  <a href="#buyer-checklist">Buyer’s checklist</a>
+  <a href="#campaigns">All 18 campaigns</a>
+  <a href="/volkswagen/atlas/?year=2021#year-comparison">Compare model years</a>
+</div>
+<section id="buyer-checklist" aria-labelledby="buyer-title">
+  <div class="buyer-heading">
+    <div><p class="buyer-kicker">2021 Volkswagen Atlas</p><h2 id="buyer-title">Buyer’s recall checklist</h2></div>
+    <button type="button" id="buyer-print" class="btn" hidden>Print one page / Save PDF</button>
+  </div>
+  <noscript>Use your browser’s Print command to print this checklist.</noscript>
+  <p class="buyer-intro">These 18 campaigns cover this model year. Only some may apply to the vehicle you’re considering. Check its VIN before a test drive.</p>
+  
+  <p class="buyer-urgent"><strong>Check these notices first.</strong>
+    
+      <span><a href="/recall/20v712000/">20V712000</a> (do not drive)</span>
+    
+    Confirm whether they apply with a Volkswagen dealer and follow the manufacturer’s instructions.</p>
+  
+  <div class="buyer-tools" hidden>
+    <output id="buyer-count" aria-live="polite"></output>
+    <button type="button" id="buyer-clear" disabled>Clear checks</button>
+  </div>
+  <h3>Verify the vehicle</h3>
+  <label><input type="checkbox" autocomplete="off"><span>Match the seller’s 17-character VIN to the one on the vehicle and its registration.</span></label>
+  <label><input type="checkbox" autocomplete="off"><span>Look up the VIN at NHTSA and record each unrepaired recall. Recent campaigns may take time to appear. Check with a dealer about any missing results.</span></label>
+  <p class="buyer-vin"><a href="https://www.nhtsa.gov/recalls" target="_blank" rel="noopener noreferrer nofollow">Look up a VIN at NHTSA<span class="sr"> (opens a new tab)</span></a> <span>nhtsa.gov/recalls</span></p>
+  <h3>Ask the seller</h3>
+  <label><input type="checkbox" autocomplete="off"><span>Can you show a repair order with this VIN, the campaign number and the completion date?</span></label>
+  <label><input type="checkbox" autocomplete="off"><span>Which repairs are still pending? Who will arrange them, and when? Confirm the plan with a Volkswagen dealer.</span></label>
+  <h3>Review with the dealer or inspector</h3>
+  <label><input type="checkbox" autocomplete="off"><span>Confirm applicability and completion of the stop-driving steering knuckle recall.</span></label><label><input type="checkbox" autocomplete="off"><span>Obtain airbag, wheel attachment, and fire-risk recall completion records.</span></label><label><input type="checkbox" autocomplete="off"><span>Ask for electrical fault, braking, and engine repair history.</span></label>
+  <p class="buyer-note">Checks track your review only. This page does not save your answers or verify repairs.</p>
+  <div class="buyer-paper">
+    <h3>Campaign numbers for this model year</h3>
+    <p class="buyer-numbers"><span>20V712000</span> <span>21V616000</span> <span>22V245000</span> <span>20V702000</span> <span>21V026000</span> <span>21V132000</span> <span>21V812000</span> <span>21V892000</span> <span>22V152000</span> <span>23V215000</span> <span>24V464000</span> <span>26V590000</span> <span>20V504000</span> <span>20V505000</span> <span>22V514000</span> <span>22V815000</span> <span>20V716000</span> <span>22V086000</span> </p>
+    <h3>Notes from your visit</h3>
+    <table><thead><tr><th scope="col">Campaign</th><th scope="col">Repair record or dealer response</th><th scope="col">Follow-up date</th></tr></thead>
+    <tbody><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr></tbody></table>
+    <p>Source data from NHTSA · Car Recall Tracker<br>https://carrecalltracker.com/used/volkswagen/atlas/2021/</p>
+  </div>
+</section>
+
+<h2>What to check on a 2021 Volkswagen Atlas</h2>
 <p>The 2021 Volkswagen Atlas has 18 recalls in this group. Steering knuckle failure carries a stop-driving instruction for affected vehicles; wheel attachment, fire risks, and airbag deactivation also stand out. Other campaigns cover seat frame welds, headlight aim, cameras, tire pressure monitoring software, and labeling. The 470 NHTSA owner complaints are unverified reports, led by electrical system at 144, service brakes at 95, engine at 83, and unknown or other at 77. The record lists 12 injuries.</p>
-<p><button type="button" class="save" id="garage-save" data-mk="VOLKSWAGEN" data-mo="ATLAS" data-n="48" data-keep="1" hidden>☆ Save to My Garage</button> <small class="meta" id="garage-note"></small></p>
-<h2>Before you buy</h2>
-<ol><li>Get the 17-character VIN from the seller and run it at <a href="https://www.nhtsa.gov/recalls" rel="nofollow">nhtsa.gov/recalls</a>. It shows which recalls are still <em>unrepaired</em> on that exact car.</li>
-<li>Confirm applicability and completion of the stop-driving steering knuckle recall.</li><li>Obtain airbag, wheel attachment, and fire-risk recall completion records.</li><li>Ask for electrical fault, braking, and engine repair history.</li>
-<li>Open recalls are repaired free at any Volkswagen dealer, whoever owns the car — an open recall is a to-do item, not a bill.</li></ol>
-<h2>Recalls covering the 2021 Volkswagen Atlas</h2>
-<table class="data"><tr><th>Recall</th><th>Area</th><th>Severity</th></tr>
-<tr><td><a href="/recall/20v712000/">Volkswagen Atlas Steering Knuckle May Fail</a> <strong>· do not drive</strong></td><td>Steering</td><td><span class="sev sev-critical">critical</span></td></tr>
-<tr><td><a href="/recall/21v616000/">VW Atlas Relay Defect May Cause Fire</a></td><td>Electrical System</td><td><span class="sev sev-critical">critical</span></td></tr>
-<tr><td><a href="/recall/22v245000/">Volkswagen Atlas Fuel Injector Fire Risk</a></td><td>Fuel System, Gasoline</td><td><span class="sev sev-critical">critical</span></td></tr>
-<tr><td><a href="/recall/20v702000/">Volkswagen Atlas Continental Tire Failure Risk</a></td><td>Tires</td><td><span class="sev sev-high">high</span></td></tr>
-<tr><td><a href="/recall/21v026000/">VW Atlas Front Steering Knuckle May Fracture</a></td><td>Steering</td><td><span class="sev sev-high">high</span></td></tr>
-<tr><td><a href="/recall/21v132000/">Volkswagen Atlas Wheels May Separate From Vehicle</a></td><td>Wheels</td><td><span class="sev sev-high">high</span></td></tr>
-<tr><td><a href="/recall/21v812000/">VW Atlas and Passat Front Wheel Bolts May Loosen</a></td><td>Wheels</td><td><span class="sev sev-high">high</span></td></tr>
-<tr><td><a href="/recall/21v892000/">VW Atlas AC Drain Tube May Leak Near Airbag Module</a></td><td>Visibility</td><td><span class="sev sev-high">high</span></td></tr>
-<tr><td><a href="/recall/22v152000/">Volkswagen Atlas Side Air Bag Deployment Delay</a></td><td>Air Bags</td><td><span class="sev sev-high">high</span></td></tr>
-<tr><td><a href="/recall/23v215000/">VW Atlas Passenger Air Bag Can Deactivate</a></td><td>Air Bags</td><td><span class="sev sev-high">high</span></td></tr>
-<tr><td><a href="/recall/24v464000/">Volkswagen Atlas passenger airbag may switch off when seat occupied</a></td><td>Air Bags</td><td><span class="sev sev-high">high</span></td></tr>
-<tr><td><a href="/recall/26v590000/">Volkswagen Atlas And Tiguan Steering Bolt May Break</a></td><td>Steering</td><td><span class="sev sev-high">high</span></td></tr>
-<tr><td><a href="/recall/20v504000/">VW Atlas Headlight Aimed Too Low</a></td><td>Exterior Lighting</td><td><span class="sev sev-medium">medium</span></td></tr>
-<tr><td><a href="/recall/20v505000/">Audi, VW Front Seat Frame Weld Defect</a></td><td>Seats</td><td><span class="sev sev-medium">medium</span></td></tr>
-<tr><td><a href="/recall/22v514000/">Volkswagen Rearview Camera May Fail To Display</a></td><td>Back Over Prevention</td><td><span class="sev sev-medium">medium</span></td></tr>
-<tr><td><a href="/recall/22v815000/">Volkswagen and Audi Tire Pressure Monitor Software Issue</a></td><td>Tires</td><td><span class="sev sev-medium">medium</span></td></tr>
-<tr><td><a href="/recall/20v716000/">Volkswagen Rearview Camera May Fail or Freeze</a></td><td>Back Over Prevention</td><td><span class="sev sev-low">low</span></td></tr>
-<tr><td><a href="/recall/22v086000/">Volkswagen Atlas Missing Weight Limit Label With Side Steps</a></td><td>Equipment</td><td><span class="sev sev-low">low</span></td></tr>
+<p><button type="button" class="save" id="garage-save" data-mk="VOLKSWAGEN" data-mo="ATLAS" data-n="48" data-year="2021" data-campaigns="20V712000 21V616000 22V245000 20V702000 21V026000 21V132000 21V812000 21V892000 22V152000 23V215000 24V464000 26V590000 20V504000 20V505000 22V514000 22V815000 20V716000 22V086000" hidden>☆ Save to My Garage</button> <small class="meta" id="garage-note"></small></p>
+<h2 id="campaigns">Recalls covering the 2021 Volkswagen Atlas</h2>
+<table class="data buyer-campaigns"><tr><th scope="col">Recall</th><th scope="col">Area</th><th scope="col">Severity</th></tr>
+<tr><td><a href="/recall/20v712000/">Volkswagen Atlas Steering Knuckle May Fail</a> <small class="meta">20V712000</small> <strong>· do not drive</strong></td><td>Steering</td><td><span class="sev sev-critical">critical</span></td></tr>
+<tr><td><a href="/recall/21v616000/">VW Atlas Relay Defect May Cause Fire</a> <small class="meta">21V616000</small></td><td>Electrical System</td><td><span class="sev sev-critical">critical</span></td></tr>
+<tr><td><a href="/recall/22v245000/">Volkswagen Atlas Fuel Injector Fire Risk</a> <small class="meta">22V245000</small></td><td>Fuel System, Gasoline</td><td><span class="sev sev-critical">critical</span></td></tr>
+<tr><td><a href="/recall/20v702000/">Volkswagen Atlas Continental Tire Failure Risk</a> <small class="meta">20V702000</small></td><td>Tires</td><td><span class="sev sev-high">high</span></td></tr>
+<tr><td><a href="/recall/21v026000/">VW Atlas Front Steering Knuckle May Fracture</a> <small class="meta">21V026000</small></td><td>Steering</td><td><span class="sev sev-high">high</span></td></tr>
+<tr><td><a href="/recall/21v132000/">Volkswagen Atlas Wheels May Separate From Vehicle</a> <small class="meta">21V132000</small></td><td>Wheels</td><td><span class="sev sev-high">high</span></td></tr>
+<tr><td><a href="/recall/21v812000/">VW Atlas and Passat Front Wheel Bolts May Loosen</a> <small class="meta">21V812000</small></td><td>Wheels</td><td><span class="sev sev-high">high</span></td></tr>
+<tr><td><a href="/recall/21v892000/">VW Atlas AC Drain Tube May Leak Near Airbag Module</a> <small class="meta">21V892000</small></td><td>Visibility</td><td><span class="sev sev-high">high</span></td></tr>
+<tr><td><a href="/recall/22v152000/">Volkswagen Atlas Side Air Bag Deployment Delay</a> <small class="meta">22V152000</small></td><td>Air Bags</td><td><span class="sev sev-high">high</span></td></tr>
+<tr><td><a href="/recall/23v215000/">VW Atlas Passenger Air Bag Can Deactivate</a> <small class="meta">23V215000</small></td><td>Air Bags</td><td><span class="sev sev-high">high</span></td></tr>
+<tr><td><a href="/recall/24v464000/">Volkswagen Atlas passenger airbag may switch off when seat occupied</a> <small class="meta">24V464000</small></td><td>Air Bags</td><td><span class="sev sev-high">high</span></td></tr>
+<tr><td><a href="/recall/26v590000/">Volkswagen Atlas And Tiguan Steering Bolt May Break</a> <small class="meta">26V590000</small></td><td>Steering</td><td><span class="sev sev-high">high</span></td></tr>
+<tr><td><a href="/recall/20v504000/">VW Atlas Headlight Aimed Too Low</a> <small class="meta">20V504000</small></td><td>Exterior Lighting</td><td><span class="sev sev-medium">medium</span></td></tr>
+<tr><td><a href="/recall/20v505000/">Audi, VW Front Seat Frame Weld Defect</a> <small class="meta">20V505000</small></td><td>Seats</td><td><span class="sev sev-medium">medium</span></td></tr>
+<tr><td><a href="/recall/22v514000/">Volkswagen Rearview Camera May Fail To Display</a> <small class="meta">22V514000</small></td><td>Back Over Prevention</td><td><span class="sev sev-medium">medium</span></td></tr>
+<tr><td><a href="/recall/22v815000/">Volkswagen and Audi Tire Pressure Monitor Software Issue</a> <small class="meta">22V815000</small></td><td>Tires</td><td><span class="sev sev-medium">medium</span></td></tr>
+<tr><td><a href="/recall/20v716000/">Volkswagen Rearview Camera May Fail or Freeze</a> <small class="meta">20V716000</small></td><td>Back Over Prevention</td><td><span class="sev sev-low">low</span></td></tr>
+<tr><td><a href="/recall/22v086000/">Volkswagen Atlas Missing Weight Limit Label With Side Steps</a> <small class="meta">22V086000</small></td><td>Equipment</td><td><span class="sev sev-low">low</span></td></tr>
 </table>
 
 <h2>What owners have reported to NHTSA</h2>
@@ -77,10 +124,12 @@
 <h2>Other model years</h2>
 <ul class="tags"><li><a href="/used/volkswagen/atlas/2018/">2018</a></li><li><a href="/used/volkswagen/atlas/2019/">2019</a></li><li><a href="/used/volkswagen/atlas/2020/">2020</a></li><li><a href="/used/volkswagen/atlas/2022/">2022</a></li><li><a href="/used/volkswagen/atlas/2023/">2023</a></li><li><a href="/used/volkswagen/atlas/2024/">2024</a></li><li><a href="/used/volkswagen/atlas/2025/">2025</a></li><li><a href="/used/volkswagen/atlas/2026/">2026</a></li><li><a href="/volkswagen/atlas/">All Atlas recalls</a></li></ul>
 
+
 </main>
 <footer>
 <p>Recall data is published by the U.S. National Highway Traffic Safety Administration (NHTSA). Plain-English explanations are generated automatically and may contain errors — always confirm with the official notice and your dealer.</p>
 <p><a href="/recall-help/">How recalls work</a> · <a href="/articles/">Articles</a> · <a href="/articles/recall-data/">Recall data</a> · <a href="/watchlist/">Watchlist</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="https://www.nhtsa.gov/recalls" rel="nofollow">Official NHTSA recall search</a></p>
+
 </footer>
 </body>
 </html>

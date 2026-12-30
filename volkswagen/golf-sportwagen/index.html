@@ -23,16 +23,21 @@
 <link rel="apple-touch-icon" href="/static/icon-180.png">
 <link rel="manifest" href="/static/site.webmanifest">
 <meta name="theme-color" content="#0b5cad">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3358414473818222" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="/static/style.css">
+<meta name="google-adsense-account" content="ca-pub-3358414473818222">
+
+
+<link rel="stylesheet" href="/static/style.css?v=20261231">
 <link rel="alternate" type="application/rss+xml" title="Car Recall Tracker — new recalls" href="/feed.xml">
-<script src="/static/app.js" defer></script>
+<script src="/static/app.js?v=20261231" defer></script>
+<script src="/static/alerts.js?v=20261231" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How many recalls does the Volkswagen Golf SportWagen have?","acceptedAnswer":{"@type":"Answer","text":"NHTSA lists 7 safety recalls covering the 2018\u20132019 Volkswagen Golf SportWagen. 6 of them are rated high or critical on this site. The most recent is \"Audi, VW Fuel Tank Seal May Cause Leaks\" (NHTSA campaign 24V110000), reported Feb 14, 2024."}},{"@type":"Question","name":"Which Volkswagen Golf SportWagen model year has the most recalls?","acceptedAnswer":{"@type":"Answer","text":"The 2018 Volkswagen Golf SportWagen has the most, with 5 recalls. The 2018 model year has the fewest of the years we cover, with 5. Newer model years have had less time to collect recalls, so a low count on a recent year is not a guarantee."}},{"@type":"Question","name":"Is there a do-not-drive or park-outside recall on the Volkswagen Golf SportWagen?","acceptedAnswer":{"@type":"Answer","text":"Yes. 1 Volkswagen Golf SportWagen recall carries a do-not-drive or park-outside advisory from NHTSA: VW and Audi Brake Calipers May Reduce Braking (18V369000). These apply only to the affected vehicles, so check your VIN."}},{"@type":"Question","name":"How do I check whether my Volkswagen Golf SportWagen has an open recall?","acceptedAnswer":{"@type":"Answer","text":"Enter your 17-character VIN at nhtsa.gov/recalls. A recall often applies to only some vehicles of a model year, and the VIN lookup shows the ones still unrepaired on your car. Recall repairs are free at any franchised Volkswagen dealer, including for second owners."}}]}</script>
+<link rel="stylesheet" href="/static/compare.css">
+<script src="/static/compare.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><a class="brand" href="/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M16 5 7 8.5v7c0 5.6 3.8 10.4 9 12 5.2-1.6 9-6.400 9-12v-7z" fill="var(--bg)"/><path d="m11.5 16 3.2 3.2 5.8-6.400" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"/></svg>Car Recall Tracker</a>
-<nav aria-label="Main"><a href="/#makes">Makes</a> <a href="/guides/">Guides</a> <a href="/articles/">Articles</a> <a href="/latest/">Latest</a> <a href="/do-not-drive/">Do not drive</a> <a href="/recall-help/">Help</a></nav></header>
+<nav aria-label="Main"><a href="/#makes">Makes</a> <a href="/used/">Used cars</a> <a href="/guides/">Guides</a> <a href="/articles/">Articles</a> <a href="/latest/">Latest</a> <a href="/do-not-drive/">Do not drive</a> <a href="/recall-help/">Help</a></nav></header>
 <main id="main">
 
 <p class="crumb"><a href="/">Home</a> › <a href="/volkswagen/">Volkswagen</a> › Golf SportWagen</p>
@@ -40,10 +45,11 @@
 <p class="lead">7 recalls covering model years 2018, 2019. To check whether <em>your</em> vehicle is affected, look up your 17-character VIN at <a href="https://www.nhtsa.gov/recalls" rel="nofollow">nhtsa.gov/recalls</a> — a recall may apply only to some vehicles of a given year.</p>
 <p><button type="button" class="save" id="garage-save" data-mk="VOLKSWAGEN" data-mo="GOLF SPORTWAGEN" data-n="7" hidden>☆ Save to My Garage</button> <small class="meta" id="garage-note"></small></p>
 <ul class="stats"><li><strong>7</strong> recalls</li><li><strong>6</strong> rated high or critical</li><li class="st-warn"><strong>1</strong> do-not-drive / park-outside</li><li><strong>22</strong> owner complaints</li><li><strong>Feb 14, 2024</strong> newest recall</li></ul>
+<p class="year-jump noprint"><a href="#year-comparison">Compare Golf SportWagen model years <span aria-hidden="true">↓</span></a></p>
 <div class="chips" role="group" aria-label="Filter by model year"><button type="button" data-year-chip="" aria-pressed="true">All years</button><button type="button" data-year-chip="2018" aria-pressed="false">2018 <small>5</small></button><button type="button" data-year-chip="2019" aria-pressed="false">2019 <small>5</small></button></div>
 <p id="year-count" class="meta" role="status"></p>
 
-<article class="card card-critical" data-years="2018 2019">
+<article class="card card-critical" data-years="2018 2019" data-system="Fuel System, Gasoline">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16M3 21h12M6 7h6v4H6zM14 9h2a2 2 0 0 1 2 2v6a1.5 1.5 0 0 0 3 0V9l-3-3"/></svg><a href="/recall/24v110000/">Audi, VW Fuel Tank Seal May Cause Leaks</a>
 <span class="sev sev-critical">critical</span></h2>
 <p class="meta">Reported Feb 14, 2024 · Campaign 24V110000 · Model years: 2018, 2019</p>
@@ -51,7 +57,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2019">
+<article class="card card-high" data-years="2019" data-system="Electrical System">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><a href="/recall/23v604000/">VW Golf, GTI, Jetta Ignition Switch Can Fail</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Aug 30, 2023 · Campaign 23V604000 · Model years: 2019</p>
@@ -59,7 +65,7 @@
 
 </article>
 
-<article class="card card-medium" data-years="2019">
+<article class="card card-medium" data-years="2019" data-system="Tires">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 3v5M12 16v5M3 12h5M16 12h5"/></svg><a href="/recall/22v815000/">Volkswagen and Audi Tire Pressure Monitor Software Issue</a>
 <span class="sev sev-medium">medium</span></h2>
 <p class="meta">Reported Oct 31, 2022 · Campaign 22V815000 · Model years: 2019</p>
@@ -67,7 +73,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2018 2019">
+<article class="card card-high" data-years="2018 2019" data-system="Electrical System">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><a href="/recall/19v615000/">Volkswagen Jetta and Golf key removable when not in Park</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Aug 22, 2019 · Campaign 19V615000 · Model years: 2018, 2019</p>
@@ -75,7 +81,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2018 2019">
+<article class="card card-high" data-years="2018 2019" data-system="Suspension">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3h8M8 21h8M8 6l8 2-8 3 8 3-8 3 8 1"/></svg><a href="/recall/19v188000/">Volkswagen Models May Have Rear Coil Spring Fracture</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Mar 6, 2019 · Campaign 19V188000 · Model years: 2018, 2019</p>
@@ -83,7 +89,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2018">
+<article class="card card-high" data-years="2018" data-system="Steering">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 10a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM3.5 10.5 10 12M20.5 10.5 14 12M12 14v7"/></svg><a href="/recall/18v464000/">VW Golf key may remove without shifting to Park</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Jul 11, 2018 · Campaign 18V464000 · Model years: 2018</p>
@@ -91,7 +97,7 @@
 
 </article>
 
-<article class="card card-critical" data-years="2018">
+<article class="card card-critical" data-years="2018" data-system="Service Brakes, Hydraulic" data-stop>
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM12 5.5v1M12 17.5v1M5.5 12h1M17.5 12h1"/></svg><a href="/recall/18v369000/">VW and Audi Brake Calipers May Reduce Braking</a>
 <span class="sev sev-critical">critical</span></h2>
 <p class="meta">Reported Jun 1, 2018 · Campaign 18V369000 · Model years: 2018</p>
@@ -101,21 +107,54 @@
 
 <h2>Volkswagen problem guides that cover the Golf SportWagen</h2>
 <ul class="list"><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><a href="/guides/volkswagen-electrical-system-recalls/">Volkswagen Electrical Recalls Involve Battery Fires and Drive Power Loss</a> <small class="meta">· 18 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16M3 21h12M6 7h6v4H6zM14 9h2a2 2 0 0 1 2 2v6a1.5 1.5 0 0 0 3 0V9l-3-3"/></svg><a href="/guides/volkswagen-fuel-system-gasoline-recalls/">Volkswagen Gasoline Fuel System Recalls Cover Leaks and Engine Stalling</a> <small class="meta">· 10 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM12 5.5v1M12 17.5v1M5.5 12h1M17.5 12h1"/></svg><a href="/guides/volkswagen-service-brakes-hydraulic-recalls/">Volkswagen Hydraulic Brake Recalls Involving Leaks and Reduced Braking</a> <small class="meta">· 7 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3h8M8 21h8M8 6l8 2-8 3 8 3-8 3 8 1"/></svg><a href="/guides/volkswagen-suspension-recalls/">Volkswagen suspension recalls involving loose fasteners and broken rear springs</a> <small class="meta">· 7 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 10a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM3.5 10.5 10 12M20.5 10.5 14 12M12 14v7"/></svg><a href="/guides/volkswagen-steering-recalls/">Volkswagen Steering Recalls Involving Knuckles, Mounting Bolts and Control</a> <small class="meta">· 6 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 3v5M12 16v5M3 12h5M16 12h5"/></svg><a href="/guides/volkswagen-tires-recalls/">Volkswagen tire recalls involving sidewall failures and pressure monitoring</a> <small class="meta">· 3 recalls</small></li></ul>
-<h2>Golf SportWagen model years compared</h2>
-<p>Recalls and NHTSA owner complaints for each model year, side by side. Complaints are unverified owner reports, and better-selling or older years naturally collect more — read this as a record, not a ranking.</p>
-<div class="scroll"><table class="data"><tr><th>Model year</th><th>Recalls</th><th>High / critical</th><th>Do-not-drive / park-outside</th><th>Complaints</th><th>Crashes</th><th>Fires</th><th>Injuries</th></tr>
-<tr><td><a href="/used/volkswagen/golf-sportwagen/2018/">2018</a></td><td>5</td><td>5</td><td>1</td><td>12</td><td>1</td><td>0</td><td>2</td></tr><tr><td><a href="/used/volkswagen/golf-sportwagen/2019/">2019</a></td><td>5</td><td>4</td><td>0</td><td>10</td><td>0</td><td>0</td><td>0</td></tr></table></div>
+<section id="year-comparison" aria-labelledby="year-heading" tabindex="-1">
 
+<h2 id="year-heading">Volkswagen Golf SportWagen model years compared</h2>
+<p>Only years with a recall on file appear here. A campaign can cover several years. <a href="https://www.nhtsa.gov/recalls" rel="nofollow">Check each VIN at NHTSA</a> for unrepaired recalls.</p>
+<p class="meta" id="year-limits">These counts cannot rank safety. Older years have had more time to accumulate reports, and the totals do not account for how many vehicles were sold. Owner complaints are unverified. High and critical ratings come from this site.</p>
+<div id="year-picker" hidden>
+  <table class="year-pair" aria-describedby="year-limits">
+    <caption class="sr">Compare two Golf SportWagen model years</caption>
+    <thead><tr><th scope="col">Model year</th>
+      <th scope="col">
+        <label class="sr" for="compare-1">First model year</label>
+        <select id="compare-1"><option value="2019">2019</option><option value="2018">2018</option></select>
+      </th><th scope="col">
+        <label class="sr" for="compare-2">Second model year</label>
+        <select id="compare-2"><option value="2019">2019</option><option value="2018">2018</option></select>
+      </th>
+    </tr></thead>
+    <tbody></tbody>
+  </table>
+  <p class="sr" role="status" id="year-summary"></p>
+  <div id="year-warnings"></div>
+  <div id="year-overlap"></div>
+</div>
+<h3>All Golf SportWagen model years on file</h3>
+
+<div class="scroll year-archive" role="region" aria-label="Model year records. Scroll horizontally to see all columns." tabindex="0">
+<table class="data" id="year-records">
+<caption class="sr">Recalls and owner complaints for each Golf SportWagen model year</caption>
+<thead><tr><th scope="col">Model year</th><th scope="col" data-metric="Recall campaigns">Recalls</th><th scope="col" data-metric="High or critical">High / critical</th><th scope="col" data-metric="Urgent advisories">Do-not-drive / park-outside</th><th scope="col" data-metric="Owner complaints">Complaints</th><th scope="col" data-metric="Reports of crashes">Crash reports</th><th scope="col" data-metric="Reports of fires">Fire reports</th><th scope="col" data-metric="Reported injuries">Injuries</th></tr></thead>
+<tbody>
+<tr data-model-year="2018"><th scope="row"><a href="/used/volkswagen/golf-sportwagen/2018/">2018</a></th><td>5</td><td>5</td><td>1</td><td>12</td><td>1</td><td>0</td><td>2</td></tr>
+<tr data-model-year="2019"><th scope="row"><a href="/used/volkswagen/golf-sportwagen/2019/">2019</a></th><td>5</td><td>4</td><td>0</td><td>10</td><td>0</td><td>0</td><td>0</td></tr>
+</tbody>
+</table></div>
+
+</section>
 <h2>Volkswagen Golf SportWagen recall questions</h2>
 <h3>How many recalls does the Volkswagen Golf SportWagen have?</h3><p>NHTSA lists 7 safety recalls covering the 2018–2019 Volkswagen Golf SportWagen. 6 of them are rated high or critical on this site. The most recent is &#34;Audi, VW Fuel Tank Seal May Cause Leaks&#34; (NHTSA campaign 24V110000), reported Feb 14, 2024.</p><h3>Which Volkswagen Golf SportWagen model year has the most recalls?</h3><p>The 2018 Volkswagen Golf SportWagen has the most, with 5 recalls. The 2018 model year has the fewest of the years we cover, with 5. Newer model years have had less time to collect recalls, so a low count on a recent year is not a guarantee.</p><h3>Is there a do-not-drive or park-outside recall on the Volkswagen Golf SportWagen?</h3><p>Yes. 1 Volkswagen Golf SportWagen recall carries a do-not-drive or park-outside advisory from NHTSA: VW and Audi Brake Calipers May Reduce Braking (18V369000). These apply only to the affected vehicles, so check your VIN.</p><h3>How do I check whether my Volkswagen Golf SportWagen has an open recall?</h3><p>Enter your 17-character VIN at nhtsa.gov/recalls. A recall often applies to only some vehicles of a model year, and the VIN lookup shows the ones still unrepaired on your car. Recall repairs are free at any franchised Volkswagen dealer, including for second owners.</p>
 <h2>Buying a used Golf SportWagen?</h2>
 <p>Recalls and complaint record for one model year at a time:</p>
 <ul class="tags"><li><a href="/used/volkswagen/golf-sportwagen/2018/">2018 Golf SportWagen</a></li><li><a href="/used/volkswagen/golf-sportwagen/2019/">2019 Golf SportWagen</a></li></ul>
 
+
 </main>
 <footer>
 <p>Recall data is published by the U.S. National Highway Traffic Safety Administration (NHTSA). Plain-English explanations are generated automatically and may contain errors — always confirm with the official notice and your dealer.</p>
 <p><a href="/recall-help/">How recalls work</a> · <a href="/articles/">Articles</a> · <a href="/articles/recall-data/">Recall data</a> · <a href="/watchlist/">Watchlist</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="https://www.nhtsa.gov/recalls" rel="nofollow">Official NHTSA recall search</a></p>
+
 </footer>
 </body>
 </html>

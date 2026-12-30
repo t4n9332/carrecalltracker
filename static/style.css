@@ -113,3 +113,35 @@ table.facts th{width:38%;text-transform:none;font-size:.9rem;background:var(--so
 main{overflow-wrap:break-word}dl.notice dd{overflow-wrap:anywhere}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
 @media print{.skip{display:none}}
+
+/* Buyer tools */
+header.top{flex-wrap:wrap;gap:6px 10px}
+header.top nav{display:flex;align-items:center;flex-wrap:wrap;gap:2px;min-width:0}
+header.top nav a{margin:0;padding:5px 7px}
+.buyer-hub{margin:16px 0 18px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(135deg,var(--hero),var(--blue-bg));padding:24px}
+.buyer-hub .overline{font-size:.78rem;letter-spacing:.1em;color:var(--acc);font-weight:750;margin:0}
+.buyer-hub h1{margin-top:8px;line-height:1.14;font-size:clamp(1.75rem,5vw,2.45rem)}
+.buyer-hub>p{max-width:62ch;margin:12px 0}
+.hub-controls{margin-top:20px}
+.hub-controls label{font-weight:650}
+.hub-controls>div{display:flex;gap:8px;margin-top:5px}
+#used-search{font:inherit;font-size:1.06rem;min-width:0;flex:1;background:var(--bg);border:1px solid var(--mut);border-radius:9px;color:inherit;padding:11px 14px}
+#used-result:empty{display:none}
+.buyer-tip{border-left:4px solid var(--acc);padding:3px 16px;font-size:.95rem}
+.used-make{border-top:1px solid var(--line)}
+.used-make>summary{padding:12px 6px;font-size:1.08rem;margin:0}
+.used-make>summary span{float:right;font-size:.88rem;color:var(--mut);font-weight:400}
+.used-line{display:grid;grid-template-columns:minmax(130px,1fr) 2fr;gap:12px;padding:14px 10px;border-top:1px solid var(--line)}
+.used-line strong{display:block;overflow-wrap:anywhere}
+.compare-link{font-size:.88rem}
+.year-links{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.year-links a{border:1px solid var(--line);padding:7px 12px;border-radius:8px;text-decoration:none;background:var(--soft);font-weight:600;font-variant-numeric:tabular-nums}
+.year-links a:hover,.year-links a:focus-visible{color:var(--bg);background:var(--acc)}
+.title-check,.traffic-choice{background:var(--soft);padding:14px 18px;margin:20px 0;border:1px solid var(--line);border-radius:10px}
+.title-check h2{margin:0;font-size:1.13rem}
+.title-check p,.traffic-choice p{margin:6px 0}
+.history-partner{margin-top:14px;border-top:1px solid var(--line);padding-top:6px;font-size:.95rem;overflow-wrap:anywhere}
+.display-ad{text-align:center;margin:36px auto 6px;max-width:100%}
+.display-ad:has(ins[data-ad-status="unfilled"]){display:none}
+@media(max-width:890px){body>header.top{position:static}header.top nav a{font-size:.9rem;padding:5px}}
+@media(max-width:550px){.used-line{grid-template-columns:1fr;gap:6px}.buyer-hub{padding:16px}.year-links a{font-size:.92rem}}

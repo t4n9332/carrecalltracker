@@ -23,16 +23,21 @@
 <link rel="apple-touch-icon" href="/static/icon-180.png">
 <link rel="manifest" href="/static/site.webmanifest">
 <meta name="theme-color" content="#0b5cad">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3358414473818222" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="/static/style.css">
+<meta name="google-adsense-account" content="ca-pub-3358414473818222">
+
+
+<link rel="stylesheet" href="/static/style.css?v=20261231">
 <link rel="alternate" type="application/rss+xml" title="Car Recall Tracker — new recalls" href="/feed.xml">
-<script src="/static/app.js" defer></script>
+<script src="/static/app.js?v=20261231" defer></script>
+<script src="/static/alerts.js?v=20261231" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How many recalls does the Ford Mustang have?","acceptedAnswer":{"@type":"Answer","text":"NHTSA lists 37 safety recalls covering the 2018\u20132025 Ford Mustang. 26 of them are rated high or critical on this site. The most recent is \"Ford Mustang Wiring Can Cause Power Loss\" (NHTSA campaign 26V547000), reported Aug 25, 2026."}},{"@type":"Question","name":"Which Ford Mustang model year has the most recalls?","acceptedAnswer":{"@type":"Answer","text":"The 2024 Ford Mustang has the most, with 12 recalls. The 2018 model year has the fewest of the years we cover, with 4. Newer model years have had less time to collect recalls, so a low count on a recent year is not a guarantee."}},{"@type":"Question","name":"Is there a do-not-drive or park-outside recall on the Ford Mustang?","acceptedAnswer":{"@type":"Answer","text":"Yes. 1 Ford Mustang recall carries a do-not-drive or park-outside advisory from NHTSA: Ford Mustang Brake Pedal May Be Loose (23V800000). These apply only to the affected vehicles, so check your VIN."}},{"@type":"Question","name":"How do I check whether my Ford Mustang has an open recall?","acceptedAnswer":{"@type":"Answer","text":"Enter your 17-character VIN at nhtsa.gov/recalls. A recall often applies to only some vehicles of a model year, and the VIN lookup shows the ones still unrepaired on your car. Recall repairs are free at any franchised Ford dealer, including for second owners."}}]}</script>
+<link rel="stylesheet" href="/static/compare.css">
+<script src="/static/compare.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><a class="brand" href="/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M16 5 7 8.5v7c0 5.6 3.8 10.4 9 12 5.2-1.6 9-6.400 9-12v-7z" fill="var(--bg)"/><path d="m11.5 16 3.2 3.2 5.8-6.400" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"/></svg>Car Recall Tracker</a>
-<nav aria-label="Main"><a href="/#makes">Makes</a> <a href="/guides/">Guides</a> <a href="/articles/">Articles</a> <a href="/latest/">Latest</a> <a href="/do-not-drive/">Do not drive</a> <a href="/recall-help/">Help</a></nav></header>
+<nav aria-label="Main"><a href="/#makes">Makes</a> <a href="/used/">Used cars</a> <a href="/guides/">Guides</a> <a href="/articles/">Articles</a> <a href="/latest/">Latest</a> <a href="/do-not-drive/">Do not drive</a> <a href="/recall-help/">Help</a></nav></header>
 <main id="main">
 
 <p class="crumb"><a href="/">Home</a> › <a href="/ford/">Ford</a> › Mustang</p>
@@ -40,10 +45,11 @@
 <p class="lead">37 recalls covering model years 2018, 2019, 2020, 2021, 2022, 2024, 2025. To check whether <em>your</em> vehicle is affected, look up your 17-character VIN at <a href="https://www.nhtsa.gov/recalls" rel="nofollow">nhtsa.gov/recalls</a> — a recall may apply only to some vehicles of a given year.</p>
 <p><button type="button" class="save" id="garage-save" data-mk="FORD" data-mo="MUSTANG" data-n="37" hidden>☆ Save to My Garage</button> <small class="meta" id="garage-note"></small></p>
 <ul class="stats"><li><strong>37</strong> recalls</li><li><strong>26</strong> rated high or critical</li><li class="st-warn"><strong>1</strong> do-not-drive / park-outside</li><li><strong>676</strong> owner complaints</li><li><strong>Aug 25, 2026</strong> newest recall</li></ul>
+<p class="year-jump noprint"><a href="#year-comparison">Compare Mustang model years <span aria-hidden="true">↓</span></a></p>
 <div class="chips" role="group" aria-label="Filter by model year"><button type="button" data-year-chip="" aria-pressed="true">All years</button><button type="button" data-year-chip="2018" aria-pressed="false">2018 <small>4</small></button><button type="button" data-year-chip="2019" aria-pressed="false">2019 <small>6</small></button><button type="button" data-year-chip="2020" aria-pressed="false">2020 <small>8</small></button><button type="button" data-year-chip="2021" aria-pressed="false">2021 <small>6</small></button><button type="button" data-year-chip="2022" aria-pressed="false">2022 <small>9</small></button><button type="button" data-year-chip="2024" aria-pressed="false">2024 <small>12</small></button><button type="button" data-year-chip="2025" aria-pressed="false">2025 <small>6</small></button></div>
 <p id="year-count" class="meta" role="status"></p>
 
-<article class="card card-high" data-years="2024 2025">
+<article class="card card-high" data-years="2024 2025" data-system="Electrical System">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><a href="/recall/26v547000/">Ford Mustang Wiring Can Cause Power Loss</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Aug 25, 2026 · Campaign 26V547000 · Model years: 2024, 2025</p>
@@ -51,7 +57,7 @@
 
 </article>
 
-<article class="card card-medium" data-years="2024 2025">
+<article class="card card-medium" data-years="2024 2025" data-system="Visibility">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 17a14 14 0 0 1 18 0M3 17h18M12 17 7 8"/></svg><a href="/recall/26v418000/">Ford Mustang Wipers May Fail in Cold Weather</a>
 <span class="sev sev-medium">medium</span></h2>
 <p class="meta">Reported Jun 30, 2026 · Campaign 26V418000 · Model years: 2024, 2025</p>
@@ -59,7 +65,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2019">
+<article class="card card-high" data-years="2019" data-system="Electrical System">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><a href="/recall/26v372000/">Ford Mustang, Lincoln Nautilus, Navigator Instrument Cluster Blank</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Jun 9, 2026 · Campaign 26V372000 · Model years: 2019</p>
@@ -67,7 +73,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2025">
+<article class="card card-high" data-years="2025" data-system="Engine and Engine Cooling">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 8h8l2 3h3v6h-3l-2 2H8l-2-2H4v-5h2zM9 8V5h4v3"/></svg><a href="/recall/26v122000/">Ford Explorer, Mustang, Nautilus EGR Valve Failure</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Mar 3, 2026 · Campaign 26V122000 · Model years: 2025</p>
@@ -75,7 +81,7 @@
 
 </article>
 
-<article class="card card-medium" data-years="2020">
+<article class="card card-medium" data-years="2020" data-system="Back Over Prevention">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h3l2-3h6l2 3h3v11H4zM12 10a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z"/></svg><a href="/recall/25v695000/">Ford and Lincoln rearview cameras may show blank image</a>
 <span class="sev sev-medium">medium</span></h2>
 <p class="meta">Reported Oct 13, 2025 · Campaign 25V695000 · Model years: 2020</p>
@@ -83,7 +89,7 @@
 
 </article>
 
-<article class="card card-medium" data-years="2021 2022">
+<article class="card card-medium" data-years="2021 2022" data-system="Electrical System">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><a href="/recall/25v689000/">Ford Mustang Low Brake Fluid Light May Fail</a>
 <span class="sev sev-medium">medium</span></h2>
 <p class="meta">Reported Oct 10, 2025 · Campaign 25V689000 · Model years: 2021, 2022</p>
@@ -91,7 +97,7 @@
 
 </article>
 
-<article class="card card-medium" data-years="2018 2019">
+<article class="card card-medium" data-years="2018 2019" data-system="Back Over Prevention">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h3l2-3h6l2 3h3v11H4zM12 10a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z"/></svg><a href="/recall/25v572000/">Ford Rearview Camera May Show Distorted Image</a>
 <span class="sev sev-medium">medium</span></h2>
 <p class="meta">Reported Sep 4, 2025 · Campaign 25V572000 · Model years: 2018, 2019</p>
@@ -99,7 +105,7 @@
 
 </article>
 
-<article class="card card-medium" data-years="2024 2025">
+<article class="card card-medium" data-years="2024 2025" data-system="Exterior Lighting">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg><a href="/recall/25v546000/">Ford Mustang Exterior Lights May Stop Working</a>
 <span class="sev sev-medium">medium</span></h2>
 <p class="meta">Reported Aug 22, 2025 · Campaign 25V546000 · Model years: 2024, 2025</p>
@@ -107,7 +113,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2025">
+<article class="card card-high" data-years="2025" data-system="Exterior Lighting">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg><a href="/recall/25v519000/">Ford Mustang, Lincoln Nautilus Headlights May Fail</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Aug 8, 2025 · Campaign 25V519000 · Model years: 2025</p>
@@ -115,7 +121,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2024">
+<article class="card card-high" data-years="2024" data-system="Electrical System">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><a href="/recall/25v516000/">Ford Mustang Instrument Cluster May Not Light Up</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Aug 8, 2025 · Campaign 25V516000 · Model years: 2024</p>
@@ -123,7 +129,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2021 2022">
+<article class="card card-high" data-years="2021 2022" data-system="Fuel System, Gasoline">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16M3 21h12M6 7h6v4H6zM14 9h2a2 2 0 0 1 2 2v6a1.5 1.5 0 0 0 3 0V9l-3-3"/></svg><a href="/recall/25v455000/">Ford, Lincoln fuel pump may fail, stall engine</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Jul 7, 2025 · Campaign 25V455000 · Model years: 2021, 2022</p>
@@ -131,7 +137,7 @@
 
 </article>
 
-<article class="card card-medium" data-years="2019 2020 2021 2022">
+<article class="card card-medium" data-years="2019 2020 2021 2022" data-system="Back Over Prevention">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h3l2-3h6l2 3h3v11H4zM12 10a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z"/></svg><a href="/recall/25v442000/">Ford and Lincoln rearview cameras may show blank image</a>
 <span class="sev sev-medium">medium</span></h2>
 <p class="meta">Reported Jun 27, 2025 · Campaign 25V442000 · Model years: 2019, 2020, 2021, 2022</p>
@@ -139,7 +145,7 @@
 
 </article>
 
-<article class="card card-medium" data-years="2024">
+<article class="card card-medium" data-years="2024" data-system="Back Over Prevention">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h3l2-3h6l2 3h3v11H4zM12 10a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z"/></svg><a href="/recall/25v315000/">Ford and Lincoln rearview camera image may freeze</a>
 <span class="sev sev-medium">medium</span></h2>
 <p class="meta">Reported May 9, 2025 · Campaign 25V315000 · Model years: 2024</p>
@@ -147,7 +153,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2025">
+<article class="card card-high" data-years="2025" data-system="Power Train">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zM12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg><a href="/recall/25v164000/">Ford Bronco, Explorer, Mustang, Aviator Transmission Defect</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Mar 14, 2025 · Campaign 25V164000 · Model years: 2025</p>
@@ -155,7 +161,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2022">
+<article class="card card-high" data-years="2022" data-system="Steering">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 10a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM3.5 10.5 10 12M20.5 10.5 14 12M12 14v7"/></svg><a href="/recall/25v096000/">Ford Mustang Steering Wheel May Turn On Its Own</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Feb 14, 2025 · Campaign 25V096000 · Model years: 2022</p>
@@ -163,7 +169,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2024">
+<article class="card card-high" data-years="2024" data-system="Electrical System">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><a href="/recall/24v802000/">Ford Mustang Instrument Panel May Not Light Up</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Oct 25, 2024 · Campaign 24V802000 · Model years: 2024</p>
@@ -171,7 +177,7 @@
 
 </article>
 
-<article class="card card-critical" data-years="2024">
+<article class="card card-critical" data-years="2024" data-system="Fuel System, Gasoline">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16M3 21h12M6 7h6v4H6zM14 9h2a2 2 0 0 1 2 2v6a1.5 1.5 0 0 0 3 0V9l-3-3"/></svg><a href="/recall/24v634000/">Ford, Lincoln Fuel Injectors May Leak Fuel</a>
 <span class="sev sev-critical">critical</span></h2>
 <p class="meta">Reported Aug 23, 2024 · Campaign 24V634000 · Model years: 2024</p>
@@ -179,7 +185,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2024">
+<article class="card card-high" data-years="2024" data-system="Suspension">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3h8M8 21h8M8 6l8 2-8 3 8 3-8 3 8 1"/></svg><a href="/recall/24v593000/">Ford Mustang Rear Suspension Knuckle Defect</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Aug 9, 2024 · Campaign 24V593000 · Model years: 2024</p>
@@ -187,7 +193,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2024">
+<article class="card card-high" data-years="2024" data-system="Service Brakes, Hydraulic">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM12 5.5v1M12 17.5v1M5.5 12h1M17.5 12h1"/></svg><a href="/recall/24v496000/">Ford Mustang Brake Warning Light May Mislead Drivers</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Jun 28, 2024 · Campaign 24V496000 · Model years: 2024</p>
@@ -195,7 +201,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2022">
+<article class="card card-high" data-years="2022" data-system="Steering">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 10a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM3.5 10.5 10 12M20.5 10.5 14 12M12 14v7"/></svg><a href="/recall/24v493000/">Ford Mustang Steering May Turn On Its Own</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Jun 28, 2024 · Campaign 24V493000 · Model years: 2022</p>
@@ -203,7 +209,7 @@
 
 </article>
 
-<article class="card card-critical" data-years="2024">
+<article class="card card-critical" data-years="2024" data-system="Power Train">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zM12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg><a href="/recall/24v394000/">Ford Mustang Clutch Line Can Melt And Leak</a>
 <span class="sev sev-critical">critical</span></h2>
 <p class="meta">Reported Jun 3, 2024 · Campaign 24V394000 · Model years: 2024</p>
@@ -211,7 +217,7 @@
 
 </article>
 
-<article class="card card-critical" data-years="2024">
+<article class="card card-critical" data-years="2024" data-system="Fuel System, Gasoline">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16M3 21h12M6 7h6v4H6zM14 9h2a2 2 0 0 1 2 2v6a1.5 1.5 0 0 0 3 0V9l-3-3"/></svg><a href="/recall/24v220000/">Ford Mustang Fuel Line May Leak</a>
 <span class="sev sev-critical">critical</span></h2>
 <p class="meta">Reported Mar 22, 2024 · Campaign 24V220000 · Model years: 2024</p>
@@ -219,7 +225,7 @@
 
 </article>
 
-<article class="card card-critical" data-years="2024">
+<article class="card card-critical" data-years="2024" data-system="Service Brakes, Hydraulic" data-stop>
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM12 5.5v1M12 17.5v1M5.5 12h1M17.5 12h1"/></svg><a href="/recall/23v800000/">Ford Mustang Brake Pedal May Be Loose</a>
 <span class="sev sev-critical">critical</span></h2>
 <p class="meta">Reported Nov 28, 2023 · Campaign 23V800000 · Model years: 2024</p>
@@ -227,7 +233,7 @@
 <p class="warn">⚠ NHTSA advises: do not drive this vehicle until repaired. </p>
 </article>
 
-<article class="card card-high" data-years="2020 2021 2022">
+<article class="card card-high" data-years="2020 2021 2022" data-system="Electrical System">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><a href="/recall/23v727000/">Ford Mustang Brake Fluid Warning Light Failure</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Oct 27, 2023 · Campaign 23V727000 · Model years: 2020, 2021, 2022</p>
@@ -235,7 +241,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2022">
+<article class="card card-high" data-years="2022" data-system="Power Train">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zM12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg><a href="/recall/23v070000/">Ford, Lincoln Vehicles May Not Stay in Park</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Feb 10, 2023 · Campaign 23V070000 · Model years: 2022</p>
@@ -243,7 +249,7 @@
 
 </article>
 
-<article class="card card-medium" data-years="2019 2020">
+<article class="card card-medium" data-years="2019 2020" data-system="Power Train">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zM12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg><a href="/recall/22v382000/">Ford Mustang Camera and Driver Assist Shutoff</a>
 <span class="sev sev-medium">medium</span></h2>
 <p class="meta">Reported May 27, 2022 · Campaign 22V382000 · Model years: 2019, 2020</p>
@@ -251,7 +257,7 @@
 
 </article>
 
-<article class="card card-medium" data-years="2022">
+<article class="card card-medium" data-years="2022" data-system="Forward Collision Avoidance">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 19a1 1 0 1 0 0 2 1 1 0 0 0 0-2zM8.5 16.5a5 5 0 0 1 7 0M5.5 13.5a9 9 0 0 1 13 0M2.5 10.5a13 13 0 0 1 19 0"/></svg><a href="/recall/22v334000/">Ford Mustang Front Camera Is Misaligned</a>
 <span class="sev sev-medium">medium</span></h2>
 <p class="meta">Reported May 13, 2022 · Campaign 22V334000 · Model years: 2022</p>
@@ -259,7 +265,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2021 2022">
+<article class="card card-high" data-years="2021 2022" data-system="Air Bags">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM5 21v-6l-1-5h4l3 3M16 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/></svg><a href="/recall/22v083000/">Ford Mustang Passenger Knee Air Bag Weld Issue</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Feb 16, 2022 · Campaign 22V083000 · Model years: 2021, 2022</p>
@@ -267,7 +273,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2021">
+<article class="card card-high" data-years="2021" data-system="Air Bags">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM5 21v-6l-1-5h4l3 3M16 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/></svg><a href="/recall/21v980000/">Ford Mustang side airbags may not inflate properly</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Dec 16, 2021 · Campaign 21V980000 · Model years: 2021</p>
@@ -275,7 +281,7 @@
 
 </article>
 
-<article class="card card-medium" data-years="2020">
+<article class="card card-medium" data-years="2020" data-system="Back Over Prevention">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h3l2-3h6l2 3h3v11H4zM12 10a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z"/></svg><a href="/recall/20v575000/">Ford and Lincoln rearview camera image may cut out</a>
 <span class="sev sev-medium">medium</span></h2>
 <p class="meta">Reported Sep 23, 2020 · Campaign 20V575000 · Model years: 2020</p>
@@ -283,7 +289,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2020">
+<article class="card card-high" data-years="2020" data-system="Service Brakes, Hydraulic">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM12 5.5v1M12 17.5v1M5.5 12h1M17.5 12h1"/></svg><a href="/recall/20v573000/">Ford Mustang Brake Pedal Bracket May Fracture</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Sep 23, 2020 · Campaign 20V573000 · Model years: 2020</p>
@@ -291,7 +297,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2020">
+<article class="card card-high" data-years="2020" data-system="Forward Collision Avoidance">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 19a1 1 0 1 0 0 2 1 1 0 0 0 0-2zM8.5 16.5a5 5 0 0 1 7 0M5.5 13.5a9 9 0 0 1 13 0M2.5 10.5a13 13 0 0 1 19 0"/></svg><a href="/recall/20v306000/">Ford Mustang Camera Misalignment Affects Safety Features</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported May 27, 2020 · Campaign 20V306000 · Model years: 2020</p>
@@ -299,7 +305,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2019 2020">
+<article class="card card-high" data-years="2019 2020" data-system="Power Train">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zM12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg><a href="/recall/20v263000/">Ford Expedition, Mustang Park Warning Chime Too Short</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported May 8, 2020 · Campaign 20V263000 · Model years: 2019, 2020</p>
@@ -307,7 +313,7 @@
 
 </article>
 
-<article class="card card-medium" data-years="2019">
+<article class="card card-medium" data-years="2019" data-system="Electrical System">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><a href="/recall/19v076000/">Ford Mustang, Lincoln SUVs Recalled for Blank Cluster</a>
 <span class="sev sev-medium">medium</span></h2>
 <p class="meta">Reported Feb 11, 2019 · Campaign 19V076000 · Model years: 2019</p>
@@ -315,7 +321,7 @@
 
 </article>
 
-<article class="card card-critical" data-years="2018">
+<article class="card card-critical" data-years="2018" data-system="Engine and Engine Cooling">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 8h8l2 3h3v6h-3l-2 2H8l-2-2H4v-5h2zM9 8V5h4v3"/></svg><a href="/recall/18e035000/">Ford Mustang Roush Supercharger Fuel Leak Risk</a>
 <span class="sev sev-critical">critical</span></h2>
 <p class="meta">Reported May 24, 2018 · Campaign 18E035000 · Model years: 2018</p>
@@ -323,7 +329,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2018">
+<article class="card card-high" data-years="2018" data-system="Power Train">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zM12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg><a href="/recall/18v213000/">Ford, Lincoln Vehicles May Roll Away in Park</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Apr 4, 2018 · Campaign 18V213000 · Model years: 2018</p>
@@ -331,7 +337,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2018">
+<article class="card card-high" data-years="2018" data-system="Electrical System">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><a href="/recall/17v814000/">Ford Mustang Cluster May Not Show Gear Position</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Dec 18, 2017 · Campaign 17V814000 · Model years: 2018</p>
@@ -341,21 +347,59 @@
 
 <h2>Ford problem guides that cover the Mustang</h2>
 <ul class="list"><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zM12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg><a href="/guides/ford-power-train-recalls/">Ford Powertrain Recalls Involving Fluid Leaks and Wheel Detachment</a> <small class="meta">· 56 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><a href="/guides/ford-electrical-system-recalls/">Ford Electrical Recalls Involving Battery Failures and Fire Risks</a> <small class="meta">· 41 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h3l2-3h6l2 3h3v11H4zM12 10a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z"/></svg><a href="/guides/ford-back-over-prevention-recalls/">Ford Backup Camera Recalls for Missing or Distorted Images</a> <small class="meta">· 34 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg><a href="/guides/ford-exterior-lighting-recalls/">Ford Exterior Lighting Recalls Involve False Brake Signals and Failures</a> <small class="meta">· 27 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16M3 21h12M6 7h6v4H6zM14 9h2a2 2 0 0 1 2 2v6a1.5 1.5 0 0 0 3 0V9l-3-3"/></svg><a href="/guides/ford-fuel-system-gasoline-recalls/">Ford Gasoline Fuel System Recalls Involving Leaks and Stalling</a> <small class="meta">· 23 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM12 5.5v1M12 17.5v1M5.5 12h1M17.5 12h1"/></svg><a href="/guides/ford-service-brakes-hydraulic-recalls/">Ford Hydraulic Brake Recalls Involving Fluid Leaks and Pedals</a> <small class="meta">· 20 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3h8M8 21h8M8 6l8 2-8 3 8 3-8 3 8 1"/></svg><a href="/guides/ford-suspension-recalls/">Ford Suspension Recalls Involve Control Arms, Loose Fasteners, and Axles</a> <small class="meta">· 18 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 17a14 14 0 0 1 18 0M3 17h18M12 17 7 8"/></svg><a href="/guides/ford-visibility-recalls/">Ford Visibility Recalls Cover Windshields, Wipers, Windows and Roof Glass</a> <small class="meta">· 17 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 8h8l2 3h3v6h-3l-2 2H8l-2-2H4v-5h2zM9 8V5h4v3"/></svg><a href="/guides/ford-engine-and-engine-cooling-recalls/">Ford Engine Recalls Involving Oil Leaks, Stalling, and Fire</a> <small class="meta">· 16 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM5 21v-6l-1-5h4l3 3M16 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/></svg><a href="/guides/ford-air-bags-recalls/">Ford Airbag Recalls Involving Deployment Failures and Loose Components</a> <small class="meta">· 14 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 10a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM3.5 10.5 10 12M20.5 10.5 14 12M12 14v7"/></svg><a href="/guides/ford-steering-recalls/">Ford Steering Recalls Cover Lockups, Loose Bolts, and Unintended Movement</a> <small class="meta">· 13 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 19a1 1 0 1 0 0 2 1 1 0 0 0 0-2zM8.5 16.5a5 5 0 0 1 7 0M5.5 13.5a9 9 0 0 1 13 0M2.5 10.5a13 13 0 0 1 19 0"/></svg><a href="/guides/ford-forward-collision-avoidance-recalls/">Ford Forward Collision Avoidance Problems From Camera and Radar Misalignment</a> <small class="meta">· 4 recalls</small></li></ul>
-<h2>Mustang model years compared</h2>
-<p>Recalls and NHTSA owner complaints for each model year, side by side. Complaints are unverified owner reports, and better-selling or older years naturally collect more — read this as a record, not a ranking.</p>
-<div class="scroll"><table class="data"><tr><th>Model year</th><th>Recalls</th><th>High / critical</th><th>Do-not-drive / park-outside</th><th>Complaints</th><th>Crashes</th><th>Fires</th><th>Injuries</th></tr>
-<tr><td><a href="/used/ford/mustang/2018/">2018</a></td><td>4</td><td>3</td><td>0</td><td>191</td><td>8</td><td>1</td><td>5</td></tr><tr><td><a href="/used/ford/mustang/2019/">2019</a></td><td>6</td><td>2</td><td>0</td><td>148</td><td>3</td><td>1</td><td>1</td></tr><tr><td><a href="/used/ford/mustang/2020/">2020</a></td><td>8</td><td>4</td><td>0</td><td>119</td><td>13</td><td>5</td><td>8</td></tr><tr><td><a href="/used/ford/mustang/2021/">2021</a></td><td>6</td><td>4</td><td>0</td><td>55</td><td>4</td><td>0</td><td>2</td></tr><tr><td><a href="/used/ford/mustang/2022/">2022</a></td><td>9</td><td>6</td><td>0</td><td>49</td><td>3</td><td>1</td><td>2</td></tr><tr><td><a href="/used/ford/mustang/2024/">2024</a></td><td>12</td><td>9</td><td>1</td><td>89</td><td>5</td><td>0</td><td>4</td></tr><tr><td><a href="/used/ford/mustang/2025/">2025</a></td><td>6</td><td>4</td><td>0</td><td>25</td><td>1</td><td>0</td><td>0</td></tr></table></div>
+<section id="year-comparison" aria-labelledby="year-heading" tabindex="-1">
 
+<h2 id="year-heading">Ford Mustang model years compared</h2>
+<p>Only years with a recall on file appear here. A campaign can cover several years. <a href="https://www.nhtsa.gov/recalls" rel="nofollow">Check each VIN at NHTSA</a> for unrepaired recalls.</p>
+<p class="meta" id="year-limits">These counts cannot rank safety. Older years have had more time to accumulate reports, and the totals do not account for how many vehicles were sold. Owner complaints are unverified. High and critical ratings come from this site.</p>
+<div id="year-picker" hidden>
+  <table class="year-pair" aria-describedby="year-limits">
+    <caption class="sr">Compare two Mustang model years</caption>
+    <thead><tr><th scope="col">Model year</th>
+      <th scope="col">
+        <label class="sr" for="compare-1">First model year</label>
+        <select id="compare-1"><option value="2025">2025</option><option value="2024">2024</option><option value="2022">2022</option><option value="2021">2021</option><option value="2020">2020</option><option value="2019">2019</option><option value="2018">2018</option></select>
+      </th><th scope="col">
+        <label class="sr" for="compare-2">Second model year</label>
+        <select id="compare-2"><option value="2025">2025</option><option value="2024">2024</option><option value="2022">2022</option><option value="2021">2021</option><option value="2020">2020</option><option value="2019">2019</option><option value="2018">2018</option></select>
+      </th>
+    </tr></thead>
+    <tbody></tbody>
+  </table>
+  <p class="sr" role="status" id="year-summary"></p>
+  <div id="year-warnings"></div>
+  <div id="year-overlap"></div>
+</div>
+<h3>All Mustang model years on file</h3>
+
+<div class="scroll year-archive" role="region" aria-label="Model year records. Scroll horizontally to see all columns." tabindex="0">
+<table class="data" id="year-records">
+<caption class="sr">Recalls and owner complaints for each Mustang model year</caption>
+<thead><tr><th scope="col">Model year</th><th scope="col" data-metric="Recall campaigns">Recalls</th><th scope="col" data-metric="High or critical">High / critical</th><th scope="col" data-metric="Urgent advisories">Do-not-drive / park-outside</th><th scope="col" data-metric="Owner complaints">Complaints</th><th scope="col" data-metric="Reports of crashes">Crash reports</th><th scope="col" data-metric="Reports of fires">Fire reports</th><th scope="col" data-metric="Reported injuries">Injuries</th></tr></thead>
+<tbody>
+<tr data-model-year="2018"><th scope="row"><a href="/used/ford/mustang/2018/">2018</a></th><td>4</td><td>3</td><td>0</td><td>191</td><td>8</td><td>1</td><td>5</td></tr>
+<tr data-model-year="2019"><th scope="row"><a href="/used/ford/mustang/2019/">2019</a></th><td>6</td><td>2</td><td>0</td><td>148</td><td>3</td><td>1</td><td>1</td></tr>
+<tr data-model-year="2020"><th scope="row"><a href="/used/ford/mustang/2020/">2020</a></th><td>8</td><td>4</td><td>0</td><td>119</td><td>13</td><td>5</td><td>8</td></tr>
+<tr data-model-year="2021"><th scope="row"><a href="/used/ford/mustang/2021/">2021</a></th><td>6</td><td>4</td><td>0</td><td>55</td><td>4</td><td>0</td><td>2</td></tr>
+<tr data-model-year="2022"><th scope="row"><a href="/used/ford/mustang/2022/">2022</a></th><td>9</td><td>6</td><td>0</td><td>49</td><td>3</td><td>1</td><td>2</td></tr>
+<tr data-model-year="2024"><th scope="row"><a href="/used/ford/mustang/2024/">2024</a></th><td>12</td><td>9</td><td>1</td><td>89</td><td>5</td><td>0</td><td>4</td></tr>
+<tr data-model-year="2025"><th scope="row"><a href="/used/ford/mustang/2025/">2025</a></th><td>6</td><td>4</td><td>0</td><td>25</td><td>1</td><td>0</td><td>0</td></tr>
+</tbody>
+</table></div>
+
+</section>
 <h2>Ford Mustang recall questions</h2>
 <h3>How many recalls does the Ford Mustang have?</h3><p>NHTSA lists 37 safety recalls covering the 2018–2025 Ford Mustang. 26 of them are rated high or critical on this site. The most recent is &#34;Ford Mustang Wiring Can Cause Power Loss&#34; (NHTSA campaign 26V547000), reported Aug 25, 2026.</p><h3>Which Ford Mustang model year has the most recalls?</h3><p>The 2024 Ford Mustang has the most, with 12 recalls. The 2018 model year has the fewest of the years we cover, with 4. Newer model years have had less time to collect recalls, so a low count on a recent year is not a guarantee.</p><h3>Is there a do-not-drive or park-outside recall on the Ford Mustang?</h3><p>Yes. 1 Ford Mustang recall carries a do-not-drive or park-outside advisory from NHTSA: Ford Mustang Brake Pedal May Be Loose (23V800000). These apply only to the affected vehicles, so check your VIN.</p><h3>How do I check whether my Ford Mustang has an open recall?</h3><p>Enter your 17-character VIN at nhtsa.gov/recalls. A recall often applies to only some vehicles of a model year, and the VIN lookup shows the ones still unrepaired on your car. Recall repairs are free at any franchised Ford dealer, including for second owners.</p>
 <h2>Buying a used Mustang?</h2>
 <p>Recalls and complaint record for one model year at a time:</p>
 <ul class="tags"><li><a href="/used/ford/mustang/2018/">2018 Mustang</a></li><li><a href="/used/ford/mustang/2019/">2019 Mustang</a></li><li><a href="/used/ford/mustang/2020/">2020 Mustang</a></li><li><a href="/used/ford/mustang/2021/">2021 Mustang</a></li><li><a href="/used/ford/mustang/2022/">2022 Mustang</a></li><li><a href="/used/ford/mustang/2024/">2024 Mustang</a></li><li><a href="/used/ford/mustang/2025/">2025 Mustang</a></li></ul>
 
+
 </main>
 <footer>
 <p>Recall data is published by the U.S. National Highway Traffic Safety Administration (NHTSA). Plain-English explanations are generated automatically and may contain errors — always confirm with the official notice and your dealer.</p>
 <p><a href="/recall-help/">How recalls work</a> · <a href="/articles/">Articles</a> · <a href="/articles/recall-data/">Recall data</a> · <a href="/watchlist/">Watchlist</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="https://www.nhtsa.gov/recalls" rel="nofollow">Official NHTSA recall search</a></p>
+
 </footer>
 </body>
 </html>

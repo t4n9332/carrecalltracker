@@ -23,16 +23,21 @@
 <link rel="apple-touch-icon" href="/static/icon-180.png">
 <link rel="manifest" href="/static/site.webmanifest">
 <meta name="theme-color" content="#0b5cad">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3358414473818222" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="/static/style.css">
+<meta name="google-adsense-account" content="ca-pub-3358414473818222">
+
+
+<link rel="stylesheet" href="/static/style.css?v=20261231">
 <link rel="alternate" type="application/rss+xml" title="Car Recall Tracker — new recalls" href="/feed.xml">
-<script src="/static/app.js" defer></script>
+<script src="/static/app.js?v=20261231" defer></script>
+<script src="/static/alerts.js?v=20261231" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How many recalls does the Infiniti QX30 have?","acceptedAnswer":{"@type":"Answer","text":"NHTSA lists 3 safety recalls covering the 2018\u20132019 Infiniti QX30. 2 of them are rated high or critical on this site. The most recent is \"Nissan and Infiniti backup camera image can stay off\" (NHTSA campaign 19V654000), reported Sep 12, 2019."}},{"@type":"Question","name":"Which Infiniti QX30 model year has the most recalls?","acceptedAnswer":{"@type":"Answer","text":"The 2018 Infiniti QX30 has the most, with 3 recalls. The 2019 model year has the fewest of the years we cover, with 1. Newer model years have had less time to collect recalls, so a low count on a recent year is not a guarantee."}},{"@type":"Question","name":"Is there a do-not-drive or park-outside recall on the Infiniti QX30?","acceptedAnswer":{"@type":"Answer","text":"No. None of the 3 Infiniti QX30 recalls on file carries a do-not-drive or park-outside advisory from NHTSA."}},{"@type":"Question","name":"How do I check whether my Infiniti QX30 has an open recall?","acceptedAnswer":{"@type":"Answer","text":"Enter your 17-character VIN at nhtsa.gov/recalls. A recall often applies to only some vehicles of a model year, and the VIN lookup shows the ones still unrepaired on your car. Recall repairs are free at any franchised Infiniti dealer, including for second owners."}}]}</script>
+<link rel="stylesheet" href="/static/compare.css">
+<script src="/static/compare.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><a class="brand" href="/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M16 5 7 8.5v7c0 5.6 3.8 10.4 9 12 5.2-1.6 9-6.400 9-12v-7z" fill="var(--bg)"/><path d="m11.5 16 3.2 3.2 5.8-6.400" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"/></svg>Car Recall Tracker</a>
-<nav aria-label="Main"><a href="/#makes">Makes</a> <a href="/guides/">Guides</a> <a href="/articles/">Articles</a> <a href="/latest/">Latest</a> <a href="/do-not-drive/">Do not drive</a> <a href="/recall-help/">Help</a></nav></header>
+<nav aria-label="Main"><a href="/#makes">Makes</a> <a href="/used/">Used cars</a> <a href="/guides/">Guides</a> <a href="/articles/">Articles</a> <a href="/latest/">Latest</a> <a href="/do-not-drive/">Do not drive</a> <a href="/recall-help/">Help</a></nav></header>
 <main id="main">
 
 <p class="crumb"><a href="/">Home</a> › <a href="/infiniti/">Infiniti</a> › QX30</p>
@@ -40,10 +45,11 @@
 <p class="lead">3 recalls covering model years 2018, 2019. To check whether <em>your</em> vehicle is affected, look up your 17-character VIN at <a href="https://www.nhtsa.gov/recalls" rel="nofollow">nhtsa.gov/recalls</a> — a recall may apply only to some vehicles of a given year.</p>
 <p><button type="button" class="save" id="garage-save" data-mk="INFINITI" data-mo="QX30" data-n="3" hidden>☆ Save to My Garage</button> <small class="meta" id="garage-note"></small></p>
 <ul class="stats"><li><strong>3</strong> recalls</li><li><strong>2</strong> rated high or critical</li><li><strong>26</strong> owner complaints</li><li><strong>Sep 12, 2019</strong> newest recall</li></ul>
+<p class="year-jump noprint"><a href="#year-comparison">Compare QX30 model years <span aria-hidden="true">↓</span></a></p>
 <div class="chips" role="group" aria-label="Filter by model year"><button type="button" data-year-chip="" aria-pressed="true">All years</button><button type="button" data-year-chip="2018" aria-pressed="false">2018 <small>3</small></button><button type="button" data-year-chip="2019" aria-pressed="false">2019 <small>1</small></button></div>
 <p id="year-count" class="meta" role="status"></p>
 
-<article class="card card-medium" data-years="2018 2019">
+<article class="card card-medium" data-years="2018 2019" data-system="Back Over Prevention">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h3l2-3h6l2 3h3v11H4zM12 10a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z"/></svg><a href="/recall/19v654000/">Nissan and Infiniti backup camera image can stay off</a>
 <span class="sev sev-medium">medium</span></h2>
 <p class="meta">Reported Sep 12, 2019 · Campaign 19V654000 · Model years: 2018, 2019</p>
@@ -51,7 +57,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2018">
+<article class="card card-high" data-years="2018" data-system="Seat Belts">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3l12 18M15 3v7M12.5 12.5h4v4h-4zM6 21h12"/></svg><a href="/recall/18v355000/">Infiniti QX30 Seat Belt Anchorage May Detach</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported May 30, 2018 · Campaign 18V355000 · Model years: 2018</p>
@@ -59,7 +65,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2018">
+<article class="card card-high" data-years="2018" data-system="Air Bags">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM5 21v-6l-1-5h4l3 3M16 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/></svg><a href="/recall/17v691000/">Infiniti QX30 Driver Air Bag May Deploy Unexpectedly</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Nov 1, 2017 · Campaign 17V691000 · Model years: 2018</p>
@@ -69,21 +75,54 @@
 
 <h2>Infiniti problem guides that cover the QX30</h2>
 <ul class="list"><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h3l2-3h6l2 3h3v11H4zM12 10a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z"/></svg><a href="/guides/infiniti-back-over-prevention-recalls/">Infiniti Backup Camera Recalls for Blank or Frozen Rearview Images</a> <small class="meta">· 5 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM5 21v-6l-1-5h4l3 3M16 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/></svg><a href="/guides/infiniti-air-bags-recalls/">Infiniti Air Bag Recalls Affecting Deployment and Knee Airbag Covers</a> <small class="meta">· 3 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3l12 18M15 3v7M12.5 12.5h4v4h-4zM6 21h12"/></svg><a href="/guides/infiniti-seat-belts-recalls/">Infiniti Seat Belt Recalls Involve Loose Anchors and Locking Problems</a> <small class="meta">· 3 recalls</small></li></ul>
-<h2>QX30 model years compared</h2>
-<p>Recalls and NHTSA owner complaints for each model year, side by side. Complaints are unverified owner reports, and better-selling or older years naturally collect more — read this as a record, not a ranking.</p>
-<div class="scroll"><table class="data"><tr><th>Model year</th><th>Recalls</th><th>High / critical</th><th>Do-not-drive / park-outside</th><th>Complaints</th><th>Crashes</th><th>Fires</th><th>Injuries</th></tr>
-<tr><td><a href="/used/infiniti/qx30/2018/">2018</a></td><td>3</td><td>2</td><td>0</td><td>23</td><td>0</td><td>0</td><td>0</td></tr><tr><td>2019</td><td>1</td><td>0</td><td>0</td><td>3</td><td>2</td><td>0</td><td>1</td></tr></table></div>
+<section id="year-comparison" aria-labelledby="year-heading" tabindex="-1">
 
+<h2 id="year-heading">Infiniti QX30 model years compared</h2>
+<p>Only years with a recall on file appear here. A campaign can cover several years. <a href="https://www.nhtsa.gov/recalls" rel="nofollow">Check each VIN at NHTSA</a> for unrepaired recalls.</p>
+<p class="meta" id="year-limits">These counts cannot rank safety. Older years have had more time to accumulate reports, and the totals do not account for how many vehicles were sold. Owner complaints are unverified. High and critical ratings come from this site.</p>
+<div id="year-picker" hidden>
+  <table class="year-pair" aria-describedby="year-limits">
+    <caption class="sr">Compare two QX30 model years</caption>
+    <thead><tr><th scope="col">Model year</th>
+      <th scope="col">
+        <label class="sr" for="compare-1">First model year</label>
+        <select id="compare-1"><option value="2019">2019</option><option value="2018">2018</option></select>
+      </th><th scope="col">
+        <label class="sr" for="compare-2">Second model year</label>
+        <select id="compare-2"><option value="2019">2019</option><option value="2018">2018</option></select>
+      </th>
+    </tr></thead>
+    <tbody></tbody>
+  </table>
+  <p class="sr" role="status" id="year-summary"></p>
+  <div id="year-warnings"></div>
+  <div id="year-overlap"></div>
+</div>
+<h3>All QX30 model years on file</h3>
+
+<div class="scroll year-archive" role="region" aria-label="Model year records. Scroll horizontally to see all columns." tabindex="0">
+<table class="data" id="year-records">
+<caption class="sr">Recalls and owner complaints for each QX30 model year</caption>
+<thead><tr><th scope="col">Model year</th><th scope="col" data-metric="Recall campaigns">Recalls</th><th scope="col" data-metric="High or critical">High / critical</th><th scope="col" data-metric="Urgent advisories">Do-not-drive / park-outside</th><th scope="col" data-metric="Owner complaints">Complaints</th><th scope="col" data-metric="Reports of crashes">Crash reports</th><th scope="col" data-metric="Reports of fires">Fire reports</th><th scope="col" data-metric="Reported injuries">Injuries</th></tr></thead>
+<tbody>
+<tr data-model-year="2018"><th scope="row"><a href="/used/infiniti/qx30/2018/">2018</a></th><td>3</td><td>2</td><td>0</td><td>23</td><td>0</td><td>0</td><td>0</td></tr>
+<tr data-model-year="2019"><th scope="row">2019</th><td>1</td><td>0</td><td>0</td><td>3</td><td>2</td><td>0</td><td>1</td></tr>
+</tbody>
+</table></div>
+
+</section>
 <h2>Infiniti QX30 recall questions</h2>
 <h3>How many recalls does the Infiniti QX30 have?</h3><p>NHTSA lists 3 safety recalls covering the 2018–2019 Infiniti QX30. 2 of them are rated high or critical on this site. The most recent is &#34;Nissan and Infiniti backup camera image can stay off&#34; (NHTSA campaign 19V654000), reported Sep 12, 2019.</p><h3>Which Infiniti QX30 model year has the most recalls?</h3><p>The 2018 Infiniti QX30 has the most, with 3 recalls. The 2019 model year has the fewest of the years we cover, with 1. Newer model years have had less time to collect recalls, so a low count on a recent year is not a guarantee.</p><h3>Is there a do-not-drive or park-outside recall on the Infiniti QX30?</h3><p>No. None of the 3 Infiniti QX30 recalls on file carries a do-not-drive or park-outside advisory from NHTSA.</p><h3>How do I check whether my Infiniti QX30 has an open recall?</h3><p>Enter your 17-character VIN at nhtsa.gov/recalls. A recall often applies to only some vehicles of a model year, and the VIN lookup shows the ones still unrepaired on your car. Recall repairs are free at any franchised Infiniti dealer, including for second owners.</p>
 <h2>Buying a used QX30?</h2>
 <p>Recalls and complaint record for one model year at a time:</p>
 <ul class="tags"><li><a href="/used/infiniti/qx30/2018/">2018 QX30</a></li></ul>
 
+
 </main>
 <footer>
 <p>Recall data is published by the U.S. National Highway Traffic Safety Administration (NHTSA). Plain-English explanations are generated automatically and may contain errors — always confirm with the official notice and your dealer.</p>
 <p><a href="/recall-help/">How recalls work</a> · <a href="/articles/">Articles</a> · <a href="/articles/recall-data/">Recall data</a> · <a href="/watchlist/">Watchlist</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="https://www.nhtsa.gov/recalls" rel="nofollow">Official NHTSA recall search</a></p>
+
 </footer>
 </body>
 </html>

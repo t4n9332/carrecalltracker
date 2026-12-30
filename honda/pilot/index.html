@@ -23,16 +23,21 @@
 <link rel="apple-touch-icon" href="/static/icon-180.png">
 <link rel="manifest" href="/static/site.webmanifest">
 <meta name="theme-color" content="#0b5cad">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3358414473818222" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="/static/style.css">
+<meta name="google-adsense-account" content="ca-pub-3358414473818222">
+
+
+<link rel="stylesheet" href="/static/style.css?v=20261231">
 <link rel="alternate" type="application/rss+xml" title="Car Recall Tracker — new recalls" href="/feed.xml">
-<script src="/static/app.js" defer></script>
+<script src="/static/app.js?v=20261231" defer></script>
+<script src="/static/alerts.js?v=20261231" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How many recalls does the Honda Pilot have?","acceptedAnswer":{"@type":"Answer","text":"NHTSA lists 26 safety recalls covering the 2018\u20132025 Honda Pilot. 21 of them are rated high or critical on this site. The most recent is \"Honda, Acura Rear Subframe May Corrode And Fail\" (NHTSA campaign 26V365000), reported Jun 4, 2026."}},{"@type":"Question","name":"Which Honda Pilot model year has the most recalls?","acceptedAnswer":{"@type":"Answer","text":"The 2019 Honda Pilot has the most, with 13 recalls. The 2025 model year has the fewest of the years we cover, with 4. Newer model years have had less time to collect recalls, so a low count on a recent year is not a guarantee."}},{"@type":"Question","name":"Is there a do-not-drive or park-outside recall on the Honda Pilot?","acceptedAnswer":{"@type":"Answer","text":"No. None of the 26 Honda Pilot recalls on file carries a do-not-drive or park-outside advisory from NHTSA."}},{"@type":"Question","name":"How do I check whether my Honda Pilot has an open recall?","acceptedAnswer":{"@type":"Answer","text":"Enter your 17-character VIN at nhtsa.gov/recalls. A recall often applies to only some vehicles of a model year, and the VIN lookup shows the ones still unrepaired on your car. Recall repairs are free at any franchised Honda dealer, including for second owners."}}]}</script>
+<link rel="stylesheet" href="/static/compare.css">
+<script src="/static/compare.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><a class="brand" href="/"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M16 5 7 8.5v7c0 5.6 3.8 10.4 9 12 5.2-1.6 9-6.400 9-12v-7z" fill="var(--bg)"/><path d="m11.5 16 3.2 3.2 5.8-6.400" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"/></svg>Car Recall Tracker</a>
-<nav aria-label="Main"><a href="/#makes">Makes</a> <a href="/guides/">Guides</a> <a href="/articles/">Articles</a> <a href="/latest/">Latest</a> <a href="/do-not-drive/">Do not drive</a> <a href="/recall-help/">Help</a></nav></header>
+<nav aria-label="Main"><a href="/#makes">Makes</a> <a href="/used/">Used cars</a> <a href="/guides/">Guides</a> <a href="/articles/">Articles</a> <a href="/latest/">Latest</a> <a href="/do-not-drive/">Do not drive</a> <a href="/recall-help/">Help</a></nav></header>
 <main id="main">
 
 <p class="crumb"><a href="/">Home</a> › <a href="/honda/">Honda</a> › Pilot</p>
@@ -40,10 +45,11 @@
 <p class="lead">26 recalls covering model years 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025. To check whether <em>your</em> vehicle is affected, look up your 17-character VIN at <a href="https://www.nhtsa.gov/recalls" rel="nofollow">nhtsa.gov/recalls</a> — a recall may apply only to some vehicles of a given year.</p>
 <p><button type="button" class="save" id="garage-save" data-mk="HONDA" data-mo="PILOT" data-n="26" hidden>☆ Save to My Garage</button> <small class="meta" id="garage-note"></small></p>
 <ul class="stats"><li><strong>26</strong> recalls</li><li><strong>21</strong> rated high or critical</li><li><strong>2,950</strong> owner complaints</li><li><strong>Jun 4, 2026</strong> newest recall</li></ul>
+<p class="year-jump noprint"><a href="#year-comparison">Compare Pilot model years <span aria-hidden="true">↓</span></a></p>
 <div class="chips" role="group" aria-label="Filter by model year"><button type="button" data-year-chip="" aria-pressed="true">All years</button><button type="button" data-year-chip="2018" aria-pressed="false">2018 <small>7</small></button><button type="button" data-year-chip="2019" aria-pressed="false">2019 <small>13</small></button><button type="button" data-year-chip="2020" aria-pressed="false">2020 <small>11</small></button><button type="button" data-year-chip="2021" aria-pressed="false">2021 <small>10</small></button><button type="button" data-year-chip="2022" aria-pressed="false">2022 <small>5</small></button><button type="button" data-year-chip="2023" aria-pressed="false">2023 <small>5</small></button><button type="button" data-year-chip="2024" aria-pressed="false">2024 <small>6</small></button><button type="button" data-year-chip="2025" aria-pressed="false">2025 <small>4</small></button></div>
 <p id="year-count" class="meta" role="status"></p>
 
-<article class="card card-high" data-years="2018 2019 2020 2021 2022">
+<article class="card card-high" data-years="2018 2019 2020 2021 2022" data-system="Structure">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 17h18M5 17l2-7h10l2 7M8 10l1-4h6l1 4M7 17v2M17 17v2"/></svg><a href="/recall/26v365000/">Honda, Acura Rear Subframe May Corrode And Fail</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Jun 4, 2026 · Campaign 26V365000 · Model years: 2018, 2019, 2020, 2021, 2022</p>
@@ -51,7 +57,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2018 2019 2020 2021 2022">
+<article class="card card-high" data-years="2018 2019 2020 2021 2022" data-system="Air Bags">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM5 21v-6l-1-5h4l3 3M16 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/></svg><a href="/recall/26v332000/">Honda and Acura front passenger airbags may deploy unintentionally</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported May 21, 2026 · Campaign 26V332000 · Model years: 2018, 2019, 2020, 2021, 2022</p>
@@ -59,7 +65,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2024">
+<article class="card card-high" data-years="2024" data-system="Seats">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3h4v10h7v3H7zM7 16v5M17 16v5"/></svg><a href="/recall/26v054000/">Honda and Acura Driver Seats May Be Loose</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Jan 29, 2026 · Campaign 26V054000 · Model years: 2024</p>
@@ -67,7 +73,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2023 2024 2025">
+<article class="card card-high" data-years="2023 2024 2025" data-system="Service Brakes, Hydraulic">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM12 5.5v1M12 17.5v1M5.5 12h1M17.5 12h1"/></svg><a href="/recall/25v391000/">Acura, Honda Brake Pedal Pin Can Shift</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Jun 12, 2025 · Campaign 25V391000 · Model years: 2023, 2024, 2025</p>
@@ -75,7 +81,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2025">
+<article class="card card-high" data-years="2025" data-system="Seat Belts">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3l12 18M15 3v7M12.5 12.5h4v4h-4zM6 21h12"/></svg><a href="/recall/25v056000/">Honda Pilot third-row seat belt may not work</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Feb 5, 2025 · Campaign 25V056000 · Model years: 2025</p>
@@ -83,7 +89,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2023 2024 2025">
+<article class="card card-high" data-years="2023 2024 2025" data-system="Fuel System, Gasoline">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16M3 21h12M6 7h6v4H6zM14 9h2a2 2 0 0 1 2 2v6a1.5 1.5 0 0 0 3 0V9l-3-3"/></svg><a href="/recall/25v031000/">Acura MDX, TLX, Honda Pilot Engine May Stall</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Jan 23, 2025 · Campaign 25V031000 · Model years: 2023, 2024, 2025</p>
@@ -91,7 +97,7 @@
 
 </article>
 
-<article class="card card-critical" data-years="2023 2024 2025">
+<article class="card card-critical" data-years="2023 2024 2025" data-system="Fuel System, Gasoline">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16M3 21h12M6 7h6v4H6zM14 9h2a2 2 0 0 1 2 2v6a1.5 1.5 0 0 0 3 0V9l-3-3"/></svg><a href="/recall/24v900000/">Honda Pilot and Passport fuel filler pipe may leak</a>
 <span class="sev sev-critical">critical</span></h2>
 <p class="meta">Reported Nov 27, 2024 · Campaign 24V900000 · Model years: 2023, 2024, 2025</p>
@@ -99,7 +105,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2023 2024">
+<article class="card card-high" data-years="2023 2024" data-system="Seats">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3h4v10h7v3H7zM7 16v5M17 16v5"/></svg><a href="/recall/24v859000/">Honda and Acura Models Loose Driver&#39;s Seat Frame</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Nov 14, 2024 · Campaign 24V859000 · Model years: 2023, 2024</p>
@@ -107,7 +113,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2020 2021 2022">
+<article class="card card-high" data-years="2020 2021 2022" data-system="Air Bags">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM5 21v-6l-1-5h4l3 3M16 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/></svg><a href="/recall/24v064000/">Honda and Acura passenger seat sensor may crack</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Feb 1, 2024 · Campaign 24V064000 · Model years: 2020, 2021, 2022</p>
@@ -115,7 +121,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2018 2019 2020 2021">
+<article class="card card-high" data-years="2018 2019 2020 2021" data-system="Fuel System, Gasoline">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16M3 21h12M6 7h6v4H6zM14 9h2a2 2 0 0 1 2 2v6a1.5 1.5 0 0 0 3 0V9l-3-3"/></svg><a href="/recall/23v858000/">Honda and Acura Fuel Pump May Fail</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Dec 18, 2023 · Campaign 23V858000 · Model years: 2018, 2019, 2020, 2021</p>
@@ -123,7 +129,7 @@
 
 </article>
 
-<article class="card card-critical" data-years="2018 2019">
+<article class="card card-critical" data-years="2018 2019" data-system="Engine and Engine Cooling">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 8h8l2 3h3v6h-3l-2 2H8l-2-2H4v-5h2zM9 8V5h4v3"/></svg><a href="/recall/23v751000/">Acura, Honda Engine Bearing May Wear and Seize</a>
 <span class="sev sev-critical">critical</span></h2>
 <p class="meta">Reported Nov 13, 2023 · Campaign 23V751000 · Model years: 2018, 2019</p>
@@ -131,7 +137,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2023 2024">
+<article class="card card-high" data-years="2023 2024" data-system="Steering">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 10a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM3.5 10.5 10 12M20.5 10.5 14 12M12 14v7"/></svg><a href="/recall/23v735000/">Honda Pilot Steering Gear Box May Lock Up</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Nov 2, 2023 · Campaign 23V735000 · Model years: 2023, 2024</p>
@@ -139,7 +145,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2021 2022">
+<article class="card card-high" data-years="2021 2022" data-system="Service Brakes, Hydraulic">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM12 5.5v1M12 17.5v1M5.5 12h1M17.5 12h1"/></svg><a href="/recall/23v458000/">Honda, Acura Models: Brake Master Cylinder May Separate</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Jun 29, 2023 · Campaign 23V458000 · Model years: 2021, 2022</p>
@@ -147,7 +153,7 @@
 
 </article>
 
-<article class="card card-medium" data-years="2019 2020 2021 2022">
+<article class="card card-medium" data-years="2019 2020 2021 2022" data-system="Back Over Prevention">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h3l2-3h6l2 3h3v11H4zM12 10a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z"/></svg><a href="/recall/23v431000/">Honda Odyssey, Pilot and Passport Rearview Camera Problem</a>
 <span class="sev sev-medium">medium</span></h2>
 <p class="meta">Reported Jun 15, 2023 · Campaign 23V431000 · Model years: 2019, 2020, 2021, 2022</p>
@@ -155,7 +161,7 @@
 
 </article>
 
-<article class="card card-medium" data-years="2020 2021">
+<article class="card card-medium" data-years="2020 2021" data-system="Visibility">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 17a14 14 0 0 1 18 0M3 17h18M12 17 7 8"/></svg><a href="/recall/23v174000/">Honda Pilot, Ridgeline, Passport, Odyssey side mirror glass may fall off</a>
 <span class="sev sev-medium">medium</span></h2>
 <p class="meta">Reported Mar 16, 2023 · Campaign 23V174000 · Model years: 2020, 2021</p>
@@ -163,7 +169,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2018 2019">
+<article class="card card-high" data-years="2018 2019" data-system="Structure">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 17h18M5 17l2-7h10l2 7M8 10l1-4h6l1 4M7 17v2M17 17v2"/></svg><a href="/recall/21v932000/">Honda Hood Latch May Open While Driving</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Nov 29, 2021 · Campaign 21V932000 · Model years: 2018, 2019</p>
@@ -171,7 +177,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2019">
+<article class="card card-high" data-years="2019" data-system="Fuel System, Gasoline">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16M3 21h12M6 7h6v4H6zM14 9h2a2 2 0 0 1 2 2v6a1.5 1.5 0 0 0 3 0V9l-3-3"/></svg><a href="/recall/21v215000/">Honda, Acura fuel pump may fail, stall engine</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Mar 25, 2021 · Campaign 21V215000 · Model years: 2019</p>
@@ -179,7 +185,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2019 2020">
+<article class="card card-high" data-years="2019 2020" data-system="Tires">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 3v5M12 16v5M3 12h5M16 12h5"/></svg><a href="/recall/21v165000/">Honda Passport, Pilot Tires May Lose Air Suddenly</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Mar 11, 2021 · Campaign 21V165000 · Model years: 2019, 2020</p>
@@ -187,7 +193,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2021">
+<article class="card card-high" data-years="2021" data-system="Tires">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 3v5M12 16v5M3 12h5M16 12h5"/></svg><a href="/recall/20v725000/">Honda Pilot: Certain Continental Tires May Fail</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Nov 20, 2020 · Campaign 20V725000 · Model years: 2021</p>
@@ -195,7 +201,7 @@
 
 </article>
 
-<article class="card card-medium" data-years="2019 2020 2021">
+<article class="card card-medium" data-years="2019 2020 2021" data-system="Electrical System">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><a href="/recall/20v440000/">Honda Pilot, Odyssey and Passport rearview cameras may lag</a>
 <span class="sev sev-medium">medium</span></h2>
 <p class="meta">Reported Jul 28, 2020 · Campaign 20V440000 · Model years: 2019, 2020, 2021</p>
@@ -203,7 +209,7 @@
 
 </article>
 
-<article class="card card-medium" data-years="2019 2020 2021">
+<article class="card card-medium" data-years="2019 2020 2021" data-system="Back Over Prevention">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h3l2-3h6l2 3h3v11H4zM12 10a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z"/></svg><a href="/recall/20v439000/">Honda Odyssey, Passport, Pilot Instrument Panel Glitch</a>
 <span class="sev sev-medium">medium</span></h2>
 <p class="meta">Reported Jul 28, 2020 · Campaign 20V439000 · Model years: 2019, 2020, 2021</p>
@@ -211,7 +217,7 @@
 
 </article>
 
-<article class="card card-low" data-years="2020">
+<article class="card card-low" data-years="2020" data-system="Equipment">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 2 20h20zM12 10v5M12 17.5v.5"/></svg><a href="/recall/20v067000/">Honda Passport, Pilot weight rating label may wipe off</a>
 <span class="sev sev-low">low</span></h2>
 <p class="meta">Reported Feb 6, 2020 · Campaign 20V067000 · Model years: 2020</p>
@@ -219,7 +225,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2019 2020">
+<article class="card card-high" data-years="2019 2020" data-system="Structure">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 17h18M5 17l2-7h10l2 7M8 10l1-4h6l1 4M7 17v2M17 17v2"/></svg><a href="/recall/19v784000/">Honda Passport and Pilot Incomplete Frame Welding</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Oct 31, 2019 · Campaign 19V784000 · Model years: 2019, 2020</p>
@@ -227,7 +233,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2018 2019">
+<article class="card card-high" data-years="2018 2019" data-system="Engine and Engine Cooling">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 8h8l2 3h3v6h-3l-2 2H8l-2-2H4v-5h2zM9 8V5h4v3"/></svg><a href="/recall/19v298000/">Honda and Acura Models: Timing Belt May Fail</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Apr 12, 2019 · Campaign 19V298000 · Model years: 2018, 2019</p>
@@ -235,7 +241,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2019">
+<article class="card card-high" data-years="2019" data-system="Structure">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 17h18M5 17l2-7h10l2 7M8 10l1-4h6l1 4M7 17v2M17 17v2"/></svg><a href="/recall/18v848000/">Honda Pilot and Ridgeline Air Bag Trim Clip Defect</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Nov 28, 2018 · Campaign 18V848000 · Model years: 2019</p>
@@ -243,7 +249,7 @@
 
 </article>
 
-<article class="card card-high" data-years="2018">
+<article class="card card-high" data-years="2018" data-system="Seats">
 <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3h4v10h7v3H7zM7 16v5M17 16v5"/></svg><a href="/recall/18v221000/">Honda and Acura Power Seats May Detach</a>
 <span class="sev sev-high">high</span></h2>
 <p class="meta">Reported Apr 5, 2018 · Campaign 18V221000 · Model years: 2018</p>
@@ -253,21 +259,60 @@
 
 <h2>Honda problem guides that cover the Pilot</h2>
 <ul class="list"><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16M3 21h12M6 7h6v4H6zM14 9h2a2 2 0 0 1 2 2v6a1.5 1.5 0 0 0 3 0V9l-3-3"/></svg><a href="/guides/honda-fuel-system-gasoline-recalls/">Honda Fuel System Recalls Address Leaks, Pump Failures and Stalling</a> <small class="meta">· 15 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><a href="/guides/honda-electrical-system-recalls/">Honda Electrical Recalls Cover Power Loss, Wiring and Camera Failures</a> <small class="meta">· 12 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 8h8l2 3h3v6h-3l-2 2H8l-2-2H4v-5h2zM9 8V5h4v3"/></svg><a href="/guides/honda-engine-and-engine-cooling-recalls/">Honda Engine Recalls Cover Stalling, Oil Leaks and Rear Wheel Lockup</a> <small class="meta">· 11 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h3l2-3h6l2 3h3v11H4zM12 10a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z"/></svg><a href="/guides/honda-back-over-prevention-recalls/">Honda Backup Camera Recalls Explain Missing Images and Display Problems</a> <small class="meta">· 9 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 10a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM3.5 10.5 10 12M20.5 10.5 14 12M12 14v7"/></svg><a href="/guides/honda-steering-recalls/">Honda Steering Recalls Cover Difficult Turning and Loss of Control</a> <small class="meta">· 8 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 2 20h20zM12 10v5M12 17.5v.5"/></svg><a href="/guides/honda-equipment-recalls/">Honda Equipment Recalls Involve Incorrect Labels, Guides and Accessory Covers</a> <small class="meta">· 7 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3l12 18M15 3v7M12.5 12.5h4v4h-4zM6 21h12"/></svg><a href="/guides/honda-seat-belts-recalls/">Honda Seat Belt Recalls Cover Latching, Locking, and Pretensioner Problems</a> <small class="meta">· 7 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 17h18M5 17l2-7h10l2 7M8 10l1-4h6l1 4M7 17v2M17 17v2"/></svg><a href="/guides/honda-structure-recalls/">Honda Structure Recalls Cover Hood Latches, Subframes and Crash Protection</a> <small class="meta">· 6 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 3v5M12 16v5M3 12h5M16 12h5"/></svg><a href="/guides/honda-tires-recalls/">Honda Tire Recalls Cover Air Loss and Repair Kit Hazards</a> <small class="meta">· 6 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3h4v10h7v3H7zM7 16v5M17 16v5"/></svg><a href="/guides/honda-seats-recalls/">Honda Seat Recalls Involve Loose Frames and Seats That Unlock</a> <small class="meta">· 5 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM12 5.5v1M12 17.5v1M5.5 12h1M17.5 12h1"/></svg><a href="/guides/honda-service-brakes-hydraulic-recalls/">Honda Hydraulic Brake Recalls Cover Leaks, Pedals, and Reduced Braking</a> <small class="meta">· 5 recalls</small></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM5 21v-6l-1-5h4l3 3M16 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/></svg><a href="/guides/honda-air-bags-recalls/">Honda Air Bag Recalls Involve Seat Sensors and Unexpected Deployment</a> <small class="meta">· 4 recalls</small></li></ul>
-<h2>Pilot model years compared</h2>
-<p>Recalls and NHTSA owner complaints for each model year, side by side. Complaints are unverified owner reports, and better-selling or older years naturally collect more — read this as a record, not a ranking.</p>
-<div class="scroll"><table class="data"><tr><th>Model year</th><th>Recalls</th><th>High / critical</th><th>Do-not-drive / park-outside</th><th>Complaints</th><th>Crashes</th><th>Fires</th><th>Injuries</th></tr>
-<tr><td><a href="/used/honda/pilot/2018/">2018</a></td><td>7</td><td>7</td><td>0</td><td>439</td><td>9</td><td>2</td><td>11</td></tr><tr><td><a href="/used/honda/pilot/2019/">2019</a></td><td>13</td><td>10</td><td>0</td><td>902</td><td>13</td><td>5</td><td>15</td></tr><tr><td><a href="/used/honda/pilot/2020/">2020</a></td><td>11</td><td>6</td><td>0</td><td>485</td><td>10</td><td>5</td><td>13</td></tr><tr><td><a href="/used/honda/pilot/2021/">2021</a></td><td>10</td><td>6</td><td>0</td><td>430</td><td>12</td><td>1</td><td>8</td></tr><tr><td><a href="/used/honda/pilot/2022/">2022</a></td><td>5</td><td>4</td><td>0</td><td>152</td><td>7</td><td>0</td><td>4</td></tr><tr><td><a href="/used/honda/pilot/2023/">2023</a></td><td>5</td><td>5</td><td>0</td><td>168</td><td>3</td><td>1</td><td>3</td></tr><tr><td><a href="/used/honda/pilot/2024/">2024</a></td><td>6</td><td>6</td><td>0</td><td>128</td><td>2</td><td>1</td><td>2</td></tr><tr><td><a href="/used/honda/pilot/2025/">2025</a></td><td>4</td><td>4</td><td>0</td><td>246</td><td>11</td><td>0</td><td>12</td></tr></table></div>
+<section id="year-comparison" aria-labelledby="year-heading" tabindex="-1">
 
+<h2 id="year-heading">Honda Pilot model years compared</h2>
+<p>Only years with a recall on file appear here. A campaign can cover several years. <a href="https://www.nhtsa.gov/recalls" rel="nofollow">Check each VIN at NHTSA</a> for unrepaired recalls.</p>
+<p class="meta" id="year-limits">These counts cannot rank safety. Older years have had more time to accumulate reports, and the totals do not account for how many vehicles were sold. Owner complaints are unverified. High and critical ratings come from this site.</p>
+<div id="year-picker" hidden>
+  <table class="year-pair" aria-describedby="year-limits">
+    <caption class="sr">Compare two Pilot model years</caption>
+    <thead><tr><th scope="col">Model year</th>
+      <th scope="col">
+        <label class="sr" for="compare-1">First model year</label>
+        <select id="compare-1"><option value="2025">2025</option><option value="2024">2024</option><option value="2023">2023</option><option value="2022">2022</option><option value="2021">2021</option><option value="2020">2020</option><option value="2019">2019</option><option value="2018">2018</option></select>
+      </th><th scope="col">
+        <label class="sr" for="compare-2">Second model year</label>
+        <select id="compare-2"><option value="2025">2025</option><option value="2024">2024</option><option value="2023">2023</option><option value="2022">2022</option><option value="2021">2021</option><option value="2020">2020</option><option value="2019">2019</option><option value="2018">2018</option></select>
+      </th>
+    </tr></thead>
+    <tbody></tbody>
+  </table>
+  <p class="sr" role="status" id="year-summary"></p>
+  <div id="year-warnings"></div>
+  <div id="year-overlap"></div>
+</div>
+<h3>All Pilot model years on file</h3>
+
+<div class="scroll year-archive" role="region" aria-label="Model year records. Scroll horizontally to see all columns." tabindex="0">
+<table class="data" id="year-records">
+<caption class="sr">Recalls and owner complaints for each Pilot model year</caption>
+<thead><tr><th scope="col">Model year</th><th scope="col" data-metric="Recall campaigns">Recalls</th><th scope="col" data-metric="High or critical">High / critical</th><th scope="col" data-metric="Urgent advisories">Do-not-drive / park-outside</th><th scope="col" data-metric="Owner complaints">Complaints</th><th scope="col" data-metric="Reports of crashes">Crash reports</th><th scope="col" data-metric="Reports of fires">Fire reports</th><th scope="col" data-metric="Reported injuries">Injuries</th></tr></thead>
+<tbody>
+<tr data-model-year="2018"><th scope="row"><a href="/used/honda/pilot/2018/">2018</a></th><td>7</td><td>7</td><td>0</td><td>439</td><td>9</td><td>2</td><td>11</td></tr>
+<tr data-model-year="2019"><th scope="row"><a href="/used/honda/pilot/2019/">2019</a></th><td>13</td><td>10</td><td>0</td><td>902</td><td>13</td><td>5</td><td>15</td></tr>
+<tr data-model-year="2020"><th scope="row"><a href="/used/honda/pilot/2020/">2020</a></th><td>11</td><td>6</td><td>0</td><td>485</td><td>10</td><td>5</td><td>13</td></tr>
+<tr data-model-year="2021"><th scope="row"><a href="/used/honda/pilot/2021/">2021</a></th><td>10</td><td>6</td><td>0</td><td>430</td><td>12</td><td>1</td><td>8</td></tr>
+<tr data-model-year="2022"><th scope="row"><a href="/used/honda/pilot/2022/">2022</a></th><td>5</td><td>4</td><td>0</td><td>152</td><td>7</td><td>0</td><td>4</td></tr>
+<tr data-model-year="2023"><th scope="row"><a href="/used/honda/pilot/2023/">2023</a></th><td>5</td><td>5</td><td>0</td><td>168</td><td>3</td><td>1</td><td>3</td></tr>
+<tr data-model-year="2024"><th scope="row"><a href="/used/honda/pilot/2024/">2024</a></th><td>6</td><td>6</td><td>0</td><td>128</td><td>2</td><td>1</td><td>2</td></tr>
+<tr data-model-year="2025"><th scope="row"><a href="/used/honda/pilot/2025/">2025</a></th><td>4</td><td>4</td><td>0</td><td>246</td><td>11</td><td>0</td><td>12</td></tr>
+</tbody>
+</table></div>
+
+</section>
 <h2>Honda Pilot recall questions</h2>
 <h3>How many recalls does the Honda Pilot have?</h3><p>NHTSA lists 26 safety recalls covering the 2018–2025 Honda Pilot. 21 of them are rated high or critical on this site. The most recent is &#34;Honda, Acura Rear Subframe May Corrode And Fail&#34; (NHTSA campaign 26V365000), reported Jun 4, 2026.</p><h3>Which Honda Pilot model year has the most recalls?</h3><p>The 2019 Honda Pilot has the most, with 13 recalls. The 2025 model year has the fewest of the years we cover, with 4. Newer model years have had less time to collect recalls, so a low count on a recent year is not a guarantee.</p><h3>Is there a do-not-drive or park-outside recall on the Honda Pilot?</h3><p>No. None of the 26 Honda Pilot recalls on file carries a do-not-drive or park-outside advisory from NHTSA.</p><h3>How do I check whether my Honda Pilot has an open recall?</h3><p>Enter your 17-character VIN at nhtsa.gov/recalls. A recall often applies to only some vehicles of a model year, and the VIN lookup shows the ones still unrepaired on your car. Recall repairs are free at any franchised Honda dealer, including for second owners.</p>
 <h2>Buying a used Pilot?</h2>
 <p>Recalls and complaint record for one model year at a time:</p>
 <ul class="tags"><li><a href="/used/honda/pilot/2018/">2018 Pilot</a></li><li><a href="/used/honda/pilot/2019/">2019 Pilot</a></li><li><a href="/used/honda/pilot/2020/">2020 Pilot</a></li><li><a href="/used/honda/pilot/2021/">2021 Pilot</a></li><li><a href="/used/honda/pilot/2022/">2022 Pilot</a></li><li><a href="/used/honda/pilot/2023/">2023 Pilot</a></li><li><a href="/used/honda/pilot/2024/">2024 Pilot</a></li><li><a href="/used/honda/pilot/2025/">2025 Pilot</a></li></ul>
 
+
 </main>
 <footer>
 <p>Recall data is published by the U.S. National Highway Traffic Safety Administration (NHTSA). Plain-English explanations are generated automatically and may contain errors — always confirm with the official notice and your dealer.</p>
 <p><a href="/recall-help/">How recalls work</a> · <a href="/articles/">Articles</a> · <a href="/articles/recall-data/">Recall data</a> · <a href="/watchlist/">Watchlist</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="https://www.nhtsa.gov/recalls" rel="nofollow">Official NHTSA recall search</a></p>
+
 </footer>
 </body>
 </html>

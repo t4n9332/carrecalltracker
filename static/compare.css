@@ -1,0 +1,49 @@
+.year-jump{margin:0}
+.year-jump a{display:inline-block;font-weight:650;padding:6px 0}
+#year-comparison{scroll-margin-top:12px}
+#year-comparison:focus{outline:none}
+#year-comparison p{margin:.5rem 0 1rem}
+#year-picker{margin:18px 0 24px}
+.year-pair{
+  width:100%;table-layout:fixed;border-spacing:0;border-radius:12px;
+  border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden;
+  font-variant-numeric:tabular-nums;background:var(--card)
+}
+.year-pair th,.year-pair td{padding:9px 12px;text-align:center;overflow-wrap:anywhere}
+.year-pair th:first-child{width:34%;text-align:left;font-weight:600}
+.year-pair thead th{background:var(--blue-bg);color:var(--acc)}
+.year-pair select{
+  width:100%;max-width:9rem;min-height:44px;font:inherit;
+  border:1px solid var(--acc);background:var(--bg);color:var(--fg);
+  border-radius:8px;padding:6px 8px;cursor:pointer
+}
+.year-pair tbody th,.year-pair tbody td{border-top:1px solid var(--line)}
+.year-pair tbody th{font-size:.92rem}
+.year-pair tbody tr:first-child td{font-size:1.25rem;font-weight:700}
+.year-pair tbody tr:hover{background:var(--soft)}
+.year-pair td+td{border-left:1px solid var(--line)}
+.year-pair ul{list-style:none;padding:0;margin:0;font-size:.89rem;line-height:1.4}
+.year-pair li+li{margin-top:.55rem}
+.year-pair td a{font-weight:650;display:inline-block;padding:6px 2px;line-height:1.4}
+#year-warnings strong{display:block;color:var(--red)}
+#year-overlap p{color:var(--mut);font-size:.92rem}
+#year-overlap details{border-bottom:1px solid var(--line)}
+#year-overlap summary{padding:10px 0;min-height:44px;margin:0;font-weight:600}
+#year-overlap ul{margin:0 0 12px;padding-left:1.4rem}
+#year-overlap li{padding:5px 0}
+.year-archive table.data{display:table;min-width:42rem;overflow:visible}
+.year-archive table.data th[scope=row]{position:sticky;left:0;background:var(--soft);font-size:1rem;color:var(--fg)}
+.year-archive table.data thead th:first-child{position:sticky;left:0}
+.year-archive table.data tr:last-child th[scope=row]{border-bottom:0}
+@media(max-width:560px){
+  .year-pair th,.year-pair td{padding:9px 5px;line-height:1.35}
+  .year-pair tbody th,.year-pair ul,.year-pair td a{font-size:.85rem}
+  .year-pair select{padding:5px 2px}
+}
+@media print{
+  .year-pair{break-inside:avoid;box-shadow:none}
+  .year-pair select{appearance:none;border:0;text-align:center}
+  .year-archive table.data{min-width:0}
+  .year-archive table.data th,.year-archive table.data td{font-size:8pt;padding:4px}
+  #year-overlap{display:none}
+}
