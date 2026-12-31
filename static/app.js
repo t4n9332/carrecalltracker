@@ -79,7 +79,7 @@
   // ---- 홈: VIN ----
   var vform = $("vin-form");
   var codes, submission = 0;
-  function lookupCode(code, out, requestId, nhtsaId) {
+  function lookupCode(code, out, requestId, nhtsaId, campaignPath) {
     out.textContent = "Checking manufacturer codes…";
     if (!codes) {
       codes = fetch("/static/campaigns.json").then(function (response) {
@@ -92,6 +92,10 @@
       var matches = index[code];
       out.textContent = "";
       if (!Array.isArray(matches) || !matches.length) {
+        if (campaignPath) {
+          location.href = campaignPath;
+          return;
+        }
         out.textContent = "No matching code on file. Try the NHTSA number on the notice or check your VIN at NHTSA.";
         if (nhtsaId) {
           var official = document.createElement("a");
@@ -102,15 +106,23 @@
         return;
       }
       out.append("Check the vehicle and campaign against your notice.");
+      if (campaignPath) {
+        var exact = document.createElement("a");
+        exact.href = campaignPath;
+        exact.textContent = "NHTSA campaign " + nhtsaId;
+        out.append(document.createElement("br"), exact);
+      }
       matches.forEach(function (match) {
         var link = document.createElement("a");
         link.href = "/recall/" + match.id.toLowerCase() + "/";
-        link.textContent = match.code + " — " + match.title;
+        link.textContent = "Manufacturer code " + match.code + " — " + match.title;
         out.append(document.createElement("br"), link);
       });
     }).catch(function () {
       codes = null;
-      if (requestId === submission) out.textContent = "The code list did not load. Try the official lookup below.";
+      if (requestId !== submission) return;
+      if (campaignPath) location.href = campaignPath;
+      else out.textContent = "The code list did not load. Try the official lookup below.";
     });
   }
   vform.addEventListener("submit", function (e) {
@@ -125,8 +137,10 @@
       out.textContent = "Looking up recall " + id.toUpperCase() + "…";
       fetch("/recall/" + id + "/", { method: "HEAD" }).then(function (r) {
         if (requestId !== submission) return;
-        if (r.ok) { location.href = "/recall/" + id + "/"; return; }
-        lookupCode(vin, out, requestId, id.toUpperCase());
+        // Some maker codes are also valid short NHTSA IDs for different recalls.
+        var path = r.ok ? "/recall/" + id + "/" : "";
+        if (path && camp[3]) { location.href = path; return; }
+        lookupCode(vin, out, requestId, id.toUpperCase(), path);
       }).catch(function () { if (requestId === submission) out.textContent = "Couldn't look that up right now."; });
       return;
     }
