@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tesla Recalls by Model — Car Recall Tracker</title>
-<meta name="description" content="Every Tesla model with an open NHTSA safety recall, model years 2018–2026. Plain-English explanations and what to do.">
+<title>Tesla Recall Check by VIN, Model and Year | U.S. Recalls</title>
+<meta name="description" content="Check your Tesla VIN at NHTSA for open recalls. Browse 63 recalls on file for 4 models (2018–2026), with campaign numbers and repair details.">
 
 <link rel="canonical" href="https://carrecalltracker.com/tesla/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Car Recall Tracker">
-<meta property="og:title" content="Tesla Recalls by Model — Car Recall Tracker">
-<meta property="og:description" content="Every Tesla model with an open NHTSA safety recall, model years 2018–2026. Plain-English explanations and what to do.">
+<meta property="og:title" content="Tesla Recall Check by VIN, Model and Year | U.S. Recalls">
+<meta property="og:description" content="Check your Tesla VIN at NHTSA for open recalls. Browse 63 recalls on file for 4 models (2018–2026), with campaign numbers and repair details.">
 <meta property="og:url" content="https://carrecalltracker.com/tesla/">
 <meta property="og:image" content="https://carrecalltracker.com/static/og.png">
 <meta property="og:image:width" content="1200">
@@ -28,8 +28,11 @@
 
 <link rel="stylesheet" href="/static/style.css?v=20261231">
 <link rel="alternate" type="application/rss+xml" title="Tesla recalls — Car Recall Tracker" href="/tesla/feed.xml">
-<script src="/static/app.js?v=20261231" defer></script>
 
+
+
+<link rel="stylesheet" href="/static/make.css">
+<script src="/static/make.js" defer></script>
 
 </head>
 <body>
@@ -39,21 +42,48 @@
 <main id="main">
 
 <p class="crumb"><a href="/">Home</a> › Tesla</p>
-<h1>Tesla recalls by model</h1>
-<p class="lead">Tesla has 63 NHTSA safety recalls covering 4 models from model years 2018–2026, 6 of them filed in the last 12 months.
-The most common problem areas are electrical system, air bags and exterior lighting.
-The Tesla Model 3 has the most recalls of any Tesla model here (35).</p>
-<p>None of these recalls currently carries a do-not-drive or park-outside advisory. 22 can be fixed by an over-the-air software update (<a href="/articles/over-the-air-recalls/">how that works</a>). The most recent was filed on Sep 1, 2026: <a href="/recall/26v558000/">Tesla Model Y Front Suspension Connections May Loosen</a>.</p>
-<p>Recall repairs are free at any franchised Tesla dealer. A recall often covers only part of a model year, so pick your model below to read each recall in plain English, then confirm with your VIN at <a href="https://www.nhtsa.gov/recalls" rel="nofollow">nhtsa.gov/recalls</a>. New to recalls? Start with <a href="/articles/how-a-car-recall-happens/">how a car recall happens</a>.</p>
-<div class="contact"><p><strong>Tesla</strong> — <a href="https://www.tesla.com/vin-recall-search" rel="nofollow noopener">official Tesla recall lookup</a></p><p>Customer service: <a href="tel:+18777983752">1-877-798-3752</a></p></div>
-<p class="meta">Follow new Tesla recalls by <a href="/tesla/feed.xml">RSS</a>.</p>
-<ul class="grid"><li><a href="/tesla/cybertruck/">Cybertruck</a>
-<small>11 recalls · 2024–2026</small></li><li><a href="/tesla/model-3/">Model 3</a>
-<small>35 recalls · 2018–2026</small></li><li><a href="/tesla/model-s/">Model S</a>
-<small>24 recalls · 2021</small></li><li><a href="/tesla/model-y/">Model Y</a>
+<h1>Tesla recall check by VIN, model and year</h1>
+<p class="lead">We track 63 U.S. safety recalls for 4 Tesla models across model years 2018–2026. <a href="#latest">See the latest Tesla recalls</a>.</p>
+<section class="vin-check" aria-labelledby="vin-heading">
+<h2 id="vin-heading">Does my Tesla have an open recall?</h2>
+<p>Use the 17-character VIN on your registration or at the lower left of the windshield. NHTSA checks for unrepaired recalls on that specific vehicle.</p>
+<div class="vin-options"><a class="official" href="https://www.nhtsa.gov/recalls">Check VIN at NHTSA <span aria-hidden="true">↗</span></a>
+<a href="https://www.tesla.com/vin-recall-search">Tesla recall information <span aria-hidden="true">↗</span></a>
+<a href="tel:+18777983752">Tesla support <span>1-877-798-3752</span></a></div>
+<p class="meta"><a href="/articles/vin-lookup-no-open-recalls/">Why can my VIN show zero when my model has a recall?</a></p>
+</section>
+
+<h2 id="models">Find your Tesla model</h2>
+<div id="make-filter" hidden>
+<label>Model name<input id="model-filter" type="search" placeholder="Search models" autocomplete="off" maxlength="65"></label>
+<label>Model year<select id="make-year"><option value="">All years</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option><option>2020</option><option>2019</option><option>2018</option></select></label>
+<button type="button" class="btn" id="make-reset">Reset</button>
+</div>
+<p id="make-count" class="meta" role="status">Select a model to see the affected years, recall notices and remedies on file.</p>
+<ul class="grid" id="make-models"><li data-model="Cybertruck" data-listed="2024 2026"><a href="/tesla/cybertruck/">Cybertruck<span class="sr"> recalls</span></a>
+<small>11 recalls · 2024–2026</small></li><li data-model="Model 3" data-listed="2018 2019 2020 2021 2022 2023 2024 2026"><a href="/tesla/model-3/">Model 3<span class="sr"> recalls</span></a>
+<small>35 recalls · 2018–2026</small></li><li data-model="Model S" data-listed="2021"><a href="/tesla/model-s/">Model S<span class="sr"> recalls</span></a>
+<small>24 recalls · 2021</small></li><li data-model="Model Y" data-listed="2020 2025 2026"><a href="/tesla/model-y/">Model Y<span class="sr"> recalls</span></a>
 <small>33 recalls · 2020–2026</small></li></ul>
+<p class="meta">These are campaigns on file, including ones that may already be repaired. A missing year or model does not rule out a recall. <a href="/about/#editorial">How we collect the data</a></p>
+<h2 id="latest">Latest Tesla recalls on file</h2>
+<p>We have 6 campaigns on file from the last 12 months. Each date is when NHTSA received the report.</p>
+<ul class="list recent-make"><li><div class="meta"><time datetime="2026-09-01">Sep 1, 2026</time> · 26V558000 · SB-26-31-004</div>
+<a href="/recall/26v558000/">Tesla Model Y Front Suspension Connections May Loosen</a>
+<div class="meta">Model Y</div></li><li><div class="meta"><time datetime="2026-08-05">Aug 5, 2026</time> · 26V507000 · SB-24-17-003</div>
+<a href="/recall/26v507000/">Tesla Model 3 and Model Y Headlights Too Bright</a>
+<div class="meta">Model 3, Model Y</div></li><li><div class="meta"><time datetime="2026-07-07">Jul 7, 2026</time> · 26V445000 · SB-26-00-004</div>
+<a href="/recall/26v445000/">Model 3 Vehicles Missing Required Safety Features</a>
+<div class="meta">Model 3, Model Y</div></li><li><div class="meta"><time datetime="2026-05-19">May 19, 2026</time> · 26V315000 · SB-26-19-002</div>
+<a href="/recall/26v315000/">Tesla Model Y Missing Vehicle Certification Label</a>
+<div class="meta">Model Y</div></li><li><div class="meta"><time datetime="2026-05-05">May 5, 2026</time> · 26V283000 · SB-26-00-001</div>
+<a href="/recall/26v283000/">Tesla Model 3, S and Y rearview camera image delayed</a>
+<div class="meta">Model 3, Model S, Model Y</div></li></ul>
+<p><a href="/#vin-form">Look up a campaign number from your letter</a> · <a href="/tesla/feed.xml">Follow Tesla recalls by RSS</a> · <a href="/latest/">New recalls across all makes</a></p>
 <h2>Tesla problem guides</h2>
+<p>The most frequent categories in our Tesla records include electrical system, air bags, exterior lighting. A campaign may cover several models.</p>
 <ul class="list"><li><a href="/guides/tesla-electrical-system-recalls/">Tesla Electrical System Recalls: Camera, Warning Sound, and Power Problems</a> <small class="meta">· 14 recalls</small></li><li><a href="/guides/tesla-air-bags-recalls/">Tesla Air Bag Recalls: Deployment Problems and Horn Failures</a> <small class="meta">· 6 recalls</small></li><li><a href="/guides/tesla-back-over-prevention-recalls/">Tesla Backup Camera Recalls: Delayed Images and Blank Displays</a> <small class="meta">· 5 recalls</small></li><li><a href="/guides/tesla-exterior-lighting-recalls/">Tesla Exterior Lighting Recalls Cover Failed Lamps and Excessive Brightness</a> <small class="meta">· 5 recalls</small></li><li><a href="/guides/tesla-seat-belts-recalls/">Tesla Seat Belt Recalls Cover Loose Attachments and Missing Warnings</a> <small class="meta">· 5 recalls</small></li><li><a href="/guides/tesla-suspension-recalls/">Tesla Suspension Recalls Involve Loose Fasteners and Fracturing Knuckles</a> <small class="meta">· 5 recalls</small></li><li><a href="/guides/tesla-steering-recalls/">Tesla Steering Recalls Address Assist Loss and Other Control Risks</a> <small class="meta">· 4 recalls</small></li><li><a href="/guides/tesla-visibility-recalls/">Tesla Visibility Recalls Cover Wipers, Washer Spray, Windows and Mirrors</a> <small class="meta">· 4 recalls</small></li><li><a href="/guides/tesla-forward-collision-avoidance-recalls/">Tesla Forward Collision Avoidance Recalls Include Braking and Camera Problems</a> <small class="meta">· 3 recalls</small></li><li><a href="/guides/tesla-structure-recalls/">Tesla Structure Recalls Cover Loose Cybertruck Trim and Missing Protections</a> <small class="meta">· 3 recalls</small></li></ul>
+<p>22 campaigns on file with an <a href="/articles/over-the-air-recalls/">over-the-air software remedy</a>.</p>
 
 
 </main>

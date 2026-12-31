@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nissan Recalls by Model — Car Recall Tracker</title>
-<meta name="description" content="Every Nissan model with an open NHTSA safety recall, model years 2018–2026. Plain-English explanations and what to do.">
+<title>Nissan Recall Check by VIN, Model and Year | U.S. Recalls</title>
+<meta name="description" content="Check your Nissan VIN at NHTSA for open recalls. Browse 94 recalls on file for 19 models (2018–2026), with campaign numbers and repair details.">
 
 <link rel="canonical" href="https://carrecalltracker.com/nissan/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Car Recall Tracker">
-<meta property="og:title" content="Nissan Recalls by Model — Car Recall Tracker">
-<meta property="og:description" content="Every Nissan model with an open NHTSA safety recall, model years 2018–2026. Plain-English explanations and what to do.">
+<meta property="og:title" content="Nissan Recall Check by VIN, Model and Year | U.S. Recalls">
+<meta property="og:description" content="Check your Nissan VIN at NHTSA for open recalls. Browse 94 recalls on file for 19 models (2018–2026), with campaign numbers and repair details.">
 <meta property="og:url" content="https://carrecalltracker.com/nissan/">
 <meta property="og:image" content="https://carrecalltracker.com/static/og.png">
 <meta property="og:image:width" content="1200">
@@ -28,8 +28,11 @@
 
 <link rel="stylesheet" href="/static/style.css?v=20261231">
 <link rel="alternate" type="application/rss+xml" title="Nissan recalls — Car Recall Tracker" href="/nissan/feed.xml">
-<script src="/static/app.js?v=20261231" defer></script>
 
+
+
+<link rel="stylesheet" href="/static/make.css">
+<script src="/static/make.js" defer></script>
 
 </head>
 <body>
@@ -39,36 +42,67 @@
 <main id="main">
 
 <p class="crumb"><a href="/">Home</a> › Nissan</p>
-<h1>Nissan recalls by model</h1>
-<p class="lead">Nissan has 94 NHTSA safety recalls covering 19 models from model years 2018–2026, 9 of them filed in the last 12 months.
-The most common problem areas are electrical system, fuel system and rear camera.
-The Nissan Rogue has the most recalls of any Nissan model here (22).</p>
-<p>Of these, 0 have a do-not-drive advisory and 2 have a park-outside fire advisory — see the <a href="/do-not-drive/">do-not-drive</a> and <a href="/park-outside/">park-outside</a> lists. 3 can be fixed by an over-the-air software update (<a href="/articles/over-the-air-recalls/">how that works</a>). The most recent was filed on Dec 17, 2026: <a href="/recall/26v833000/">Nissan Kicks and Sentra Rearview Camera Display Problem</a>.</p>
-<p>Recall repairs are free at any franchised Nissan dealer. A recall often covers only part of a model year, so pick your model below to read each recall in plain English, then confirm with your VIN at <a href="https://www.nhtsa.gov/recalls" rel="nofollow">nhtsa.gov/recalls</a>. New to recalls? Start with <a href="/articles/how-a-car-recall-happens/">how a car recall happens</a>.</p>
-<div class="contact"><p><strong>Nissan</strong> — <a href="https://www.nissanusa.com/owners/recalls-vin.html" rel="nofollow noopener">official Nissan recall lookup</a></p><p>Customer service: <a href="tel:+18008677669">1-800-867-7669</a></p></div>
-<p class="meta">Follow new Nissan recalls by <a href="/nissan/feed.xml">RSS</a>.</p>
-<ul class="grid"><li><a href="/nissan/370z/">370Z</a>
-<small>1 recall · 2018</small></li><li><a href="/nissan/altima/">Altima</a>
-<small>14 recalls · 2018–2025</small></li><li><a href="/nissan/ariya/">Ariya</a>
-<small>4 recalls · 2023</small></li><li><a href="/nissan/armada/">Armada</a>
-<small>4 recalls · 2018–2026</small></li><li><a href="/nissan/frontier/">Frontier</a>
-<small>8 recalls · 2018–2022</small></li><li><a href="/nissan/kicks/">Kicks</a>
-<small>11 recalls · 2018–2026</small></li><li><a href="/nissan/leaf/">Leaf</a>
-<small>8 recalls · 2018–2021</small></li><li><a href="/nissan/maxima/">Maxima</a>
-<small>3 recalls · 2018–2020</small></li><li><a href="/nissan/murano/">Murano</a>
-<small>7 recalls · 2018–2025</small></li><li><a href="/nissan/nv200/">NV200</a>
-<small>2 recalls · 2018–2019</small></li><li><a href="/nissan/pathfinder/">Pathfinder</a>
-<small>12 recalls · 2018–2025</small></li><li><a href="/nissan/rogue/">Rogue</a>
-<small>22 recalls · 2018–2025</small></li><li><a href="/nissan/rogue-sport/">Rogue Sport</a>
-<small>4 recalls · 2018–2022</small></li><li><a href="/nissan/sentra/">Sentra</a>
-<small>14 recalls · 2018–2025</small></li><li><a href="/nissan/titan/">Titan</a>
-<small>9 recalls · 2018–2020</small></li><li><a href="/nissan/titan-xd/">Titan XD</a>
-<small>1 recall · 2020</small></li><li><a href="/nissan/versa/">Versa</a>
-<small>7 recalls · 2018–2024</small></li><li><a href="/nissan/versa-note/">Versa Note</a>
-<small>3 recalls · 2018–2019</small></li><li><a href="/nissan/z/">Z</a>
+<h1>Nissan recall check by VIN, model and year</h1>
+<p class="lead">We track 94 U.S. safety recalls for 19 Nissan models across model years 2018–2026. <a href="#latest">See the latest Nissan recalls</a>.</p>
+<section class="vin-check" aria-labelledby="vin-heading">
+<h2 id="vin-heading">Does my Nissan have an open recall?</h2>
+<p>Use the 17-character VIN on your registration or at the lower left of the windshield. NHTSA checks for unrepaired recalls on that specific vehicle.</p>
+<div class="vin-options"><a class="official" href="https://www.nhtsa.gov/recalls">Check VIN at NHTSA <span aria-hidden="true">↗</span></a>
+<a href="https://www.nissanusa.com/owners/recalls-vin.html">Nissan recall information <span aria-hidden="true">↗</span></a>
+<a href="tel:+18008677669">Nissan support <span>1-800-867-7669</span></a></div>
+<p class="meta"><a href="/articles/vin-lookup-no-open-recalls/">Why can my VIN show zero when my model has a recall?</a></p>
+</section>
+<details class="warn">
+<summary>2 Nissan campaigns with do-not-drive or park-outside warnings</summary>
+<p>Check whether the notice applies to your VIN and follow the manufacturer’s instructions.</p>
+<ul class="list"><li><strong>Park outside</strong> · <a href="/recall/19v807000/">19V807000 — Nissan and Infiniti vehicles: brake fluid leak may cause fire</a></li><li><strong>Park outside</strong> · <a href="/recall/18v601000/">18V601000 — Nissan Pathfinder ABS Brake Fluid Fire Risk</a></li></ul>
+</details>
+<h2 id="models">Find your Nissan model</h2>
+<div id="make-filter" hidden>
+<label>Model name<input id="model-filter" type="search" placeholder="Search models" autocomplete="off" maxlength="65"></label>
+<label>Model year<select id="make-year"><option value="">All years</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option><option>2020</option><option>2019</option><option>2018</option></select></label>
+<button type="button" class="btn" id="make-reset">Reset</button>
+</div>
+<p id="make-count" class="meta" role="status">Select a model to see the affected years, recall notices and remedies on file.</p>
+<ul class="grid" id="make-models"><li data-model="370Z" data-listed="2018"><a href="/nissan/370z/">370Z<span class="sr"> recalls</span></a>
+<small>1 recall · 2018</small></li><li data-model="Altima" data-listed="2018 2019 2020 2021 2024 2025"><a href="/nissan/altima/">Altima<span class="sr"> recalls</span></a>
+<small>14 recalls · 2018–2025</small></li><li data-model="Ariya" data-listed="2023"><a href="/nissan/ariya/">Ariya<span class="sr"> recalls</span></a>
+<small>4 recalls · 2023</small></li><li data-model="Armada" data-listed="2018 2019 2020 2021 2022 2023 2024 2025 2026"><a href="/nissan/armada/">Armada<span class="sr"> recalls</span></a>
+<small>4 recalls · 2018–2026</small></li><li data-model="Frontier" data-listed="2018 2019 2022"><a href="/nissan/frontier/">Frontier<span class="sr"> recalls</span></a>
+<small>8 recalls · 2018–2022</small></li><li data-model="Kicks" data-listed="2018 2019 2021 2023 2024 2025 2026"><a href="/nissan/kicks/">Kicks<span class="sr"> recalls</span></a>
+<small>11 recalls · 2018–2026</small></li><li data-model="Leaf" data-listed="2018 2019 2020 2021"><a href="/nissan/leaf/">Leaf<span class="sr"> recalls</span></a>
+<small>8 recalls · 2018–2021</small></li><li data-model="Maxima" data-listed="2018 2019 2020"><a href="/nissan/maxima/">Maxima<span class="sr"> recalls</span></a>
+<small>3 recalls · 2018–2020</small></li><li data-model="Murano" data-listed="2018 2019 2020 2024 2025"><a href="/nissan/murano/">Murano<span class="sr"> recalls</span></a>
+<small>7 recalls · 2018–2025</small></li><li data-model="NV200" data-listed="2018 2019"><a href="/nissan/nv200/">NV200<span class="sr"> recalls</span></a>
+<small>2 recalls · 2018–2019</small></li><li data-model="Pathfinder" data-listed="2018 2019 2022 2023 2024 2025"><a href="/nissan/pathfinder/">Pathfinder<span class="sr"> recalls</span></a>
+<small>12 recalls · 2018–2025</small></li><li data-model="Rogue" data-listed="2018 2019 2020 2021 2022 2023 2024 2025"><a href="/nissan/rogue/">Rogue<span class="sr"> recalls</span></a>
+<small>22 recalls · 2018–2025</small></li><li data-model="Rogue Sport" data-listed="2018 2019 2020 2021 2022"><a href="/nissan/rogue-sport/">Rogue Sport<span class="sr"> recalls</span></a>
+<small>4 recalls · 2018–2022</small></li><li data-model="Sentra" data-listed="2018 2019 2020 2021 2022 2023 2024 2025"><a href="/nissan/sentra/">Sentra<span class="sr"> recalls</span></a>
+<small>14 recalls · 2018–2025</small></li><li data-model="Titan" data-listed="2018 2019 2020"><a href="/nissan/titan/">Titan<span class="sr"> recalls</span></a>
+<small>9 recalls · 2018–2020</small></li><li data-model="Titan XD" data-listed="2020"><a href="/nissan/titan-xd/">Titan XD<span class="sr"> recalls</span></a>
+<small>1 recall · 2020</small></li><li data-model="Versa" data-listed="2018 2019 2020 2021 2023 2024"><a href="/nissan/versa/">Versa<span class="sr"> recalls</span></a>
+<small>7 recalls · 2018–2024</small></li><li data-model="Versa Note" data-listed="2018 2019"><a href="/nissan/versa-note/">Versa Note<span class="sr"> recalls</span></a>
+<small>3 recalls · 2018–2019</small></li><li data-model="Z" data-listed="2023 2024"><a href="/nissan/z/">Z<span class="sr"> recalls</span></a>
 <small>2 recalls · 2023–2024</small></li></ul>
+<p class="meta">These are campaigns on file, including ones that may already be repaired. A missing year or model does not rule out a recall. <a href="/about/#editorial">How we collect the data</a></p>
+<h2 id="latest">Latest Nissan recalls on file</h2>
+<p>We have 9 campaigns on file from the last 12 months. Each date is when NHTSA received the report.</p>
+<ul class="list recent-make"><li><div class="meta"><time datetime="2026-12-17">Dec 17, 2026</time> · 26V833000 · R26B9</div>
+<a href="/recall/26v833000/">Nissan Kicks and Sentra Rearview Camera Display Problem</a>
+<div class="meta">Kicks</div></li><li><div class="meta"><time datetime="2026-08-13">Aug 13, 2026</time> · 26V526000 · PD202</div>
+<a href="/recall/26v526000/">Nissan Altima Passenger Air Bag May Not Deploy</a>
+<div class="meta">Altima</div></li><li><div class="meta"><time datetime="2026-07-15">Jul 15, 2026</time> · 26V455000</div>
+<a href="/recall/26v455000/">Nissan Armada and Infiniti QX80 Incorrect Weight Label</a>
+<div class="meta">Armada</div></li><li><div class="meta"><time datetime="2026-06-26">Jun 26, 2026</time> · 26V410000 · PMA68</div>
+<a href="/recall/26v410000/">Nissan Sentra Driveshaft Issue May Cause Power Loss</a>
+<div class="meta">Sentra</div></li><li><div class="meta"><time datetime="2026-05-21">May 21, 2026</time> · 26V331000 · PMA66</div>
+<a href="/recall/26v331000/">Nissan Kicks Software Error Can Blank Instrument Screen</a>
+<div class="meta">Kicks</div></li></ul>
+<p><a href="/#vin-form">Look up a campaign number from your letter</a> · <a href="/nissan/feed.xml">Follow Nissan recalls by RSS</a> · <a href="/latest/">New recalls across all makes</a></p>
 <h2>Nissan problem guides</h2>
+<p>The most frequent categories in our Nissan records include electrical system, fuel system, rear camera. A campaign may cover several models.</p>
 <ul class="list"><li><a href="/guides/nissan-electrical-system-recalls/">Nissan Electrical Recalls Cover Power Loss, Wiring, and Battery Overheating</a> <small class="meta">· 11 recalls</small></li><li><a href="/guides/nissan-back-over-prevention-recalls/">Why Is My Nissan Backup Camera Blank or Distorted?</a> <small class="meta">· 10 recalls</small></li><li><a href="/guides/nissan-fuel-system-gasoline-recalls/">Nissan Fuel System Recalls Involving Leaks, Stalling, and Power Loss</a> <small class="meta">· 10 recalls</small></li><li><a href="/guides/nissan-steering-recalls/">Nissan Steering Recalls Involving Tie Rods, Bolts, and Power Assist</a> <small class="meta">· 8 recalls</small></li><li><a href="/guides/nissan-seats-recalls/">Nissan Seat Recalls Involving Loose Frames, Headrests, and Child Anchors</a> <small class="meta">· 7 recalls</small></li><li><a href="/guides/nissan-seat-belts-recalls/">Nissan Seat Belt Recalls Cover Anchors, Pretensioners, and Retraction Problems</a> <small class="meta">· 6 recalls</small></li><li><a href="/guides/nissan-exterior-lighting-recalls/">Nissan Lighting Recalls Cover Brake Lights, Turn Signals, and Headlights</a> <small class="meta">· 5 recalls</small></li><li><a href="/guides/nissan-service-brakes-hydraulic-recalls/">Nissan Brake Recalls Cover Fluid Leaks and Broken Calipers</a> <small class="meta">· 5 recalls</small></li><li><a href="/guides/nissan-air-bags-recalls/">Nissan Air Bag Recalls Involve Deployment and Mounting Problems</a> <small class="meta">· 4 recalls</small></li><li><a href="/guides/nissan-equipment-recalls/">Nissan Equipment Recalls Address Incorrect Labels and LEAF Defroster Instructions</a> <small class="meta">· 4 recalls</small></li><li><a href="/guides/nissan-power-train-recalls/">Nissan Power Train Recalls for Rollaway and Lost Drive Power</a> <small class="meta">· 4 recalls</small></li><li><a href="/guides/nissan-structure-recalls/">Nissan Structure Recalls Cover Pop-Up Hoods, Hinges, and Water Leaks</a> <small class="meta">· 4 recalls</small></li><li><a href="/guides/nissan-visibility-recalls/">Nissan Glass Recalls Cover Loose Windows and Windshield Air Bubbles</a> <small class="meta">· 4 recalls</small></li><li><a href="/guides/nissan-engine-and-engine-cooling-recalls/">Nissan Engine Recalls Address Rogue Bearing Failures and Harness Damage</a> <small class="meta">· 3 recalls</small></li><li><a href="/guides/nissan-latches-locks-linkages-recalls/">Nissan Hood Latch and Door Striker Problems Owners Should Know</a> <small class="meta">· 3 recalls</small></li></ul>
+<p>3 campaigns on file with an <a href="/articles/over-the-air-recalls/">over-the-air software remedy</a>.</p>
 
 
 </main>

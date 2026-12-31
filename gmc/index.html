@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GMC Recalls by Model — Car Recall Tracker</title>
-<meta name="description" content="Every GMC model with an open NHTSA safety recall, model years 2018–2026. Plain-English explanations and what to do.">
+<title>GMC Recall Check by VIN, Model and Year | U.S. Recalls</title>
+<meta name="description" content="Check your GMC VIN at NHTSA for open recalls. Browse 98 recalls on file for 14 models (2018–2026), with campaign numbers and repair details.">
 
 <link rel="canonical" href="https://carrecalltracker.com/gmc/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Car Recall Tracker">
-<meta property="og:title" content="GMC Recalls by Model — Car Recall Tracker">
-<meta property="og:description" content="Every GMC model with an open NHTSA safety recall, model years 2018–2026. Plain-English explanations and what to do.">
+<meta property="og:title" content="GMC Recall Check by VIN, Model and Year | U.S. Recalls">
+<meta property="og:description" content="Check your GMC VIN at NHTSA for open recalls. Browse 98 recalls on file for 14 models (2018–2026), with campaign numbers and repair details.">
 <meta property="og:url" content="https://carrecalltracker.com/gmc/">
 <meta property="og:image" content="https://carrecalltracker.com/static/og.png">
 <meta property="og:image:width" content="1200">
@@ -28,8 +28,11 @@
 
 <link rel="stylesheet" href="/static/style.css?v=20261231">
 <link rel="alternate" type="application/rss+xml" title="GMC recalls — Car Recall Tracker" href="/gmc/feed.xml">
-<script src="/static/app.js?v=20261231" defer></script>
 
+
+
+<link rel="stylesheet" href="/static/make.css">
+<script src="/static/make.js" defer></script>
 
 </head>
 <body>
@@ -39,31 +42,62 @@
 <main id="main">
 
 <p class="crumb"><a href="/">Home</a> › GMC</p>
-<h1>GMC recalls by model</h1>
-<p class="lead">GMC has 98 NHTSA safety recalls covering 14 models from model years 2018–2026, 11 of them filed in the last 12 months.
-The most common problem areas are brakes, air bags and fuel system.
-The GMC Sierra 1500 has the most recalls of any GMC model here (32).</p>
-<p>Of these, 1 has a do-not-drive advisory and 1 has a park-outside fire advisory — see the <a href="/do-not-drive/">do-not-drive</a> and <a href="/park-outside/">park-outside</a> lists. 5 can be fixed by an over-the-air software update (<a href="/articles/over-the-air-recalls/">how that works</a>). The most recent was filed on Oct 21, 2026: <a href="/recall/26v696000/">GMC Acadia Front Seats May Have Insufficient Welds</a>.</p>
-<p>Recall repairs are free at any franchised GMC dealer. A recall often covers only part of a model year, so pick your model below to read each recall in plain English, then confirm with your VIN at <a href="https://www.nhtsa.gov/recalls" rel="nofollow">nhtsa.gov/recalls</a>. New to recalls? Start with <a href="/articles/how-a-car-recall-happens/">how a car recall happens</a>.</p>
-<div class="contact"><p><strong>GMC</strong> — <a href="https://www.gmc.com/ownercenter/recalls" rel="nofollow noopener">official GMC recall lookup</a></p><p>Customer service: <a href="tel:+18004628782">1-800-462-8782</a></p></div>
-<p class="meta">Follow new GMC recalls by <a href="/gmc/feed.xml">RSS</a>.</p>
-<ul class="grid"><li><a href="/gmc/acadia/">Acadia</a>
-<small>18 recalls · 2018–2026</small></li><li><a href="/gmc/canyon/">Canyon</a>
-<small>11 recalls · 2018–2026</small></li><li><a href="/gmc/g3500/">G3500</a>
-<small>1 recall · 2018</small></li><li><a href="/gmc/hummer-ev/">Hummer EV</a>
-<small>2 recalls · 2024</small></li><li><a href="/gmc/hummer-ev-pickup/">Hummer EV Pickup</a>
-<small>1 recall · 2022</small></li><li><a href="/gmc/hummer-ev-suv/">Hummer EV SUV</a>
-<small>2 recalls · 2026</small></li><li><a href="/gmc/savana-cutaway-van/">Savana Cutaway Van</a>
-<small>1 recall · 2019</small></li><li><a href="/gmc/sierra-1500/">Sierra 1500</a>
-<small>32 recalls · 2018–2026</small></li><li><a href="/gmc/sierra-2500/">Sierra 2500</a>
-<small>22 recalls · 2018–2025</small></li><li><a href="/gmc/sierra-3500/">Sierra 3500</a>
-<small>23 recalls · 2018–2026</small></li><li><a href="/gmc/sierra-ev/">Sierra EV</a>
-<small>3 recalls · 2024–2025</small></li><li><a href="/gmc/terrain/">Terrain</a>
-<small>11 recalls · 2018–2024</small></li><li><a href="/gmc/yukon/">Yukon</a>
-<small>26 recalls · 2018–2025</small></li><li><a href="/gmc/yukon-xl/">Yukon XL</a>
+<h1>GMC recall check by VIN, model and year</h1>
+<p class="lead">We track 98 U.S. safety recalls for 14 GMC models across model years 2018–2026. <a href="#latest">See the latest GMC recalls</a>.</p>
+<section class="vin-check" aria-labelledby="vin-heading">
+<h2 id="vin-heading">Does my GMC have an open recall?</h2>
+<p>Use the 17-character VIN on your registration or at the lower left of the windshield. NHTSA checks for unrepaired recalls on that specific vehicle.</p>
+<div class="vin-options"><a class="official" href="https://www.nhtsa.gov/recalls">Check VIN at NHTSA <span aria-hidden="true">↗</span></a>
+<a href="https://www.gmc.com/ownercenter/recalls">GMC recall information <span aria-hidden="true">↗</span></a>
+<a href="tel:+18004628782">GMC support <span>1-800-462-8782</span></a></div>
+<p class="meta"><a href="/articles/vin-lookup-no-open-recalls/">Why can my VIN show zero when my model has a recall?</a></p>
+</section>
+<details class="warn">
+<summary>2 GMC campaigns with do-not-drive or park-outside warnings</summary>
+<p>Check whether the notice applies to your VIN and follow the manufacturer’s instructions.</p>
+<ul class="list"><li><strong>Do not drive</strong> · <a href="/recall/26v289000/">26V289000 — Chevrolet Tahoe, GMC Yukon Wheels Can Lock Up</a></li><li><strong>Park outside</strong> · <a href="/recall/21v758000/">21V758000 — Silverado, Sierra Brake Module Fire Risk</a></li></ul>
+</details>
+<h2 id="models">Find your GMC model</h2>
+<div id="make-filter" hidden>
+<label>Model name<input id="model-filter" type="search" placeholder="Search models" autocomplete="off" maxlength="65"></label>
+<label>Model year<select id="make-year"><option value="">All years</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option><option>2020</option><option>2019</option><option>2018</option></select></label>
+<button type="button" class="btn" id="make-reset">Reset</button>
+</div>
+<p id="make-count" class="meta" role="status">Select a model to see the affected years, recall notices and remedies on file.</p>
+<ul class="grid" id="make-models"><li data-model="Acadia" data-listed="2018 2019 2020 2021 2022 2023 2026"><a href="/gmc/acadia/">Acadia<span class="sr"> recalls</span></a>
+<small>18 recalls · 2018–2026</small></li><li data-model="Canyon" data-listed="2018 2021 2022 2023 2024 2025 2026"><a href="/gmc/canyon/">Canyon<span class="sr"> recalls</span></a>
+<small>11 recalls · 2018–2026</small></li><li data-model="G3500" data-listed="2018"><a href="/gmc/g3500/">G3500<span class="sr"> recalls</span></a>
+<small>1 recall · 2018</small></li><li data-model="Hummer EV" data-listed="2024"><a href="/gmc/hummer-ev/">Hummer EV<span class="sr"> recalls</span></a>
+<small>2 recalls · 2024</small></li><li data-model="Hummer EV Pickup" data-listed="2022"><a href="/gmc/hummer-ev-pickup/">Hummer EV Pickup<span class="sr"> recalls</span></a>
+<small>1 recall · 2022</small></li><li data-model="Hummer EV SUV" data-listed="2026"><a href="/gmc/hummer-ev-suv/">Hummer EV SUV<span class="sr"> recalls</span></a>
+<small>2 recalls · 2026</small></li><li data-model="Savana Cutaway Van" data-listed="2019"><a href="/gmc/savana-cutaway-van/">Savana Cutaway Van<span class="sr"> recalls</span></a>
+<small>1 recall · 2019</small></li><li data-model="Sierra 1500" data-listed="2018 2019 2020 2021 2022 2023 2024 2025 2026"><a href="/gmc/sierra-1500/">Sierra 1500<span class="sr"> recalls</span></a>
+<small>32 recalls · 2018–2026</small></li><li data-model="Sierra 2500" data-listed="2018 2019 2020 2021 2022 2023 2024 2025"><a href="/gmc/sierra-2500/">Sierra 2500<span class="sr"> recalls</span></a>
+<small>22 recalls · 2018–2025</small></li><li data-model="Sierra 3500" data-listed="2018 2019 2020 2021 2022 2023 2024 2026"><a href="/gmc/sierra-3500/">Sierra 3500<span class="sr"> recalls</span></a>
+<small>23 recalls · 2018–2026</small></li><li data-model="Sierra EV" data-listed="2024 2025"><a href="/gmc/sierra-ev/">Sierra EV<span class="sr"> recalls</span></a>
+<small>3 recalls · 2024–2025</small></li><li data-model="Terrain" data-listed="2018 2019 2020 2021 2022 2023 2024"><a href="/gmc/terrain/">Terrain<span class="sr"> recalls</span></a>
+<small>11 recalls · 2018–2024</small></li><li data-model="Yukon" data-listed="2018 2019 2020 2021 2022 2023 2024 2025"><a href="/gmc/yukon/">Yukon<span class="sr"> recalls</span></a>
+<small>26 recalls · 2018–2025</small></li><li data-model="Yukon XL" data-listed="2020 2021 2022 2023 2024 2025"><a href="/gmc/yukon-xl/">Yukon XL<span class="sr"> recalls</span></a>
 <small>19 recalls · 2020–2025</small></li></ul>
+<p class="meta">These are campaigns on file, including ones that may already be repaired. A missing year or model does not rule out a recall. <a href="/about/#editorial">How we collect the data</a></p>
+<h2 id="latest">Latest GMC recalls on file</h2>
+<p>We have 11 campaigns on file from the last 12 months. Each date is when NHTSA received the report.</p>
+<ul class="list recent-make"><li><div class="meta"><time datetime="2026-10-21">Oct 21, 2026</time> · 26V696000 · N262576830</div>
+<a href="/recall/26v696000/">GMC Acadia Front Seats May Have Insufficient Welds</a>
+<div class="meta">Acadia</div></li><li><div class="meta"><time datetime="2026-08-13">Aug 13, 2026</time> · 26V530000 · N262561970</div>
+<a href="/recall/26v530000/">Chevrolet Silverado, GMC Sierra 2500 tire pressure label wrong</a>
+<div class="meta">Sierra 2500</div></li><li><div class="meta"><time datetime="2026-07-30">Jul 30, 2026</time> · 26V494000 · N262562600</div>
+<a href="/recall/26v494000/">Cadillac Escalade IQ, Hummer EV Battery Fire Risk</a>
+<div class="meta">Hummer EV Pickup</div></li><li><div class="meta"><time datetime="2026-05-21">May 21, 2026</time> · 26V325000 · N262557310</div>
+<a href="/recall/26v325000/">Chevrolet Silverado, GMC Sierra Roof Air Bag Inflator Risk</a>
+<div class="meta">Sierra 1500, Sierra 2500, Sierra 3500</div></li><li><div class="meta"><time datetime="2026-05-14">May 14, 2026</time> · 26V304000 · N262554630</div>
+<a href="/recall/26v304000/">Cadillac, Chevrolet, GMC SUVs Have Wrong Wheel Bolts</a>
+<div class="meta">Yukon, Yukon XL</div></li></ul>
+<p><a href="/#vin-form">Look up a campaign number from your letter</a> · <a href="/gmc/feed.xml">Follow GMC recalls by RSS</a> · <a href="/latest/">New recalls across all makes</a></p>
 <h2>GMC problem guides</h2>
+<p>The most frequent categories in our GMC records include brakes, air bags, fuel system. A campaign may cover several models.</p>
 <ul class="list"><li><a href="/guides/gmc-air-bags-recalls/">GMC Airbag Recalls: Deployment Failures, Inflator Ruptures, and Warning Lights</a> <small class="meta">· 12 recalls</small></li><li><a href="/guides/gmc-service-brakes-hydraulic-recalls/">GMC Brake Recalls Cover Reduced Assist, Software Errors and Leaks</a> <small class="meta">· 11 recalls</small></li><li><a href="/guides/gmc-fuel-system-gasoline-recalls/">GMC Gasoline Fuel System Recalls Involve Leaks and Engine Stalls</a> <small class="meta">· 10 recalls</small></li><li><a href="/guides/gmc-power-train-recalls/">GMC Power Train Recalls Cover Wheel Lockup and Lost Propulsion</a> <small class="meta">· 10 recalls</small></li><li><a href="/guides/gmc-seat-belts-recalls/">GMC Seat Belt Recalls Involve Loose Attachments and Damaged Belts</a> <small class="meta">· 9 recalls</small></li><li><a href="/guides/gmc-tires-recalls/">GMC Tire Recalls Cover Tread Separation and Spare Tire Compatibility</a> <small class="meta">· 7 recalls</small></li><li><a href="/guides/gmc-exterior-lighting-recalls/">GMC Exterior Lighting Recalls Cover Flickering Headlights and Brake Lights</a> <small class="meta">· 6 recalls</small></li><li><a href="/guides/gmc-seats-recalls/">GMC Seat Recalls Address Loose Bolts and Insufficient Welds</a> <small class="meta">· 5 recalls</small></li><li><a href="/guides/gmc-electrical-system-recalls/">GMC Electrical System Recalls Cover Power Loss and Fire Risks</a> <small class="meta">· 4 recalls</small></li><li><a href="/guides/gmc-equipment-recalls/">GMC Equipment Recalls Address Block Heater Fires and Missing Information</a> <small class="meta">· 4 recalls</small></li><li><a href="/guides/gmc-latches-locks-linkages-recalls/">GMC Sierra Hood and Tailgate Latch Recalls Owners Should Check</a> <small class="meta">· 3 recalls</small></li><li><a href="/guides/gmc-structure-recalls/">GMC Structure Recalls Involve Hood Latches, Doors and Grille Attachments</a> <small class="meta">· 3 recalls</small></li></ul>
+<p>5 campaigns on file with an <a href="/articles/over-the-air-recalls/">over-the-air software remedy</a>.</p>
 
 
 </main>

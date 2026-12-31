@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Volkswagen Recalls by Model — Car Recall Tracker</title>
-<meta name="description" content="Every Volkswagen model with an open NHTSA safety recall, model years 2018–2026. Plain-English explanations and what to do.">
+<title>Volkswagen Recall Check by VIN, Model and Year | U.S. Recalls</title>
+<meta name="description" content="Check your Volkswagen VIN at NHTSA for open recalls. Browse 123 recalls on file for 15 models (2018–2026), with campaign numbers and repair details.">
 
 <link rel="canonical" href="https://carrecalltracker.com/volkswagen/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Car Recall Tracker">
-<meta property="og:title" content="Volkswagen Recalls by Model — Car Recall Tracker">
-<meta property="og:description" content="Every Volkswagen model with an open NHTSA safety recall, model years 2018–2026. Plain-English explanations and what to do.">
+<meta property="og:title" content="Volkswagen Recall Check by VIN, Model and Year | U.S. Recalls">
+<meta property="og:description" content="Check your Volkswagen VIN at NHTSA for open recalls. Browse 123 recalls on file for 15 models (2018–2026), with campaign numbers and repair details.">
 <meta property="og:url" content="https://carrecalltracker.com/volkswagen/">
 <meta property="og:image" content="https://carrecalltracker.com/static/og.png">
 <meta property="og:image:width" content="1200">
@@ -28,8 +28,11 @@
 
 <link rel="stylesheet" href="/static/style.css?v=20261231">
 <link rel="alternate" type="application/rss+xml" title="Volkswagen recalls — Car Recall Tracker" href="/volkswagen/feed.xml">
-<script src="/static/app.js?v=20261231" defer></script>
 
+
+
+<link rel="stylesheet" href="/static/make.css">
+<script src="/static/make.js" defer></script>
 
 </head>
 <body>
@@ -39,32 +42,63 @@
 <main id="main">
 
 <p class="crumb"><a href="/">Home</a> › Volkswagen</p>
-<h1>Volkswagen recalls by model</h1>
-<p class="lead">Volkswagen has 123 NHTSA safety recalls covering 15 models from model years 2018–2026, 10 of them filed in the last 12 months.
-The most common problem areas are electrical system, air bags and rear camera.
-The Volkswagen Atlas has the most recalls of any Volkswagen model here (48).</p>
-<p>Of these, 5 have a do-not-drive advisory and 3 have a park-outside fire advisory — see the <a href="/do-not-drive/">do-not-drive</a> and <a href="/park-outside/">park-outside</a> lists. The most recent was filed on Sep 30, 2026: <a href="/recall/26v630000/">Volkswagen ID.4 High-Voltage Battery Fire Risk</a>.</p>
-<p>Recall repairs are free at any franchised Volkswagen dealer. A recall often covers only part of a model year, so pick your model below to read each recall in plain English, then confirm with your VIN at <a href="https://www.nhtsa.gov/recalls" rel="nofollow">nhtsa.gov/recalls</a>. New to recalls? Start with <a href="/articles/how-a-car-recall-happens/">how a car recall happens</a>.</p>
-<div class="contact"><p><strong>Volkswagen</strong> — <a href="https://www.vw.com/en/owners-and-services/about-my-vehicle/recalls.html" rel="nofollow noopener">official Volkswagen recall lookup</a></p><p>Customer service: <a href="tel:+18008935298">1-800-893-5298</a></p></div>
-<p class="meta">Follow new Volkswagen recalls by <a href="/volkswagen/feed.xml">RSS</a>.</p>
-<ul class="grid"><li><a href="/volkswagen/arteon/">Arteon</a>
-<small>1 recall · 2019</small></li><li><a href="/volkswagen/atlas/">Atlas</a>
-<small>48 recalls · 2018–2026</small></li><li><a href="/volkswagen/atlas-cross-sport/">Atlas Cross Sport</a>
-<small>30 recalls · 2020–2025</small></li><li><a href="/volkswagen/beetle/">Beetle</a>
-<small>5 recalls · 2018–2019</small></li><li><a href="/volkswagen/e-golf/">e-Golf</a>
-<small>1 recall · 2018</small></li><li><a href="/volkswagen/gli/">GLI</a>
-<small>1 recall · 2021</small></li><li><a href="/volkswagen/golf/">Golf</a>
-<small>10 recalls · 2018–2021</small></li><li><a href="/volkswagen/golf-r/">Golf R</a>
-<small>11 recalls · 2018–2024</small></li><li><a href="/volkswagen/golf-sportwagen/">Golf SportWagen</a>
-<small>7 recalls · 2018–2019</small></li><li><a href="/volkswagen/gti/">GTI</a>
-<small>5 recalls · 2018–2019</small></li><li><a href="/volkswagen/id-4/">ID.4</a>
-<small>26 recalls · 2021–2026</small></li><li><a href="/volkswagen/jetta/">Jetta</a>
-<small>22 recalls · 2018–2026</small></li><li><a href="/volkswagen/passat/">Passat</a>
-<small>7 recalls · 2018–2021</small></li><li><a href="/volkswagen/taos/">Taos</a>
-<small>8 recalls · 2022–2026</small></li><li><a href="/volkswagen/tiguan/">Tiguan</a>
+<h1>Volkswagen recall check by VIN, model and year</h1>
+<p class="lead">We track 123 U.S. safety recalls for 15 Volkswagen models across model years 2018–2026. <a href="#latest">See the latest Volkswagen recalls</a>.</p>
+<section class="vin-check" aria-labelledby="vin-heading">
+<h2 id="vin-heading">Does my Volkswagen have an open recall?</h2>
+<p>Use the 17-character VIN on your registration or at the lower left of the windshield. NHTSA checks for unrepaired recalls on that specific vehicle.</p>
+<div class="vin-options"><a class="official" href="https://www.nhtsa.gov/recalls">Check VIN at NHTSA <span aria-hidden="true">↗</span></a>
+<a href="https://www.vw.com/en/owners-and-services/about-my-vehicle/recalls.html">Volkswagen recall information <span aria-hidden="true">↗</span></a>
+<a href="tel:+18008935298">Volkswagen support <span>1-800-893-5298</span></a></div>
+<p class="meta"><a href="/articles/vin-lookup-no-open-recalls/">Why can my VIN show zero when my model has a recall?</a></p>
+</section>
+<details class="warn">
+<summary>8 Volkswagen campaigns with do-not-drive or park-outside warnings</summary>
+<p>Check whether the notice applies to your VIN and follow the manufacturer’s instructions.</p>
+<ul class="list"><li><strong>Park outside</strong> · <a href="/recall/26v028000/">26V028000 — Volkswagen ID.4 high-voltage battery may catch fire</a></li><li><strong>Do not drive</strong> · <a href="/recall/25v835000/">25V835000 — Volkswagen Atlas May Have Incorrect Wheel Bolts Installed</a></li><li><strong>Park outside</strong> · <a href="/recall/25v836000/">25V836000 — Volkswagen ID.4 Battery Modules Can Catch Fire</a></li><li><strong>Park outside</strong> · <a href="/recall/22v956000/">22V956000 — Volkswagen ID.4 Battery Cable Wear May Cause Short</a></li><li><strong>Do not drive</strong> · <a href="/recall/20v712000/">20V712000 — Volkswagen Atlas Steering Knuckle May Fail</a></li><li><strong>Do not drive</strong> · <a href="/recall/19v879000/">19V879000 — Volkswagen Jetta and Golf Front Wheel Bearings</a></li><li><strong>Do not drive</strong> · <a href="/recall/18v369000/">18V369000 — VW and Audi Brake Calipers May Reduce Braking</a></li><li><strong>Do not drive</strong> · <a href="/recall/18v324000/">18V324000 — VW Tiguan Loose Ball Joint Nut</a></li></ul>
+</details>
+<h2 id="models">Find your Volkswagen model</h2>
+<div id="make-filter" hidden>
+<label>Model name<input id="model-filter" type="search" placeholder="Search models" autocomplete="off" maxlength="65"></label>
+<label>Model year<select id="make-year"><option value="">All years</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option><option>2020</option><option>2019</option><option>2018</option></select></label>
+<button type="button" class="btn" id="make-reset">Reset</button>
+</div>
+<p id="make-count" class="meta" role="status">Select a model to see the affected years, recall notices and remedies on file.</p>
+<ul class="grid" id="make-models"><li data-model="Arteon" data-listed="2019"><a href="/volkswagen/arteon/">Arteon<span class="sr"> recalls</span></a>
+<small>1 recall · 2019</small></li><li data-model="Atlas" data-listed="2018 2019 2020 2021 2022 2023 2024 2025 2026"><a href="/volkswagen/atlas/">Atlas<span class="sr"> recalls</span></a>
+<small>48 recalls · 2018–2026</small></li><li data-model="Atlas Cross Sport" data-listed="2020 2021 2022 2023 2024 2025"><a href="/volkswagen/atlas-cross-sport/">Atlas Cross Sport<span class="sr"> recalls</span></a>
+<small>30 recalls · 2020–2025</small></li><li data-model="Beetle" data-listed="2018 2019"><a href="/volkswagen/beetle/">Beetle<span class="sr"> recalls</span></a>
+<small>5 recalls · 2018–2019</small></li><li data-model="e-Golf" data-listed="2018"><a href="/volkswagen/e-golf/">e-Golf<span class="sr"> recalls</span></a>
+<small>1 recall · 2018</small></li><li data-model="GLI" data-listed="2021"><a href="/volkswagen/gli/">GLI<span class="sr"> recalls</span></a>
+<small>1 recall · 2021</small></li><li data-model="Golf" data-listed="2018 2019 2020 2021"><a href="/volkswagen/golf/">Golf<span class="sr"> recalls</span></a>
+<small>10 recalls · 2018–2021</small></li><li data-model="Golf R" data-listed="2018 2019 2022 2023 2024"><a href="/volkswagen/golf-r/">Golf R<span class="sr"> recalls</span></a>
+<small>11 recalls · 2018–2024</small></li><li data-model="Golf SportWagen" data-listed="2018 2019"><a href="/volkswagen/golf-sportwagen/">Golf SportWagen<span class="sr"> recalls</span></a>
+<small>7 recalls · 2018–2019</small></li><li data-model="GTI" data-listed="2018 2019"><a href="/volkswagen/gti/">GTI<span class="sr"> recalls</span></a>
+<small>5 recalls · 2018–2019</small></li><li data-model="ID.4" data-listed="2021 2022 2023 2024 2025 2026"><a href="/volkswagen/id-4/">ID.4<span class="sr"> recalls</span></a>
+<small>26 recalls · 2021–2026</small></li><li data-model="Jetta" data-listed="2018 2019 2020 2021 2022 2025 2026"><a href="/volkswagen/jetta/">Jetta<span class="sr"> recalls</span></a>
+<small>22 recalls · 2018–2026</small></li><li data-model="Passat" data-listed="2018 2019 2020 2021"><a href="/volkswagen/passat/">Passat<span class="sr"> recalls</span></a>
+<small>7 recalls · 2018–2021</small></li><li data-model="Taos" data-listed="2022 2025 2026"><a href="/volkswagen/taos/">Taos<span class="sr"> recalls</span></a>
+<small>8 recalls · 2022–2026</small></li><li data-model="Tiguan" data-listed="2018 2019 2020 2021 2022 2023 2024 2025"><a href="/volkswagen/tiguan/">Tiguan<span class="sr"> recalls</span></a>
 <small>28 recalls · 2018–2025</small></li></ul>
+<p class="meta">These are campaigns on file, including ones that may already be repaired. A missing year or model does not rule out a recall. <a href="/about/#editorial">How we collect the data</a></p>
+<h2 id="latest">Latest Volkswagen recalls on file</h2>
+<p>We have 10 campaigns on file from the last 12 months. Each date is when NHTSA received the report.</p>
+<ul class="list recent-make"><li><div class="meta"><time datetime="2026-09-30">Sep 30, 2026</time> · 26V630000 · 93EX</div>
+<a href="/recall/26v630000/">Volkswagen ID.4 High-Voltage Battery Fire Risk</a>
+<div class="meta">ID.4</div></li><li><div class="meta"><time datetime="2026-09-11">Sep 11, 2026</time> · 26V590000</div>
+<a href="/recall/26v590000/">Volkswagen Atlas And Tiguan Steering Bolt May Break</a>
+<div class="meta">Atlas, Atlas Cross Sport, Tiguan</div></li><li><div class="meta"><time datetime="2026-09-10">Sep 10, 2026</time> · 26V587000 · 57KL</div>
+<a href="/recall/26v587000/">Volkswagen Tiguan Software Glitch Can Stall Engine</a>
+<div class="meta">Tiguan</div></li><li><div class="meta"><time datetime="2026-07-22">Jul 22, 2026</time> · 26V473000 · 91TV</div>
+<a href="/recall/26v473000/">VW Atlas rearview camera image may not display</a>
+<div class="meta">Atlas, Atlas Cross Sport</div></li><li><div class="meta"><time datetime="2026-05-20">May 20, 2026</time> · 26V321000 · 91NF</div>
+<a href="/recall/26v321000/">Volkswagen Tiguan Rearview Camera May Not Display</a>
+<div class="meta">Tiguan</div></li></ul>
+<p><a href="/#vin-form">Look up a campaign number from your letter</a> · <a href="/volkswagen/feed.xml">Follow Volkswagen recalls by RSS</a> · <a href="/latest/">New recalls across all makes</a></p>
 <h2>Volkswagen problem guides</h2>
+<p>The most frequent categories in our Volkswagen records include electrical system, air bags, rear camera. A campaign may cover several models.</p>
 <ul class="list"><li><a href="/guides/volkswagen-electrical-system-recalls/">Volkswagen Electrical Recalls Involve Battery Fires and Drive Power Loss</a> <small class="meta">· 18 recalls</small></li><li><a href="/guides/volkswagen-air-bags-recalls/">Volkswagen Air Bag Recalls: Deployment Failures and Inflator Risks</a> <small class="meta">· 16 recalls</small></li><li><a href="/guides/volkswagen-back-over-prevention-recalls/">Volkswagen Rearview Camera Recalls Cover Blank, Delayed, and Distorted Images</a> <small class="meta">· 12 recalls</small></li><li><a href="/guides/volkswagen-fuel-system-gasoline-recalls/">Volkswagen Gasoline Fuel System Recalls Cover Leaks and Engine Stalling</a> <small class="meta">· 10 recalls</small></li><li><a href="/guides/volkswagen-service-brakes-hydraulic-recalls/">Volkswagen Hydraulic Brake Recalls Involving Leaks and Reduced Braking</a> <small class="meta">· 7 recalls</small></li><li><a href="/guides/volkswagen-suspension-recalls/">Volkswagen suspension recalls involving loose fasteners and broken rear springs</a> <small class="meta">· 7 recalls</small></li><li><a href="/guides/volkswagen-steering-recalls/">Volkswagen Steering Recalls Involving Knuckles, Mounting Bolts and Control</a> <small class="meta">· 6 recalls</small></li><li><a href="/guides/volkswagen-engine-and-engine-cooling-recalls/">Volkswagen Engine and Cooling Recalls Cover Stalls, Leaks, and Bearings</a> <small class="meta">· 5 recalls</small></li><li><a href="/guides/volkswagen-exterior-lighting-recalls/">Volkswagen Exterior Lighting Recalls Address Dim Lights and Headlight Aim</a> <small class="meta">· 5 recalls</small></li><li><a href="/guides/volkswagen-seat-belts-recalls/">Volkswagen Seat Belt Recalls Affect Buckles, Anchors and Child Restraints</a> <small class="meta">· 5 recalls</small></li><li><a href="/guides/volkswagen-structure-recalls/">Volkswagen Structure Recalls Cover ID.4 Doors and Tiguan Body Parts</a> <small class="meta">· 5 recalls</small></li><li><a href="/guides/volkswagen-wheels-recalls/">Volkswagen Wheel Recalls Involving Bearings, Loose Bolts, and Detachment</a> <small class="meta">· 4 recalls</small></li><li><a href="/guides/volkswagen-engine-recalls/">Volkswagen Engine Recalls Address Loose Covers and Engine Support Bolts</a> <small class="meta">· 3 recalls</small></li><li><a href="/guides/volkswagen-equipment-recalls/">Volkswagen Equipment Label Recalls Affect Tire and Loading Information</a> <small class="meta">· 3 recalls</small></li><li><a href="/guides/volkswagen-seats-recalls/">Volkswagen Seat Recalls Involving Loose Tracks and Weak Frames</a> <small class="meta">· 3 recalls</small></li><li><a href="/guides/volkswagen-tires-recalls/">Volkswagen tire recalls involving sidewall failures and pressure monitoring</a> <small class="meta">· 3 recalls</small></li><li><a href="/guides/volkswagen-unknown-or-other-recalls/">Volkswagen recalls for vehicles with unconfirmed federal safety compliance</a> <small class="meta">· 3 recalls</small></li><li><a href="/guides/volkswagen-visibility-recalls/">Volkswagen sunroof and AC drain recalls owners should understand</a> <small class="meta">· 3 recalls</small></li></ul>
+
 
 
 </main>

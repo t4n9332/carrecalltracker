@@ -63,7 +63,7 @@
     fill(selMo, [], "Model");
   }).catch(function () {
     // 색인을 못 받으면 선택 상자가 말없이 잠긴 채로 남는다 → 다른 길을 알려준다
-    msg.textContent = "Couldn't load the vehicle list. Reload the page, or pick your make under “Browse by make” below.";
+    msg.textContent = "Couldn't load the vehicle list. Reload the page, or pick your make under “Recall checks by make” below.";
   });
   var refresh = function () { fill(selMo, selMk.value ? modelsFor(selMk.value, selY.value) : [], "Model"); };
   selMk.addEventListener("change", refresh);
@@ -78,9 +78,45 @@
 
   // ---- 홈: VIN ----
   var vform = $("vin-form");
+  var codes, submission = 0;
+  function lookupCode(code, out, requestId, nhtsaId) {
+    out.textContent = "Checking manufacturer codes…";
+    if (!codes) {
+      codes = fetch("/static/campaigns.json").then(function (response) {
+        if (!response.ok) throw new Error();
+        return response.json();
+      });
+    }
+    codes.then(function (index) {
+      if (requestId !== submission) return;
+      var matches = index[code];
+      out.textContent = "";
+      if (!Array.isArray(matches) || !matches.length) {
+        out.textContent = "No matching code on file. Try the NHTSA number on the notice or check your VIN at NHTSA.";
+        if (nhtsaId) {
+          var official = document.createElement("a");
+          official.href = "https://www.nhtsa.gov/recalls?nhtsaId=" + nhtsaId;
+          official.textContent = "Find " + nhtsaId + " at NHTSA";
+          out.append(" ", official);
+        }
+        return;
+      }
+      out.append("Check the vehicle and campaign against your notice.");
+      matches.forEach(function (match) {
+        var link = document.createElement("a");
+        link.href = "/recall/" + match.id.toLowerCase() + "/";
+        link.textContent = match.code + " — " + match.title;
+        out.append(document.createElement("br"), link);
+      });
+    }).catch(function () {
+      codes = null;
+      if (requestId === submission) out.textContent = "The code list did not load. Try the official lookup below.";
+    });
+  }
   vform.addEventListener("submit", function (e) {
     e.preventDefault();
     // 붙여넣은 값의 공백·하이픈은 버린다 (1HG CM826-33A004352, 24V-744)
+    var requestId = ++submission;
     var vin = $("vin").value.toUpperCase().replace(/[^A-Z0-9]/g, ""), out = $("vin-msg");
     // 리콜 통지서의 NHTSA 번호(24V-744, 24V744, 24V744000)면 그 리콜 페이지로 바로 간다
     var camp = /^(\d{2}[VETC])(\d{3})(\d{3})?$/.exec(vin);
@@ -88,10 +124,14 @@
       var id = (camp[1] + camp[2] + (camp[3] || "000")).toLowerCase();
       out.textContent = "Looking up recall " + id.toUpperCase() + "…";
       fetch("/recall/" + id + "/", { method: "HEAD" }).then(function (r) {
+        if (requestId !== submission) return;
         if (r.ok) { location.href = "/recall/" + id + "/"; return; }
-        out.innerHTML = ""; out.append("We don't have recall " + id.toUpperCase() + " — we cover 2018 and newer passenger vehicles from 32 makes. ");
-        var a = document.createElement("a"); a.href = "https://www.nhtsa.gov/recalls?nhtsaId=" + id.toUpperCase(); a.rel = "nofollow"; a.textContent = "Look it up at NHTSA"; out.append(a, ".");
-      }).catch(function () { out.textContent = "Couldn't look that up right now."; });
+        lookupCode(vin, out, requestId, id.toUpperCase());
+      }).catch(function () { if (requestId === submission) out.textContent = "Couldn't look that up right now."; });
+      return;
+    }
+    if (/^[A-Z0-9]{2,16}$/.test(vin)) {
+      lookupCode(vin, out, requestId);
       return;
     }
     if (!/^[A-HJ-NPR-Z0-9]{17}$/.test(vin)) { out.textContent = "Enter a 17-character VIN (never contains I, O or Q) or an NHTSA recall number such as 24V744."; return; }
@@ -102,28 +142,28 @@
       .then(function (r) { return r.json(); })
       .then(function (j) {
         clearTimeout(timer);
+        if (requestId !== submission) return;
         var v = (j.Results || [])[0] || {}, mk = (v.Make || "").toUpperCase(), mo = (v.Model || "").toUpperCase(), y = v.ModelYear || "";
         if (!mk || !idx) throw 0;
         var name = [y, v.Make, v.Model].join(" ").replace(/\s+/g, " ").trim();
         if (!idx[mk]) { out.textContent = "That VIN decodes to a " + name + ". We don't track that make — use the official NHTSA lookup below."; return; }
-        // 차종 이름 맞추기: 기호·공백 차이는 무시(CR-V = CRV). 정확히 같은 게 없으면 앞부분이 같은 것 중
-        // 그 연식 리콜이 있는 차종을 먼저, 그다음 이름 길이가 가장 가까운 것.
-        // 해독 결과에 차종이 비어 있으면(mo === "") 맞추지 않는다 — 예전엔 "" 가 모든 이름의 앞부분이라 첫 차종으로 잘못 보냈다.
-        var ms = idx[mk].m, keys = Object.keys(ms), flat = function (s) { return s.replace(/[^A-Z0-9]/g, ""); }, fmo = flat(mo);
-        var key = fmo && keys.filter(function (k) { return flat(k) === fmo; })[0];
-        if (!key && fmo) {
-          key = keys.filter(function (k) { var fk = flat(k); return fk.indexOf(fmo) === 0 || fmo.indexOf(fk) === 0; })
-            .sort(function (a, b) {
-              return (ms[b].y[y] !== undefined) - (ms[a].y[y] !== undefined) ||
-                     Math.abs(flat(a).length - fmo.length) - Math.abs(flat(b).length - fmo.length);
-            })[0];
+        // A similar model name or another year is not a VIN match.
+        var ms = idx[mk].m;
+        var flat = function (s) { return s.replace(/[^A-Z0-9]/g, ""); };
+        var keys = Object.keys(ms).filter(function (k) {
+          return mo && flat(k) === flat(mo) && ms[k].y[y] !== undefined;
+        });
+        if (keys.length !== 1) {
+          out.textContent = "Decoded as " + name + ". No exact model-year match on this site. Check your VIN at NHTSA or ";
+          var a = document.createElement("a");
+          a.href = "/" + idx[mk].s + "/";
+          a.textContent = "see all " + idx[mk].t + " models";
+          out.append(a, ".");
+          return;
         }
-        if (!key) {
-          out.innerHTML = ""; out.append("That VIN decodes to a " + name + ". " + (fmo ? "We have no recalls on file for that model — " : "We couldn't tell which model it is — "));
-          var a = document.createElement("a"); a.href = "/" + idx[mk].s + "/"; a.textContent = "see all " + idx[mk].t + " models"; out.append(a, "."); return;
-        }
+        var key = keys[0];
         go(mk, key, y);
       })
-      .catch(function () { clearTimeout(timer); out.textContent = "Couldn't decode that VIN right now. Use the official NHTSA lookup below."; });
+      .catch(function () { clearTimeout(timer); if (requestId === submission) out.textContent = "Couldn't decode that VIN right now. Use the official NHTSA lookup below."; });
   });
 })();

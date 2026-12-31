@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Buick Recalls by Model — Car Recall Tracker</title>
-<meta name="description" content="Every Buick model with an open NHTSA safety recall, model years 2018–2026. Plain-English explanations and what to do.">
+<title>Buick Recall Check by VIN, Model and Year | U.S. Recalls</title>
+<meta name="description" content="Check your Buick VIN at NHTSA for open recalls. Browse 24 recalls on file for 7 models (2018–2026), with campaign numbers and repair details.">
 
 <link rel="canonical" href="https://carrecalltracker.com/buick/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Car Recall Tracker">
-<meta property="og:title" content="Buick Recalls by Model — Car Recall Tracker">
-<meta property="og:description" content="Every Buick model with an open NHTSA safety recall, model years 2018–2026. Plain-English explanations and what to do.">
+<meta property="og:title" content="Buick Recall Check by VIN, Model and Year | U.S. Recalls">
+<meta property="og:description" content="Check your Buick VIN at NHTSA for open recalls. Browse 24 recalls on file for 7 models (2018–2026), with campaign numbers and repair details.">
 <meta property="og:url" content="https://carrecalltracker.com/buick/">
 <meta property="og:image" content="https://carrecalltracker.com/static/og.png">
 <meta property="og:image:width" content="1200">
@@ -28,8 +28,11 @@
 
 <link rel="stylesheet" href="/static/style.css?v=20261231">
 <link rel="alternate" type="application/rss+xml" title="Buick recalls — Car Recall Tracker" href="/buick/feed.xml">
-<script src="/static/app.js?v=20261231" defer></script>
 
+
+
+<link rel="stylesheet" href="/static/make.css">
+<script src="/static/make.js" defer></script>
 
 </head>
 <body>
@@ -39,24 +42,51 @@
 <main id="main">
 
 <p class="crumb"><a href="/">Home</a> › Buick</p>
-<h1>Buick recalls by model</h1>
-<p class="lead">Buick has 24 NHTSA safety recalls covering 7 models from model years 2018–2026, 3 of them filed in the last 12 months.
-The most common problem areas are air bags, brakes and fuel system.
-The Buick Enclave has the most recalls of any Buick model here (10).</p>
-<p>None of these recalls currently carries a do-not-drive or park-outside advisory. 3 can be fixed by an over-the-air software update (<a href="/articles/over-the-air-recalls/">how that works</a>). The most recent was filed on Dec 17, 2026: <a href="/recall/26v826000/">Buick Enclave and Cadillac Escalade Driver Airbag May Burst</a>.</p>
-<p>Recall repairs are free at any franchised Buick dealer. A recall often covers only part of a model year, so pick your model below to read each recall in plain English, then confirm with your VIN at <a href="https://www.nhtsa.gov/recalls" rel="nofollow">nhtsa.gov/recalls</a>. New to recalls? Start with <a href="/articles/how-a-car-recall-happens/">how a car recall happens</a>.</p>
-<div class="contact"><p><strong>Buick</strong> — <a href="https://www.buick.com/ownercenter/recalls" rel="nofollow noopener">official Buick recall lookup</a></p><p>Customer service: <a href="tel:+18005217300">1-800-521-7300</a></p></div>
-<p class="meta">Follow new Buick recalls by <a href="/buick/feed.xml">RSS</a>.</p>
-<ul class="grid"><li><a href="/buick/enclave/">Enclave</a>
-<small>10 recalls · 2018–2026</small></li><li><a href="/buick/encore/">Encore</a>
-<small>3 recalls · 2019–2020</small></li><li><a href="/buick/encore-gx/">Encore GX</a>
-<small>4 recalls · 2020–2026</small></li><li><a href="/buick/envision/">Envision</a>
-<small>4 recalls · 2021–2026</small></li><li><a href="/buick/envista/">Envista</a>
-<small>2 recalls · 2024–2025</small></li><li><a href="/buick/lacrosse/">LaCrosse</a>
-<small>4 recalls · 2018–2019</small></li><li><a href="/buick/regal/">Regal</a>
+<h1>Buick recall check by VIN, model and year</h1>
+<p class="lead">We track 24 U.S. safety recalls for 7 Buick models across model years 2018–2026. <a href="#latest">See the latest Buick recalls</a>.</p>
+<section class="vin-check" aria-labelledby="vin-heading">
+<h2 id="vin-heading">Does my Buick have an open recall?</h2>
+<p>Use the 17-character VIN on your registration or at the lower left of the windshield. NHTSA checks for unrepaired recalls on that specific vehicle.</p>
+<div class="vin-options"><a class="official" href="https://www.nhtsa.gov/recalls">Check VIN at NHTSA <span aria-hidden="true">↗</span></a>
+<a href="https://www.buick.com/ownercenter/recalls">Buick recall information <span aria-hidden="true">↗</span></a>
+<a href="tel:+18005217300">Buick support <span>1-800-521-7300</span></a></div>
+<p class="meta"><a href="/articles/vin-lookup-no-open-recalls/">Why can my VIN show zero when my model has a recall?</a></p>
+</section>
+
+<h2 id="models">Find your Buick model</h2>
+<div id="make-filter" hidden>
+<label>Model name<input id="model-filter" type="search" placeholder="Search models" autocomplete="off" maxlength="65"></label>
+<label>Model year<select id="make-year"><option value="">All years</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option><option>2020</option><option>2019</option><option>2018</option></select></label>
+<button type="button" class="btn" id="make-reset">Reset</button>
+</div>
+<p id="make-count" class="meta" role="status">Select a model to see the affected years, recall notices and remedies on file.</p>
+<ul class="grid" id="make-models"><li data-model="Enclave" data-listed="2018 2019 2020 2021 2022 2026"><a href="/buick/enclave/">Enclave<span class="sr"> recalls</span></a>
+<small>10 recalls · 2018–2026</small></li><li data-model="Encore" data-listed="2019 2020"><a href="/buick/encore/">Encore<span class="sr"> recalls</span></a>
+<small>3 recalls · 2019–2020</small></li><li data-model="Encore GX" data-listed="2020 2021 2022 2024 2025 2026"><a href="/buick/encore-gx/">Encore GX<span class="sr"> recalls</span></a>
+<small>4 recalls · 2020–2026</small></li><li data-model="Envision" data-listed="2021 2022 2023 2024 2026"><a href="/buick/envision/">Envision<span class="sr"> recalls</span></a>
+<small>4 recalls · 2021–2026</small></li><li data-model="Envista" data-listed="2024 2025"><a href="/buick/envista/">Envista<span class="sr"> recalls</span></a>
+<small>2 recalls · 2024–2025</small></li><li data-model="LaCrosse" data-listed="2018 2019"><a href="/buick/lacrosse/">LaCrosse<span class="sr"> recalls</span></a>
+<small>4 recalls · 2018–2019</small></li><li data-model="Regal" data-listed="2018 2019 2020"><a href="/buick/regal/">Regal<span class="sr"> recalls</span></a>
 <small>4 recalls · 2018–2020</small></li></ul>
+<p class="meta">These are campaigns on file, including ones that may already be repaired. A missing year or model does not rule out a recall. <a href="/about/#editorial">How we collect the data</a></p>
+<h2 id="latest">Latest Buick recalls on file</h2>
+<p>We have 3 campaigns on file from the last 12 months. Each date is when NHTSA received the report.</p>
+<ul class="list recent-make"><li><div class="meta"><time datetime="2026-12-17">Dec 17, 2026</time> · 26V826000 · N262580820</div>
+<a href="/recall/26v826000/">Buick Enclave and Cadillac Escalade Driver Airbag May Burst</a>
+<div class="meta">Enclave, LaCrosse</div></li><li><div class="meta"><time datetime="2026-08-20">Aug 20, 2026</time> · 26V539000 · A262554900</div>
+<a href="/recall/26v539000/">Buick and Chevrolet Rearview Camera May Show Blank Image</a>
+<div class="meta">Encore GX, Envista</div></li><li><div class="meta"><time datetime="2026-02-26">Feb 26, 2026</time> · 26V114000 · N252540430</div>
+<a href="/recall/26v114000/">GM vehicles may be missing the electronic owner&#39;s manual</a>
+<div class="meta">Enclave, Envision</div></li><li><div class="meta"><time datetime="2024-09-25">Sep 25, 2024</time> · 24V710000</div>
+<a href="/recall/24v710000/">Buick Envision Missing Tire Information Label</a>
+<div class="meta">Envision</div></li><li><div class="meta"><time datetime="2023-11-06">Nov 6, 2023</time> · 23V744000 · A232424320</div>
+<a href="/recall/23v744000/">Buick, Chevrolet Instrument Panel May Go Blank</a>
+<div class="meta">Encore GX, Envista</div></li></ul>
+<p><a href="/#vin-form">Look up a campaign number from your letter</a> · <a href="/buick/feed.xml">Follow Buick recalls by RSS</a> · <a href="/latest/">New recalls across all makes</a></p>
 <h2>Buick problem guides</h2>
+<p>The most frequent categories in our Buick records include air bags, brakes, fuel system. A campaign may cover several models.</p>
 <ul class="list"><li><a href="/guides/buick-air-bags-recalls/">Which Buick Models Have Air Bag Deployment or Warning Light Recalls?</a> <small class="meta">· 6 recalls</small></li><li><a href="/guides/buick-equipment-recalls/">Buick Equipment Recalls Address Emergency Jacks and Missing Owner Information</a> <small class="meta">· 3 recalls</small></li></ul>
+<p>3 campaigns on file with an <a href="/articles/over-the-air-recalls/">over-the-air software remedy</a>.</p>
 
 
 </main>

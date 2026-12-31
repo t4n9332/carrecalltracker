@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mazda Recalls by Model — Car Recall Tracker</title>
-<meta name="description" content="Every Mazda model with an open NHTSA safety recall, model years 2018–2025. Plain-English explanations and what to do.">
+<title>Mazda Recall Check by VIN, Model and Year | U.S. Recalls</title>
+<meta name="description" content="Check your Mazda VIN at NHTSA for open recalls. Browse 33 recalls on file for 10 models (2018–2025), with campaign numbers and repair details.">
 
 <link rel="canonical" href="https://carrecalltracker.com/mazda/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Car Recall Tracker">
-<meta property="og:title" content="Mazda Recalls by Model — Car Recall Tracker">
-<meta property="og:description" content="Every Mazda model with an open NHTSA safety recall, model years 2018–2025. Plain-English explanations and what to do.">
+<meta property="og:title" content="Mazda Recall Check by VIN, Model and Year | U.S. Recalls">
+<meta property="og:description" content="Check your Mazda VIN at NHTSA for open recalls. Browse 33 recalls on file for 10 models (2018–2025), with campaign numbers and repair details.">
 <meta property="og:url" content="https://carrecalltracker.com/mazda/">
 <meta property="og:image" content="https://carrecalltracker.com/static/og.png">
 <meta property="og:image:width" content="1200">
@@ -28,8 +28,11 @@
 
 <link rel="stylesheet" href="/static/style.css?v=20261231">
 <link rel="alternate" type="application/rss+xml" title="Mazda recalls — Car Recall Tracker" href="/mazda/feed.xml">
-<script src="/static/app.js?v=20261231" defer></script>
 
+
+
+<link rel="stylesheet" href="/static/make.css">
+<script src="/static/make.js" defer></script>
 
 </head>
 <body>
@@ -39,27 +42,54 @@
 <main id="main">
 
 <p class="crumb"><a href="/">Home</a> › Mazda</p>
-<h1>Mazda recalls by model</h1>
-<p class="lead">Mazda has 33 NHTSA safety recalls covering 10 models from model years 2018–2025.
-The most common problem areas are electrical system, air bags and brakes.
-The Mazda Mazda3 has the most recalls of any Mazda model here (15).</p>
-<p>None of these recalls currently carries a do-not-drive or park-outside advisory. The most recent was filed on Oct 29, 2025: <a href="/recall/25v737000/">Mazda CX-50 Suspension Bolts May Not Be Tight</a>.</p>
-<p>Recall repairs are free at any franchised Mazda dealer. A recall often covers only part of a model year, so pick your model below to read each recall in plain English, then confirm with your VIN at <a href="https://www.nhtsa.gov/recalls" rel="nofollow">nhtsa.gov/recalls</a>. New to recalls? Start with <a href="/articles/how-a-car-recall-happens/">how a car recall happens</a>.</p>
-<div class="contact"><p><strong>Mazda</strong> — <a href="https://www.mazdausa.com/owners/recalls" rel="nofollow noopener">official Mazda recall lookup</a></p><p>Customer service: <a href="tel:+18002225500">1-800-222-5500</a></p></div>
-<p class="meta">Follow new Mazda recalls by <a href="/mazda/feed.xml">RSS</a>.</p>
-<ul class="grid"><li><a href="/mazda/cx-3/">CX-3</a>
-<small>2 recalls · 2018–2021</small></li><li><a href="/mazda/cx-30/">CX-30</a>
-<small>7 recalls · 2020–2025</small></li><li><a href="/mazda/cx-5/">CX-5</a>
-<small>3 recalls · 2018–2019</small></li><li><a href="/mazda/cx-50/">CX-50</a>
-<small>6 recalls · 2023–2025</small></li><li><a href="/mazda/cx-70/">CX-70</a>
-<small>4 recalls · 2025</small></li><li><a href="/mazda/cx-9/">CX-9</a>
-<small>4 recalls · 2018–2021</small></li><li><a href="/mazda/cx-90/">CX-90</a>
-<small>2 recalls · 2025</small></li><li><a href="/mazda/mazda3/">Mazda3</a>
-<small>15 recalls · 2018–2024</small></li><li><a href="/mazda/mazda6/">Mazda6</a>
-<small>2 recalls · 2018–2019</small></li><li><a href="/mazda/mx-5/">MX-5</a>
+<h1>Mazda recall check by VIN, model and year</h1>
+<p class="lead">We track 33 U.S. safety recalls for 10 Mazda models across model years 2018–2025. <a href="#latest">See the latest Mazda recalls</a>.</p>
+<section class="vin-check" aria-labelledby="vin-heading">
+<h2 id="vin-heading">Does my Mazda have an open recall?</h2>
+<p>Use the 17-character VIN on your registration or at the lower left of the windshield. NHTSA checks for unrepaired recalls on that specific vehicle.</p>
+<div class="vin-options"><a class="official" href="https://www.nhtsa.gov/recalls">Check VIN at NHTSA <span aria-hidden="true">↗</span></a>
+<a href="https://www.mazdausa.com/owners/recalls">Mazda recall information <span aria-hidden="true">↗</span></a>
+<a href="tel:+18002225500">Mazda support <span>1-800-222-5500</span></a></div>
+<p class="meta"><a href="/articles/vin-lookup-no-open-recalls/">Why can my VIN show zero when my model has a recall?</a></p>
+</section>
+
+<h2 id="models">Find your Mazda model</h2>
+<div id="make-filter" hidden>
+<label>Model name<input id="model-filter" type="search" placeholder="Search models" autocomplete="off" maxlength="65"></label>
+<label>Model year<select id="make-year"><option value="">All years</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option><option>2020</option><option>2019</option><option>2018</option></select></label>
+<button type="button" class="btn" id="make-reset">Reset</button>
+</div>
+<p id="make-count" class="meta" role="status">Select a model to see the affected years, recall notices and remedies on file.</p>
+<ul class="grid" id="make-models"><li data-model="CX-3" data-listed="2018 2019 2020 2021"><a href="/mazda/cx-3/">CX-3<span class="sr"> recalls</span></a>
+<small>2 recalls · 2018–2021</small></li><li data-model="CX-30" data-listed="2020 2021 2022 2023 2024 2025"><a href="/mazda/cx-30/">CX-30<span class="sr"> recalls</span></a>
+<small>7 recalls · 2020–2025</small></li><li data-model="CX-5" data-listed="2018 2019"><a href="/mazda/cx-5/">CX-5<span class="sr"> recalls</span></a>
+<small>3 recalls · 2018–2019</small></li><li data-model="CX-50" data-listed="2023 2024 2025"><a href="/mazda/cx-50/">CX-50<span class="sr"> recalls</span></a>
+<small>6 recalls · 2023–2025</small></li><li data-model="CX-70" data-listed="2025"><a href="/mazda/cx-70/">CX-70<span class="sr"> recalls</span></a>
+<small>4 recalls · 2025</small></li><li data-model="CX-9" data-listed="2018 2019 2020 2021"><a href="/mazda/cx-9/">CX-9<span class="sr"> recalls</span></a>
+<small>4 recalls · 2018–2021</small></li><li data-model="CX-90" data-listed="2025"><a href="/mazda/cx-90/">CX-90<span class="sr"> recalls</span></a>
+<small>2 recalls · 2025</small></li><li data-model="Mazda3" data-listed="2018 2019 2020 2021 2024"><a href="/mazda/mazda3/">Mazda3<span class="sr"> recalls</span></a>
+<small>15 recalls · 2018–2024</small></li><li data-model="Mazda6" data-listed="2018 2019"><a href="/mazda/mazda6/">Mazda6<span class="sr"> recalls</span></a>
+<small>2 recalls · 2018–2019</small></li><li data-model="MX-5" data-listed="2018 2019 2020 2021 2022 2023 2024 2025"><a href="/mazda/mx-5/">MX-5<span class="sr"> recalls</span></a>
 <small>4 recalls · 2018–2025</small></li></ul>
+<p class="meta">These are campaigns on file, including ones that may already be repaired. A missing year or model does not rule out a recall. <a href="/about/#editorial">How we collect the data</a></p>
+<h2 id="latest">Latest Mazda recalls on file</h2>
+<p>We have 0 campaigns on file from the last 12 months. Each date is when NHTSA received the report.</p>
+<ul class="list recent-make"><li><div class="meta"><time datetime="2025-10-29">Oct 29, 2025</time> · 25V737000 · 7925J</div>
+<a href="/recall/25v737000/">Mazda CX-50 Suspension Bolts May Not Be Tight</a>
+<div class="meta">CX-50</div></li><li><div class="meta"><time datetime="2025-09-02">Sep 2, 2025</time> · 25V568000 · 78251</div>
+<a href="/recall/25v568000/">Mazda CX-70, CX-90 Fuel Gauge May Read Wrong</a>
+<div class="meta">CX-70, CX-90</div></li><li><div class="meta"><time datetime="2025-06-18">Jun 18, 2025</time> · 25V413000 · 7625F</div>
+<a href="/recall/25v413000/">Mazda CX-50 Airbag May Deploy Improperly</a>
+<div class="meta">CX-50</div></li><li><div class="meta"><time datetime="2025-05-29">May 29, 2025</time> · 25V357000 · 7525E</div>
+<a href="/recall/25v357000/">Mazda3 and CX-30 Air Bags May Not Deploy</a>
+<div class="meta">CX-30, Mazda3</div></li><li><div class="meta"><time datetime="2025-05-22">May 22, 2025</time> · 25V336000 · 7425E</div>
+<a href="/recall/25v336000/">Mazda MX-5 stability control warning light may not illuminate</a>
+<div class="meta">MX-5</div></li></ul>
+<p><a href="/#vin-form">Look up a campaign number from your letter</a> · <a href="/mazda/feed.xml">Follow Mazda recalls by RSS</a> · <a href="/latest/">New recalls across all makes</a></p>
 <h2>Mazda problem guides</h2>
+<p>The most frequent categories in our Mazda records include electrical system, air bags, brakes. A campaign may cover several models.</p>
 <ul class="list"><li><a href="/guides/mazda-electrical-system-recalls/">Mazda Electrical System Recalls Affect Warning Displays and Drive Power</a> <small class="meta">· 5 recalls</small></li><li><a href="/guides/mazda-air-bags-recalls/">Mazda Air Bag Recalls Involving Deployment Failures and Excessive Force</a> <small class="meta">· 4 recalls</small></li></ul>
+
 
 
 </main>

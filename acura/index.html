@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Acura Recalls by Model — Car Recall Tracker</title>
-<meta name="description" content="Every Acura model with an open NHTSA safety recall, model years 2018–2026. Plain-English explanations and what to do.">
+<title>Acura Recall Check by VIN, Model and Year | U.S. Recalls</title>
+<meta name="description" content="Check your Acura VIN at NHTSA for open recalls. Browse 37 recalls on file for 11 models (2018–2026), with campaign numbers and repair details.">
 
 <link rel="canonical" href="https://carrecalltracker.com/acura/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Car Recall Tracker">
-<meta property="og:title" content="Acura Recalls by Model — Car Recall Tracker">
-<meta property="og:description" content="Every Acura model with an open NHTSA safety recall, model years 2018–2026. Plain-English explanations and what to do.">
+<meta property="og:title" content="Acura Recall Check by VIN, Model and Year | U.S. Recalls">
+<meta property="og:description" content="Check your Acura VIN at NHTSA for open recalls. Browse 37 recalls on file for 11 models (2018–2026), with campaign numbers and repair details.">
 <meta property="og:url" content="https://carrecalltracker.com/acura/">
 <meta property="og:image" content="https://carrecalltracker.com/static/og.png">
 <meta property="og:image:width" content="1200">
@@ -28,8 +28,11 @@
 
 <link rel="stylesheet" href="/static/style.css?v=20261231">
 <link rel="alternate" type="application/rss+xml" title="Acura recalls — Car Recall Tracker" href="/acura/feed.xml">
-<script src="/static/app.js?v=20261231" defer></script>
 
+
+
+<link rel="stylesheet" href="/static/make.css">
+<script src="/static/make.js" defer></script>
 
 </head>
 <body>
@@ -39,28 +42,55 @@
 <main id="main">
 
 <p class="crumb"><a href="/">Home</a> › Acura</p>
-<h1>Acura recalls by model</h1>
-<p class="lead">Acura has 37 NHTSA safety recalls covering 11 models from model years 2018–2026, 7 of them filed in the last 12 months.
-The most common problem areas are fuel system, brakes and steering.
-The Acura MDX has the most recalls of any Acura model here (16).</p>
-<p>None of these recalls currently carries a do-not-drive or park-outside advisory. 1 can be fixed by an over-the-air software update (<a href="/articles/over-the-air-recalls/">how that works</a>). The most recent was filed on Nov 5, 2026: <a href="/recall/26v735000/">Acura ZDX Software Error May Reduce Braking Ability</a>.</p>
-<p>Recall repairs are free at any franchised Acura dealer. A recall often covers only part of a model year, so pick your model below to read each recall in plain English, then confirm with your VIN at <a href="https://www.nhtsa.gov/recalls" rel="nofollow">nhtsa.gov/recalls</a>. New to recalls? Start with <a href="/articles/how-a-car-recall-happens/">how a car recall happens</a>.</p>
-<div class="contact"><p><strong>Acura</strong> — <a href="https://mygarage.honda.com/s/recall-search?brand=acura" rel="nofollow noopener">official Acura recall lookup</a></p><p>Customer service: <a href="tel:+18882342138">1-888-234-2138</a></p></div>
-<p class="meta">Follow new Acura recalls by <a href="/acura/feed.xml">RSS</a>.</p>
-<ul class="grid"><li><a href="/acura/ilx/">ILX</a>
-<small>5 recalls · 2018–2020</small></li><li><a href="/acura/integra/">Integra</a>
-<small>4 recalls · 2023–2025</small></li><li><a href="/acura/mdx/">MDX</a>
-<small>16 recalls · 2018–2026</small></li><li><a href="/acura/mdx-sport-hybrid/">MDX Sport Hybrid</a>
-<small>3 recalls · 2018–2020</small></li><li><a href="/acura/mdx-type-s/">MDX Type S</a>
-<small>1 recall · 2022–2024</small></li><li><a href="/acura/nsx/">NSX</a>
-<small>2 recalls · 2019</small></li><li><a href="/acura/rdx/">RDX</a>
-<small>10 recalls · 2018–2025</small></li><li><a href="/acura/rlx/">RLX</a>
-<small>1 recall · 2018–2020</small></li><li><a href="/acura/tlx/">TLX</a>
-<small>11 recalls · 2018–2025</small></li><li><a href="/acura/tlx-type-s/">TLX Type S</a>
-<small>1 recall · 2021–2023</small></li><li><a href="/acura/zdx/">ZDX</a>
+<h1>Acura recall check by VIN, model and year</h1>
+<p class="lead">We track 37 U.S. safety recalls for 11 Acura models across model years 2018–2026. <a href="#latest">See the latest Acura recalls</a>.</p>
+<section class="vin-check" aria-labelledby="vin-heading">
+<h2 id="vin-heading">Does my Acura have an open recall?</h2>
+<p>Use the 17-character VIN on your registration or at the lower left of the windshield. NHTSA checks for unrepaired recalls on that specific vehicle.</p>
+<div class="vin-options"><a class="official" href="https://www.nhtsa.gov/recalls">Check VIN at NHTSA <span aria-hidden="true">↗</span></a>
+<a href="https://mygarage.honda.com/s/recall-search?brand=acura">Acura recall information <span aria-hidden="true">↗</span></a>
+<a href="tel:+18882342138">Acura support <span>1-888-234-2138</span></a></div>
+<p class="meta"><a href="/articles/vin-lookup-no-open-recalls/">Why can my VIN show zero when my model has a recall?</a></p>
+</section>
+
+<h2 id="models">Find your Acura model</h2>
+<div id="make-filter" hidden>
+<label>Model name<input id="model-filter" type="search" placeholder="Search models" autocomplete="off" maxlength="65"></label>
+<label>Model year<select id="make-year"><option value="">All years</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option><option>2020</option><option>2019</option><option>2018</option></select></label>
+<button type="button" class="btn" id="make-reset">Reset</button>
+</div>
+<p id="make-count" class="meta" role="status">Select a model to see the affected years, recall notices and remedies on file.</p>
+<ul class="grid" id="make-models"><li data-model="ILX" data-listed="2018 2019 2020"><a href="/acura/ilx/">ILX<span class="sr"> recalls</span></a>
+<small>5 recalls · 2018–2020</small></li><li data-model="Integra" data-listed="2023 2024 2025"><a href="/acura/integra/">Integra<span class="sr"> recalls</span></a>
+<small>4 recalls · 2023–2025</small></li><li data-model="MDX" data-listed="2018 2019 2020 2022 2023 2024 2025 2026"><a href="/acura/mdx/">MDX<span class="sr"> recalls</span></a>
+<small>16 recalls · 2018–2026</small></li><li data-model="MDX Sport Hybrid" data-listed="2018 2019 2020"><a href="/acura/mdx-sport-hybrid/">MDX Sport Hybrid<span class="sr"> recalls</span></a>
+<small>3 recalls · 2018–2020</small></li><li data-model="MDX Type S" data-listed="2022 2023 2024"><a href="/acura/mdx-type-s/">MDX Type S<span class="sr"> recalls</span></a>
+<small>1 recall · 2022–2024</small></li><li data-model="NSX" data-listed="2019"><a href="/acura/nsx/">NSX<span class="sr"> recalls</span></a>
+<small>2 recalls · 2019</small></li><li data-model="RDX" data-listed="2018 2019 2020 2021 2022 2023 2024 2025"><a href="/acura/rdx/">RDX<span class="sr"> recalls</span></a>
+<small>10 recalls · 2018–2025</small></li><li data-model="RLX" data-listed="2018 2020"><a href="/acura/rlx/">RLX<span class="sr"> recalls</span></a>
+<small>1 recall · 2018–2020</small></li><li data-model="TLX" data-listed="2018 2019 2020 2021 2022 2023 2024 2025"><a href="/acura/tlx/">TLX<span class="sr"> recalls</span></a>
+<small>11 recalls · 2018–2025</small></li><li data-model="TLX Type S" data-listed="2021 2022 2023"><a href="/acura/tlx-type-s/">TLX Type S<span class="sr"> recalls</span></a>
+<small>1 recall · 2021–2023</small></li><li data-model="ZDX" data-listed="2024"><a href="/acura/zdx/">ZDX<span class="sr"> recalls</span></a>
 <small>6 recalls · 2024</small></li></ul>
+<p class="meta">These are campaigns on file, including ones that may already be repaired. A missing year or model does not rule out a recall. <a href="/about/#editorial">How we collect the data</a></p>
+<h2 id="latest">Latest Acura recalls on file</h2>
+<p>We have 7 campaigns on file from the last 12 months. Each date is when NHTSA received the report.</p>
+<ul class="list recent-make"><li><div class="meta"><time datetime="2026-11-05">Nov 5, 2026</time> · 26V735000 · CQC</div>
+<a href="/recall/26v735000/">Acura ZDX Software Error May Reduce Braking Ability</a>
+<div class="meta">ZDX</div></li><li><div class="meta"><time datetime="2026-10-29">Oct 29, 2026</time> · 26V721000</div>
+<a href="/recall/26v721000/">Acura MDX and TLX May Lose Power Steering Assistance</a>
+<div class="meta">MDX, TLX</div></li><li><div class="meta"><time datetime="2026-06-04">Jun 4, 2026</time> · 26V365000</div>
+<a href="/recall/26v365000/">Honda, Acura Rear Subframe May Corrode And Fail</a>
+<div class="meta">MDX</div></li><li><div class="meta"><time datetime="2026-05-21">May 21, 2026</time> · 26V332000</div>
+<a href="/recall/26v332000/">Honda and Acura front passenger airbags may deploy unintentionally</a>
+<div class="meta">MDX, RDX, TLX</div></li><li><div class="meta"><time datetime="2026-05-14">May 14, 2026</time> · 26V306000</div>
+<a href="/recall/26v306000/">Acura ZDX Rearview Camera Display Failure</a>
+<div class="meta">ZDX</div></li></ul>
+<p><a href="/#vin-form">Look up a campaign number from your letter</a> · <a href="/acura/feed.xml">Follow Acura recalls by RSS</a> · <a href="/latest/">New recalls across all makes</a></p>
 <h2>Acura problem guides</h2>
+<p>The most frequent categories in our Acura records include fuel system, brakes, steering. A campaign may cover several models.</p>
 <ul class="list"><li><a href="/guides/acura-fuel-system-gasoline-recalls/">Acura Fuel System Recalls Involving Stalling, Leaks and Gauge Errors</a> <small class="meta">· 6 recalls</small></li><li><a href="/guides/acura-service-brakes-hydraulic-recalls/">Acura Hydraulic Brake Recalls Involving Pressure Loss and Pedal Problems</a> <small class="meta">· 6 recalls</small></li><li><a href="/guides/acura-steering-recalls/">Acura Steering Problems: Binding Gears and Loss of Power Assist</a> <small class="meta">· 4 recalls</small></li><li><a href="/guides/acura-back-over-prevention-recalls/">Acura Rearview Camera Recalls for Blank or Distorted Screens</a> <small class="meta">· 3 recalls</small></li><li><a href="/guides/acura-seats-recalls/">Acura Driver Seat Recalls for Loose Frames and Rivets</a> <small class="meta">· 3 recalls</small></li></ul>
+<p>1 campaign on file with an <a href="/articles/over-the-air-recalls/">over-the-air software remedy</a>.</p>
 
 
 </main>

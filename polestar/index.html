@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Polestar Recalls by Model — Car Recall Tracker</title>
-<meta name="description" content="Every Polestar model with an open NHTSA safety recall, model years 2021–2025. Plain-English explanations and what to do.">
+<title>Polestar Recall Check by VIN, Model and Year | U.S. Recalls</title>
+<meta name="description" content="Check your Polestar VIN at NHTSA for open recalls. Browse 13 recalls on file for 2 models (2021–2025), with campaign numbers and repair details.">
 
 <link rel="canonical" href="https://carrecalltracker.com/polestar/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Car Recall Tracker">
-<meta property="og:title" content="Polestar Recalls by Model — Car Recall Tracker">
-<meta property="og:description" content="Every Polestar model with an open NHTSA safety recall, model years 2021–2025. Plain-English explanations and what to do.">
+<meta property="og:title" content="Polestar Recall Check by VIN, Model and Year | U.S. Recalls">
+<meta property="og:description" content="Check your Polestar VIN at NHTSA for open recalls. Browse 13 recalls on file for 2 models (2021–2025), with campaign numbers and repair details.">
 <meta property="og:url" content="https://carrecalltracker.com/polestar/">
 <meta property="og:image" content="https://carrecalltracker.com/static/og.png">
 <meta property="og:image:width" content="1200">
@@ -28,8 +28,11 @@
 
 <link rel="stylesheet" href="/static/style.css?v=20261231">
 <link rel="alternate" type="application/rss+xml" title="Polestar recalls — Car Recall Tracker" href="/polestar/feed.xml">
-<script src="/static/app.js?v=20261231" defer></script>
 
+
+
+<link rel="stylesheet" href="/static/make.css">
+<script src="/static/make.js" defer></script>
 
 </head>
 <body>
@@ -39,19 +42,46 @@
 <main id="main">
 
 <p class="crumb"><a href="/">Home</a> › Polestar</p>
-<h1>Polestar recalls by model</h1>
-<p class="lead">Polestar has 13 NHTSA safety recalls covering 2 models from model years 2021–2025, 1 of them filed in the last 12 months.
-The most common problem areas are electrical system, rear camera and air bags.
-The Polestar Polestar 2 has the most recalls of any Polestar model here (7).</p>
-<p>None of these recalls currently carries a do-not-drive or park-outside advisory. 3 can be fixed by an over-the-air software update (<a href="/articles/over-the-air-recalls/">how that works</a>). The most recent was filed on Jan 23, 2026: <a href="/recall/26v037000/">Polestar 3 Rear Seat Backrest Brackets May Be Loose</a>.</p>
-<p>Recall repairs are free at any franchised Polestar dealer. A recall often covers only part of a model year, so pick your model below to read each recall in plain English, then confirm with your VIN at <a href="https://www.nhtsa.gov/recalls" rel="nofollow">nhtsa.gov/recalls</a>. New to recalls? Start with <a href="/articles/how-a-car-recall-happens/">how a car recall happens</a>.</p>
-<div class="contact"><p><strong>Polestar</strong> — <a href="https://www.polestar.com/us/support/recall-information/" rel="nofollow noopener">official Polestar recall lookup</a></p><p>Customer service: <a href="tel:+18008062504">1-800-806-2504</a></p></div>
-<p class="meta">Follow new Polestar recalls by <a href="/polestar/feed.xml">RSS</a>.</p>
-<ul class="grid"><li><a href="/polestar/polestar-2/">Polestar 2</a>
-<small>7 recalls · 2021–2025</small></li><li><a href="/polestar/polestar-3/">Polestar 3</a>
+<h1>Polestar recall check by VIN, model and year</h1>
+<p class="lead">We track 13 U.S. safety recalls for 2 Polestar models across model years 2021–2025. <a href="#latest">See the latest Polestar recalls</a>.</p>
+<section class="vin-check" aria-labelledby="vin-heading">
+<h2 id="vin-heading">Does my Polestar have an open recall?</h2>
+<p>Use the 17-character VIN on your registration or at the lower left of the windshield. NHTSA checks for unrepaired recalls on that specific vehicle.</p>
+<div class="vin-options"><a class="official" href="https://www.nhtsa.gov/recalls">Check VIN at NHTSA <span aria-hidden="true">↗</span></a>
+<a href="https://www.polestar.com/us/support/recall-information/">Polestar recall information <span aria-hidden="true">↗</span></a>
+<a href="tel:+18008062504">Polestar support <span>1-800-806-2504</span></a></div>
+<p class="meta"><a href="/articles/vin-lookup-no-open-recalls/">Why can my VIN show zero when my model has a recall?</a></p>
+</section>
+
+<h2 id="models">Find your Polestar model</h2>
+<div id="make-filter" hidden>
+<label>Model name<input id="model-filter" type="search" placeholder="Search models" autocomplete="off" maxlength="65"></label>
+<label>Model year<select id="make-year"><option value="">All years</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option></select></label>
+<button type="button" class="btn" id="make-reset">Reset</button>
+</div>
+<p id="make-count" class="meta" role="status">Select a model to see the affected years, recall notices and remedies on file.</p>
+<ul class="grid" id="make-models"><li data-model="Polestar 2" data-listed="2021 2022 2023 2024 2025"><a href="/polestar/polestar-2/">Polestar 2<span class="sr"> recalls</span></a>
+<small>7 recalls · 2021–2025</small></li><li data-model="Polestar 3" data-listed="2025"><a href="/polestar/polestar-3/">Polestar 3<span class="sr"> recalls</span></a>
 <small>6 recalls · 2025</small></li></ul>
+<p class="meta">These are campaigns on file, including ones that may already be repaired. A missing year or model does not rule out a recall. <a href="/about/#editorial">How we collect the data</a></p>
+<h2 id="latest">Latest Polestar recalls on file</h2>
+<p>We have 1 campaign on file from the last 12 months. Each date is when NHTSA received the report.</p>
+<ul class="list recent-make"><li><div class="meta"><time datetime="2026-01-23">Jan 23, 2026</time> · 26V037000 · RP1079</div>
+<a href="/recall/26v037000/">Polestar 3 Rear Seat Backrest Brackets May Be Loose</a>
+<div class="meta">Polestar 3</div></li><li><div class="meta"><time datetime="2025-09-15">Sep 15, 2025</time> · 25V615000 · RP1069</div>
+<a href="/recall/25v615000/">Polestar 2 Rearview Camera May Not Display in Reverse</a>
+<div class="meta">Polestar 2</div></li><li><div class="meta"><time datetime="2025-08-26">Aug 26, 2025</time> · 25V555000 · RP1064</div>
+<a href="/recall/25v555000/">Polestar 3 Front Bumper May Detach</a>
+<div class="meta">Polestar 3</div></li><li><div class="meta"><time datetime="2025-07-14">Jul 14, 2025</time> · 25V420000 · RP1060</div>
+<a href="/recall/25v420000/">Polestar 3 Panoramic Sunroof Detachment Risk</a>
+<div class="meta">Polestar 3</div></li><li><div class="meta"><time datetime="2025-07-07">Jul 7, 2025</time> · 25V453000 · RP1063</div>
+<a href="/recall/25v453000/">Polestar 3 Wiring Damage May Cause Malfunctions</a>
+<div class="meta">Polestar 3</div></li></ul>
+<p><a href="/#vin-form">Look up a campaign number from your letter</a> · <a href="/polestar/feed.xml">Follow Polestar recalls by RSS</a> · <a href="/latest/">New recalls across all makes</a></p>
 <h2>Polestar problem guides</h2>
+<p>The most frequent categories in our Polestar records include electrical system, rear camera, air bags. A campaign may cover several models.</p>
 <ul class="list"><li><a href="/guides/polestar-back-over-prevention-recalls/">Why Does the Polestar Rearview Camera Fail to Display?</a> <small class="meta">· 3 recalls</small></li><li><a href="/guides/polestar-electrical-system-recalls/">Polestar Electrical Recalls Address Drive Power and Steering Assist Loss</a> <small class="meta">· 3 recalls</small></li></ul>
+<p>3 campaigns on file with an <a href="/articles/over-the-air-recalls/">over-the-air software remedy</a>.</p>
 
 
 </main>

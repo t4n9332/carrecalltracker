@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rivian Recalls by Model — Car Recall Tracker</title>
-<meta name="description" content="Every Rivian model with an open NHTSA safety recall, model years 2022–2027. Plain-English explanations and what to do.">
+<title>Rivian Recall Check by VIN, Model and Year | U.S. Recalls</title>
+<meta name="description" content="Check your Rivian VIN at NHTSA for open recalls. Browse 27 recalls on file for 4 models (2022–2027), with campaign numbers and repair details.">
 
 <link rel="canonical" href="https://carrecalltracker.com/rivian/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Car Recall Tracker">
-<meta property="og:title" content="Rivian Recalls by Model — Car Recall Tracker">
-<meta property="og:description" content="Every Rivian model with an open NHTSA safety recall, model years 2022–2027. Plain-English explanations and what to do.">
+<meta property="og:title" content="Rivian Recall Check by VIN, Model and Year | U.S. Recalls">
+<meta property="og:description" content="Check your Rivian VIN at NHTSA for open recalls. Browse 27 recalls on file for 4 models (2022–2027), with campaign numbers and repair details.">
 <meta property="og:url" content="https://carrecalltracker.com/rivian/">
 <meta property="og:image" content="https://carrecalltracker.com/static/og.png">
 <meta property="og:image:width" content="1200">
@@ -28,8 +28,11 @@
 
 <link rel="stylesheet" href="/static/style.css?v=20261231">
 <link rel="alternate" type="application/rss+xml" title="Rivian recalls — Car Recall Tracker" href="/rivian/feed.xml">
-<script src="/static/app.js?v=20261231" defer></script>
 
+
+
+<link rel="stylesheet" href="/static/make.css">
+<script src="/static/make.js" defer></script>
 
 </head>
 <body>
@@ -39,21 +42,48 @@
 <main id="main">
 
 <p class="crumb"><a href="/">Home</a> › Rivian</p>
-<h1>Rivian recalls by model</h1>
-<p class="lead">Rivian has 27 NHTSA safety recalls covering 4 models from model years 2022–2027, 7 of them filed in the last 12 months.
-The most common problem areas are electrical system, exterior lighting and seat belts.
-The Rivian R1S has the most recalls of any Rivian model here (24).</p>
-<p>None of these recalls currently carries a do-not-drive or park-outside advisory. 3 can be fixed by an over-the-air software update (<a href="/articles/over-the-air-recalls/">how that works</a>). The most recent was filed on Nov 27, 2026: <a href="/recall/26v790000/">Rivian R1S and R1T Doors May Unlatch Unexpectedly</a>.</p>
-<p>Recall repairs are free at any franchised Rivian dealer. A recall often covers only part of a model year, so pick your model below to read each recall in plain English, then confirm with your VIN at <a href="https://www.nhtsa.gov/recalls" rel="nofollow">nhtsa.gov/recalls</a>. New to recalls? Start with <a href="/articles/how-a-car-recall-happens/">how a car recall happens</a>.</p>
-<div class="contact"><p><strong>Rivian</strong> — <a href="https://rivian.com/support/article/recall-information" rel="nofollow noopener">official Rivian recall lookup</a></p><p>Customer service: <a href="tel:+18887484261">1-888-748-4261</a></p></div>
-<p class="meta">Follow new Rivian recalls by <a href="/rivian/feed.xml">RSS</a>.</p>
-<ul class="grid"><li><a href="/rivian/edv/">EDV</a>
-<small>2 recalls · 2022</small></li><li><a href="/rivian/r1s/">R1S</a>
-<small>24 recalls · 2022–2027</small></li><li><a href="/rivian/r1t/">R1T</a>
-<small>20 recalls · 2022–2027</small></li><li><a href="/rivian/r2/">R2</a>
+<h1>Rivian recall check by VIN, model and year</h1>
+<p class="lead">We track 27 U.S. safety recalls for 4 Rivian models across model years 2022–2027. <a href="#latest">See the latest Rivian recalls</a>.</p>
+<section class="vin-check" aria-labelledby="vin-heading">
+<h2 id="vin-heading">Does my Rivian have an open recall?</h2>
+<p>Use the 17-character VIN on your registration or at the lower left of the windshield. NHTSA checks for unrepaired recalls on that specific vehicle.</p>
+<div class="vin-options"><a class="official" href="https://www.nhtsa.gov/recalls">Check VIN at NHTSA <span aria-hidden="true">↗</span></a>
+<a href="https://rivian.com/support/article/recall-information">Rivian recall information <span aria-hidden="true">↗</span></a>
+<a href="tel:+18887484261">Rivian support <span>1-888-748-4261</span></a></div>
+<p class="meta"><a href="/articles/vin-lookup-no-open-recalls/">Why can my VIN show zero when my model has a recall?</a></p>
+</section>
+
+<h2 id="models">Find your Rivian model</h2>
+<div id="make-filter" hidden>
+<label>Model name<input id="model-filter" type="search" placeholder="Search models" autocomplete="off" maxlength="65"></label>
+<label>Model year<select id="make-year"><option value="">All years</option><option>2027</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option></select></label>
+<button type="button" class="btn" id="make-reset">Reset</button>
+</div>
+<p id="make-count" class="meta" role="status">Select a model to see the affected years, recall notices and remedies on file.</p>
+<ul class="grid" id="make-models"><li data-model="EDV" data-listed="2022"><a href="/rivian/edv/">EDV<span class="sr"> recalls</span></a>
+<small>2 recalls · 2022</small></li><li data-model="R1S" data-listed="2022 2023 2024 2025 2026 2027"><a href="/rivian/r1s/">R1S<span class="sr"> recalls</span></a>
+<small>24 recalls · 2022–2027</small></li><li data-model="R1T" data-listed="2022 2023 2024 2025 2026 2027"><a href="/rivian/r1t/">R1T<span class="sr"> recalls</span></a>
+<small>20 recalls · 2022–2027</small></li><li data-model="R2" data-listed="2027"><a href="/rivian/r2/">R2<span class="sr"> recalls</span></a>
 <small>3 recalls · 2027</small></li></ul>
+<p class="meta">These are campaigns on file, including ones that may already be repaired. A missing year or model does not rule out a recall. <a href="/about/#editorial">How we collect the data</a></p>
+<h2 id="latest">Latest Rivian recalls on file</h2>
+<p>We have 7 campaigns on file from the last 12 months. Each date is when NHTSA received the report.</p>
+<ul class="list recent-make"><li><div class="meta"><time datetime="2026-11-27">Nov 27, 2026</time> · 26V790000 · FSAM-1928</div>
+<a href="/recall/26v790000/">Rivian R1S and R1T Doors May Unlatch Unexpectedly</a>
+<div class="meta">R1S, R1T</div></li><li><div class="meta"><time datetime="2026-11-19">Nov 19, 2026</time> · 26V761000 · FSAM-1900</div>
+<a href="/recall/26v761000/">Rivian R1S, R1T, and R2 Have Incorrect Tire Labels</a>
+<div class="meta">R1S, R1T, R2</div></li><li><div class="meta"><time datetime="2026-09-29">Sep 29, 2026</time> · 26V625000 · FSAM-1888</div>
+<a href="/recall/26v625000/">Rivian R2 Loose Battery Fastener Cuts Drive Power</a>
+<div class="meta">R2</div></li><li><div class="meta"><time datetime="2026-09-16">Sep 16, 2026</time> · 26V597000 · FSAM-1866</div>
+<a href="/recall/26v597000/">Rivian R1S and R1T backup camera display issue</a>
+<div class="meta">R1S, R1T, R2</div></li><li><div class="meta"><time datetime="2026-08-06">Aug 6, 2026</time> · 26V508000 · FSAM-1833</div>
+<a href="/recall/26v508000/">Rivian R1S and R1T Front Turn Signals May Fail</a>
+<div class="meta">R1S, R1T</div></li></ul>
+<p><a href="/#vin-form">Look up a campaign number from your letter</a> · <a href="/rivian/feed.xml">Follow Rivian recalls by RSS</a> · <a href="/latest/">New recalls across all makes</a></p>
 <h2>Rivian problem guides</h2>
+<p>The most frequent categories in our Rivian records include electrical system, exterior lighting, seat belts. A campaign may cover several models.</p>
 <ul class="list"><li><a href="/guides/rivian-electrical-system-recalls/">Rivian Electrical Recalls Cover Power Loss, Doors, and Lighting</a> <small class="meta">· 5 recalls</small></li><li><a href="/guides/rivian-exterior-lighting-recalls/">Rivian Exterior Lighting Recalls Cover Turn Signals and Headlight Problems</a> <small class="meta">· 5 recalls</small></li><li><a href="/guides/rivian-seat-belts-recalls/">Rivian Seat Belt Recalls Cover Loose Anchors and Retractors</a> <small class="meta">· 5 recalls</small></li><li><a href="/guides/rivian-equipment-recalls/">Rivian Equipment Recalls Cover Missing Warnings and Incorrect Tire Labels</a> <small class="meta">· 3 recalls</small></li></ul>
+<p>3 campaigns on file with an <a href="/articles/over-the-air-recalls/">over-the-air software remedy</a>.</p>
 
 
 </main>

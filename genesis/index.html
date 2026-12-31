@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Genesis Recalls by Model — Car Recall Tracker</title>
-<meta name="description" content="Every Genesis model with an open NHTSA safety recall, model years 2018–2026. Plain-English explanations and what to do.">
+<title>Genesis Recall Check by VIN, Model and Year | U.S. Recalls</title>
+<meta name="description" content="Check your Genesis VIN at NHTSA for open recalls. Browse 33 recalls on file for 6 models (2018–2026), with campaign numbers and repair details.">
 
 <link rel="canonical" href="https://carrecalltracker.com/genesis/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Car Recall Tracker">
-<meta property="og:title" content="Genesis Recalls by Model — Car Recall Tracker">
-<meta property="og:description" content="Every Genesis model with an open NHTSA safety recall, model years 2018–2026. Plain-English explanations and what to do.">
+<meta property="og:title" content="Genesis Recall Check by VIN, Model and Year | U.S. Recalls">
+<meta property="og:description" content="Check your Genesis VIN at NHTSA for open recalls. Browse 33 recalls on file for 6 models (2018–2026), with campaign numbers and repair details.">
 <meta property="og:url" content="https://carrecalltracker.com/genesis/">
 <meta property="og:image" content="https://carrecalltracker.com/static/og.png">
 <meta property="og:image:width" content="1200">
@@ -28,8 +28,11 @@
 
 <link rel="stylesheet" href="/static/style.css?v=20261231">
 <link rel="alternate" type="application/rss+xml" title="Genesis recalls — Car Recall Tracker" href="/genesis/feed.xml">
-<script src="/static/app.js?v=20261231" defer></script>
 
+
+
+<link rel="stylesheet" href="/static/make.css">
+<script src="/static/make.js" defer></script>
 
 </head>
 <body>
@@ -39,23 +42,54 @@
 <main id="main">
 
 <p class="crumb"><a href="/">Home</a> › Genesis</p>
-<h1>Genesis recalls by model</h1>
-<p class="lead">Genesis has 33 NHTSA safety recalls covering 6 models from model years 2018–2026, 5 of them filed in the last 12 months.
-The most common problem areas are electrical system, fuel system and seat belts.
-The Genesis G80 has the most recalls of any Genesis model here (14).</p>
-<p>Of these, 0 have a do-not-drive advisory and 4 have a park-outside fire advisory — see the <a href="/do-not-drive/">do-not-drive</a> and <a href="/park-outside/">park-outside</a> lists. The most recent was filed on Nov 20, 2026: <a href="/recall/26v766000/">Genesis GV80 Front Suspension Joint May Come Apart</a>.</p>
-<p>Recall repairs are free at any franchised Genesis dealer. A recall often covers only part of a model year, so pick your model below to read each recall in plain English, then confirm with your VIN at <a href="https://www.nhtsa.gov/recalls" rel="nofollow">nhtsa.gov/recalls</a>. New to recalls? Start with <a href="/articles/how-a-car-recall-happens/">how a car recall happens</a>.</p>
-<div class="contact"><p><strong>Genesis</strong> — <a href="https://autoservice.genesismotorsusa.com/campaignhome" rel="nofollow noopener">official Genesis recall lookup</a></p><p>Customer service: <a href="tel:+18443409741">1-844-340-9741</a></p></div>
-<p class="meta">Follow new Genesis recalls by <a href="/genesis/feed.xml">RSS</a>.</p>
-<ul class="grid"><li><a href="/genesis/g70/">G70</a>
-<small>6 recalls · 2019–2023</small></li><li><a href="/genesis/g80/">G80</a>
-<small>14 recalls · 2018–2026</small></li><li><a href="/genesis/g90/">G90</a>
-<small>10 recalls · 2018–2025</small></li><li><a href="/genesis/gv60/">GV60</a>
-<small>9 recalls · 2023–2025</small></li><li><a href="/genesis/gv70/">GV70</a>
-<small>9 recalls · 2022–2026</small></li><li><a href="/genesis/gv80/">GV80</a>
+<h1>Genesis recall check by VIN, model and year</h1>
+<p class="lead">We track 33 U.S. safety recalls for 6 Genesis models across model years 2018–2026. <a href="#latest">See the latest Genesis recalls</a>.</p>
+<section class="vin-check" aria-labelledby="vin-heading">
+<h2 id="vin-heading">Does my Genesis have an open recall?</h2>
+<p>Use the 17-character VIN on your registration or at the lower left of the windshield. NHTSA checks for unrepaired recalls on that specific vehicle.</p>
+<div class="vin-options"><a class="official" href="https://www.nhtsa.gov/recalls">Check VIN at NHTSA <span aria-hidden="true">↗</span></a>
+<a href="https://autoservice.genesismotorsusa.com/campaignhome">Genesis recall information <span aria-hidden="true">↗</span></a>
+<a href="tel:+18443409741">Genesis support <span>1-844-340-9741</span></a></div>
+<p class="meta"><a href="/articles/vin-lookup-no-open-recalls/">Why can my VIN show zero when my model has a recall?</a></p>
+</section>
+<details class="warn">
+<summary>4 Genesis campaigns with do-not-drive or park-outside warnings</summary>
+<p>Check whether the notice applies to your VIN and follow the manufacturer’s instructions.</p>
+<ul class="list"><li><strong>Park outside</strong> · <a href="/recall/26v664000/">26V664000 — Genesis G80 Power Seat Motors May Overheat, Catch Fire</a></li><li><strong>Park outside</strong> · <a href="/recall/24v107000/">24V107000 — Genesis G70, G80, G90 Starter Fire Risk</a></li><li><strong>Park outside</strong> · <a href="/recall/21v161000/">21V161000 — Genesis G70 Brake Module May Catch Fire</a></li><li><strong>Park outside</strong> · <a href="/recall/21v160000/">21V160000 — Genesis G80 Brake Module May Catch Fire</a></li></ul>
+</details>
+<h2 id="models">Find your Genesis model</h2>
+<div id="make-filter" hidden>
+<label>Model name<input id="model-filter" type="search" placeholder="Search models" autocomplete="off" maxlength="65"></label>
+<label>Model year<select id="make-year"><option value="">All years</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option><option>2020</option><option>2019</option><option>2018</option></select></label>
+<button type="button" class="btn" id="make-reset">Reset</button>
+</div>
+<p id="make-count" class="meta" role="status">Select a model to see the affected years, recall notices and remedies on file.</p>
+<ul class="grid" id="make-models"><li data-model="G70" data-listed="2019 2020 2021 2022 2023"><a href="/genesis/g70/">G70<span class="sr"> recalls</span></a>
+<small>6 recalls · 2019–2023</small></li><li data-model="G80" data-listed="2018 2019 2020 2021 2022 2023 2024 2025 2026"><a href="/genesis/g80/">G80<span class="sr"> recalls</span></a>
+<small>14 recalls · 2018–2026</small></li><li data-model="G90" data-listed="2018 2019 2020 2021 2022 2023 2024 2025"><a href="/genesis/g90/">G90<span class="sr"> recalls</span></a>
+<small>10 recalls · 2018–2025</small></li><li data-model="GV60" data-listed="2023 2024 2025"><a href="/genesis/gv60/">GV60<span class="sr"> recalls</span></a>
+<small>9 recalls · 2023–2025</small></li><li data-model="GV70" data-listed="2022 2023 2024 2025 2026"><a href="/genesis/gv70/">GV70<span class="sr"> recalls</span></a>
+<small>9 recalls · 2022–2026</small></li><li data-model="GV80" data-listed="2021 2022 2023 2024 2025 2026"><a href="/genesis/gv80/">GV80<span class="sr"> recalls</span></a>
 <small>10 recalls · 2021–2026</small></li></ul>
+<p class="meta">These are campaigns on file, including ones that may already be repaired. A missing year or model does not rule out a recall. <a href="/about/#editorial">How we collect the data</a></p>
+<h2 id="latest">Latest Genesis recalls on file</h2>
+<p>We have 5 campaigns on file from the last 12 months. Each date is when NHTSA received the report.</p>
+<ul class="list recent-make"><li><div class="meta"><time datetime="2026-11-20">Nov 20, 2026</time> · 26V766000 · 036G</div>
+<a href="/recall/26v766000/">Genesis GV80 Front Suspension Joint May Come Apart</a>
+<div class="meta">GV80</div></li><li><div class="meta"><time datetime="2026-10-09">Oct 9, 2026</time> · 26V664000</div>
+<a href="/recall/26v664000/">Genesis G80 Power Seat Motors May Overheat, Catch Fire</a>
+<div class="meta">G80</div></li><li><div class="meta"><time datetime="2026-04-10">Apr 10, 2026</time> · 26V229000 · 033G</div>
+<a href="/recall/26v229000/">Genesis Fuel Pipe Leak May Increase Fire Risk</a>
+<div class="meta">G80, G90, GV70, GV80</div></li><li><div class="meta"><time datetime="2026-04-06">Apr 6, 2026</time> · 26V218000</div>
+<a href="/recall/26v218000/">Genesis and Hyundai Seat Belt Anchors May Detach</a>
+<div class="meta">G90</div></li><li><div class="meta"><time datetime="2026-01-16">Jan 16, 2026</time> · 26V019000 · 031G</div>
+<a href="/recall/26v019000/">Genesis G80 and GV80 Instrument Display May Fail</a>
+<div class="meta">G80, GV70, GV80</div></li></ul>
+<p><a href="/#vin-form">Look up a campaign number from your letter</a> · <a href="/genesis/feed.xml">Follow Genesis recalls by RSS</a> · <a href="/latest/">New recalls across all makes</a></p>
 <h2>Genesis problem guides</h2>
+<p>The most frequent categories in our Genesis records include electrical system, fuel system, seat belts. A campaign may cover several models.</p>
 <ul class="list"><li><a href="/guides/genesis-electrical-system-recalls/">Genesis Electrical Recalls Address Display Failures, Power Loss and Fire</a> <small class="meta">· 8 recalls</small></li><li><a href="/guides/genesis-fuel-system-gasoline-recalls/">Genesis Gasoline Fuel System Recalls Cover Leaks and Pump Failures</a> <small class="meta">· 6 recalls</small></li><li><a href="/guides/genesis-seat-belts-recalls/">Genesis Seat Belt Recalls Cover Exploding Pretensioners and Restraint Failures</a> <small class="meta">· 5 recalls</small></li></ul>
+
 
 
 </main>

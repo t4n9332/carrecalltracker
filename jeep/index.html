@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jeep Recalls by Model — Car Recall Tracker</title>
-<meta name="description" content="Every Jeep model with an open NHTSA safety recall, model years 2018–2026. Plain-English explanations and what to do.">
+<title>Jeep Recall Check by VIN, Model and Year | U.S. Recalls</title>
+<meta name="description" content="Check your Jeep VIN at NHTSA for open recalls. Browse 133 recalls on file for 13 models (2018–2026), with campaign numbers and repair details.">
 
 <link rel="canonical" href="https://carrecalltracker.com/jeep/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Car Recall Tracker">
-<meta property="og:title" content="Jeep Recalls by Model — Car Recall Tracker">
-<meta property="og:description" content="Every Jeep model with an open NHTSA safety recall, model years 2018–2026. Plain-English explanations and what to do.">
+<meta property="og:title" content="Jeep Recall Check by VIN, Model and Year | U.S. Recalls">
+<meta property="og:description" content="Check your Jeep VIN at NHTSA for open recalls. Browse 133 recalls on file for 13 models (2018–2026), with campaign numbers and repair details.">
 <meta property="og:url" content="https://carrecalltracker.com/jeep/">
 <meta property="og:image" content="https://carrecalltracker.com/static/og.png">
 <meta property="og:image:width" content="1200">
@@ -28,8 +28,11 @@
 
 <link rel="stylesheet" href="/static/style.css?v=20261231">
 <link rel="alternate" type="application/rss+xml" title="Jeep recalls — Car Recall Tracker" href="/jeep/feed.xml">
-<script src="/static/app.js?v=20261231" defer></script>
 
+
+
+<link rel="stylesheet" href="/static/make.css">
+<script src="/static/make.js" defer></script>
 
 </head>
 <body>
@@ -39,30 +42,61 @@
 <main id="main">
 
 <p class="crumb"><a href="/">Home</a> › Jeep</p>
-<h1>Jeep recalls by model</h1>
-<p class="lead">Jeep has 133 NHTSA safety recalls covering 13 models from model years 2018–2026, 18 of them filed in the last 12 months.
-The most common problem areas are power train, electrical system and air bags.
-The Jeep Grand Cherokee has the most recalls of any Jeep model here (51).</p>
-<p>Of these, 0 have a do-not-drive advisory and 3 have a park-outside fire advisory — see the <a href="/do-not-drive/">do-not-drive</a> and <a href="/park-outside/">park-outside</a> lists. 2 can be fixed by an over-the-air software update (<a href="/articles/over-the-air-recalls/">how that works</a>). The most recent was filed on Nov 24, 2026: <a href="/recall/26v772000/">Jeep Compass Software May Allow Excessive Tire Speeds</a>.</p>
-<p>Recall repairs are free at any franchised Jeep dealer. A recall often covers only part of a model year, so pick your model below to read each recall in plain English, then confirm with your VIN at <a href="https://www.nhtsa.gov/recalls" rel="nofollow">nhtsa.gov/recalls</a>. New to recalls? Start with <a href="/articles/how-a-car-recall-happens/">how a car recall happens</a>.</p>
-<div class="contact"><p><strong>Jeep</strong> — <a href="https://www.mopar.com/en-us/my-vehicle/recalls/search.html" rel="nofollow noopener">official Jeep recall lookup</a></p><p>Customer service: <a href="tel:+18008531403">1-800-853-1403</a></p></div>
-<p class="meta">Follow new Jeep recalls by <a href="/jeep/feed.xml">RSS</a>.</p>
-<ul class="grid"><li><a href="/jeep/cherokee/">Cherokee</a>
-<small>25 recalls · 2018–2026</small></li><li><a href="/jeep/compass/">Compass</a>
-<small>13 recalls · 2018–2026</small></li><li><a href="/jeep/gladiator/">Gladiator</a>
-<small>18 recalls · 2020–2026</small></li><li><a href="/jeep/grand-cherokee/">Grand Cherokee</a>
-<small>51 recalls · 2018–2026</small></li><li><a href="/jeep/grand-cherokee-4xe/">Grand Cherokee 4xe</a>
-<small>3 recalls · 2024–2025</small></li><li><a href="/jeep/grand-cherokee-l/">Grand Cherokee L</a>
-<small>14 recalls · 2021–2026</small></li><li><a href="/jeep/grand-wagoneer/">Grand Wagoneer</a>
-<small>16 recalls · 2022–2026</small></li><li><a href="/jeep/grand-wagoneer-l/">Grand Wagoneer L</a>
-<small>5 recalls · 2023–2026</small></li><li><a href="/jeep/renegade/">Renegade</a>
-<small>8 recalls · 2018–2023</small></li><li><a href="/jeep/wagoneer/">Wagoneer</a>
-<small>14 recalls · 2022–2025</small></li><li><a href="/jeep/wagoneer-l/">Wagoneer L</a>
-<small>3 recalls · 2023–2025</small></li><li><a href="/jeep/wagoneer-s/">Wagoneer S</a>
-<small>6 recalls · 2024–2025</small></li><li><a href="/jeep/wrangler/">Wrangler</a>
+<h1>Jeep recall check by VIN, model and year</h1>
+<p class="lead">We track 133 U.S. safety recalls for 13 Jeep models across model years 2018–2026. <a href="#latest">See the latest Jeep recalls</a>.</p>
+<section class="vin-check" aria-labelledby="vin-heading">
+<h2 id="vin-heading">Does my Jeep have an open recall?</h2>
+<p>Use the 17-character VIN on your registration or at the lower left of the windshield. NHTSA checks for unrepaired recalls on that specific vehicle.</p>
+<div class="vin-options"><a class="official" href="https://www.nhtsa.gov/recalls">Check VIN at NHTSA <span aria-hidden="true">↗</span></a>
+<a href="https://www.mopar.com/en-us/my-vehicle/recalls/search.html">Jeep recall information <span aria-hidden="true">↗</span></a>
+<a href="tel:+18008531403">Jeep support <span>1-800-853-1403</span></a></div>
+<p class="meta"><a href="/articles/vin-lookup-no-open-recalls/">Why can my VIN show zero when my model has a recall?</a></p>
+</section>
+<details class="warn">
+<summary>3 Jeep campaigns with do-not-drive or park-outside warnings</summary>
+<p>Check whether the notice applies to your VIN and follow the manufacturer’s instructions.</p>
+<ul class="list"><li><strong>Park outside</strong> · <a href="/recall/26v363000/">26V363000 — Jeep Wrangler and Gladiator Steering Pump Fire Risk</a></li><li><strong>Park outside</strong> · <a href="/recall/25v741000/">25V741000 — Jeep Wrangler, Grand Cherokee Battery Fire Risk</a></li><li><strong>Park outside</strong> · <a href="/recall/23v787000/">23V787000 — Jeep Wrangler Hybrid Battery Can Catch Fire</a></li></ul>
+</details>
+<h2 id="models">Find your Jeep model</h2>
+<div id="make-filter" hidden>
+<label>Model name<input id="model-filter" type="search" placeholder="Search models" autocomplete="off" maxlength="65"></label>
+<label>Model year<select id="make-year"><option value="">All years</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option><option>2020</option><option>2019</option><option>2018</option></select></label>
+<button type="button" class="btn" id="make-reset">Reset</button>
+</div>
+<p id="make-count" class="meta" role="status">Select a model to see the affected years, recall notices and remedies on file.</p>
+<ul class="grid" id="make-models"><li data-model="Cherokee" data-listed="2018 2019 2020 2021 2022 2023 2026"><a href="/jeep/cherokee/">Cherokee<span class="sr"> recalls</span></a>
+<small>25 recalls · 2018–2026</small></li><li data-model="Compass" data-listed="2018 2019 2020 2022 2023 2024 2025 2026"><a href="/jeep/compass/">Compass<span class="sr"> recalls</span></a>
+<small>13 recalls · 2018–2026</small></li><li data-model="Gladiator" data-listed="2020 2021 2022 2023 2024 2025 2026"><a href="/jeep/gladiator/">Gladiator<span class="sr"> recalls</span></a>
+<small>18 recalls · 2020–2026</small></li><li data-model="Grand Cherokee" data-listed="2018 2019 2020 2021 2022 2023 2024 2025 2026"><a href="/jeep/grand-cherokee/">Grand Cherokee<span class="sr"> recalls</span></a>
+<small>51 recalls · 2018–2026</small></li><li data-model="Grand Cherokee 4xe" data-listed="2024 2025"><a href="/jeep/grand-cherokee-4xe/">Grand Cherokee 4xe<span class="sr"> recalls</span></a>
+<small>3 recalls · 2024–2025</small></li><li data-model="Grand Cherokee L" data-listed="2021 2022 2023 2024 2025 2026"><a href="/jeep/grand-cherokee-l/">Grand Cherokee L<span class="sr"> recalls</span></a>
+<small>14 recalls · 2021–2026</small></li><li data-model="Grand Wagoneer" data-listed="2022 2023 2024 2025 2026"><a href="/jeep/grand-wagoneer/">Grand Wagoneer<span class="sr"> recalls</span></a>
+<small>16 recalls · 2022–2026</small></li><li data-model="Grand Wagoneer L" data-listed="2023 2024 2026"><a href="/jeep/grand-wagoneer-l/">Grand Wagoneer L<span class="sr"> recalls</span></a>
+<small>5 recalls · 2023–2026</small></li><li data-model="Renegade" data-listed="2018 2019 2020 2021 2022 2023"><a href="/jeep/renegade/">Renegade<span class="sr"> recalls</span></a>
+<small>8 recalls · 2018–2023</small></li><li data-model="Wagoneer" data-listed="2022 2023 2024 2025"><a href="/jeep/wagoneer/">Wagoneer<span class="sr"> recalls</span></a>
+<small>14 recalls · 2022–2025</small></li><li data-model="Wagoneer L" data-listed="2023 2024 2025"><a href="/jeep/wagoneer-l/">Wagoneer L<span class="sr"> recalls</span></a>
+<small>3 recalls · 2023–2025</small></li><li data-model="Wagoneer S" data-listed="2024 2025"><a href="/jeep/wagoneer-s/">Wagoneer S<span class="sr"> recalls</span></a>
+<small>6 recalls · 2024–2025</small></li><li data-model="Wrangler" data-listed="2018 2019 2020 2021 2022 2023"><a href="/jeep/wrangler/">Wrangler<span class="sr"> recalls</span></a>
 <small>36 recalls · 2018–2023</small></li></ul>
+<p class="meta">These are campaigns on file, including ones that may already be repaired. A missing year or model does not rule out a recall. <a href="/about/#editorial">How we collect the data</a></p>
+<h2 id="latest">Latest Jeep recalls on file</h2>
+<p>We have 18 campaigns on file from the last 12 months. Each date is when NHTSA received the report.</p>
+<ul class="list recent-make"><li><div class="meta"><time datetime="2026-11-24">Nov 24, 2026</time> · 26V772000 · B4D</div>
+<a href="/recall/26v772000/">Jeep Compass Software May Allow Excessive Tire Speeds</a>
+<div class="meta">Compass</div></li><li><div class="meta"><time datetime="2026-09-10">Sep 10, 2026</time> · 26V584000 · 81D</div>
+<a href="/recall/26v584000/">Jeep Wagoneer Roof Rack Crossbars May Come Loose</a>
+<div class="meta">Grand Wagoneer, Grand Wagoneer L, Wagoneer, Wagoneer L</div></li><li><div class="meta"><time datetime="2026-09-01">Sep 1, 2026</time> · 26V562000 · 89D</div>
+<a href="/recall/26v562000/">Jeep Grand Cherokee Rear Coil Spring May Detach</a>
+<div class="meta">Grand Cherokee, Grand Cherokee L</div></li><li><div class="meta"><time datetime="2026-09-01">Sep 1, 2026</time> · 26V559000 · 54D</div>
+<a href="/recall/26v559000/">Jeep tire pressure warning system may miss low tires</a>
+<div class="meta">Cherokee, Grand Cherokee, Grand Cherokee 4xe, Grand Cherokee L, Grand Wagoneer, Grand Wagoneer L, Wagoneer, Wagoneer L</div></li><li><div class="meta"><time datetime="2026-08-13">Aug 13, 2026</time> · 26V531000 · 78D</div>
+<a href="/recall/26v531000/">Chrysler Pacifica Rearview Camera May Not Display</a>
+<div class="meta">Cherokee, Compass, Gladiator, Grand Cherokee, Grand Cherokee L, Grand Wagoneer, Grand Wagoneer L</div></li></ul>
+<p><a href="/#vin-form">Look up a campaign number from your letter</a> · <a href="/jeep/feed.xml">Follow Jeep recalls by RSS</a> · <a href="/latest/">New recalls across all makes</a></p>
 <h2>Jeep problem guides</h2>
+<p>The most frequent categories in our Jeep records include power train, electrical system, air bags. A campaign may cover several models.</p>
 <ul class="list"><li><a href="/guides/jeep-power-train-recalls/">Jeep Powertrain Recalls Address Clutch Overheating, Stalling, and Park Failure</a> <small class="meta">· 17 recalls</small></li><li><a href="/guides/jeep-electrical-system-recalls/">Jeep Electrical Recalls Involving Battery Fires and Dashboard Display Problems</a> <small class="meta">· 15 recalls</small></li><li><a href="/guides/jeep-air-bags-recalls/">Jeep Air Bag Recalls Involve Software, Connectors, and Deployment</a> <small class="meta">· 11 recalls</small></li><li><a href="/guides/jeep-back-over-prevention-recalls/">Jeep Backup Camera Recalls Cover Missing and Lingering Images</a> <small class="meta">· 11 recalls</small></li><li><a href="/guides/jeep-exterior-lighting-recalls/">Jeep Exterior Lighting Recalls Affect Headlights, Markers and Trailer Lights</a> <small class="meta">· 10 recalls</small></li><li><a href="/guides/jeep-structure-recalls/">Jeep Structure Recalls Cover Loose Trim and Frame Defects</a> <small class="meta">· 9 recalls</small></li><li><a href="/guides/jeep-engine-and-engine-cooling-recalls/">Jeep Engine Recalls Cover Stalling, EGR Defects, and Fire</a> <small class="meta">· 7 recalls</small></li><li><a href="/guides/jeep-suspension-recalls/">Jeep Suspension Recalls Cover Control Arms and Detaching Springs</a> <small class="meta">· 7 recalls</small></li><li><a href="/guides/jeep-equipment-recalls/">Jeep Equipment Recalls Involving Floor Mats, Cameras and Missing Labels</a> <small class="meta">· 6 recalls</small></li><li><a href="/guides/jeep-steering-recalls/">Jeep Steering Recalls Include Shaft Failures and Pump Fire Risks</a> <small class="meta">· 6 recalls</small></li><li><a href="/guides/jeep-fuel-system-gasoline-recalls/">Jeep Fuel System Recalls Cover Leaks, Pump Failures, and Stalling</a> <small class="meta">· 5 recalls</small></li><li><a href="/guides/jeep-seat-belts-recalls/">Jeep Seat Belt Recalls Cover Buckles, Retractors, and Pretensioners</a> <small class="meta">· 5 recalls</small></li><li><a href="/guides/jeep-visibility-recalls/">Jeep Visibility Recalls Affect Windshield Wipers, Defrosters, and Rearview Cameras</a> <small class="meta">· 5 recalls</small></li><li><a href="/guides/jeep-seats-recalls/">Jeep Seat Recalls Address Loose Mounts and Head Restraint Problems</a> <small class="meta">· 4 recalls</small></li><li><a href="/guides/jeep-service-brakes-hydraulic-recalls/">Jeep Brake Recalls Cover Rollaway Risks and Reduced Braking</a> <small class="meta">· 4 recalls</small></li></ul>
+<p>2 campaigns on file with an <a href="/articles/over-the-air-recalls/">over-the-air software remedy</a>.</p>
 
 
 </main>

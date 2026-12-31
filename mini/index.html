@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MINI Recalls by Model — Car Recall Tracker</title>
-<meta name="description" content="Every MINI model with an open NHTSA safety recall, model years 2018–2025. Plain-English explanations and what to do.">
+<title>MINI Recall Check by VIN, Model and Year | U.S. Recalls</title>
+<meta name="description" content="Check your MINI VIN at NHTSA for open recalls. Browse 18 recalls on file for 7 models (2018–2025), with campaign numbers and repair details.">
 
 <link rel="canonical" href="https://carrecalltracker.com/mini/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Car Recall Tracker">
-<meta property="og:title" content="MINI Recalls by Model — Car Recall Tracker">
-<meta property="og:description" content="Every MINI model with an open NHTSA safety recall, model years 2018–2025. Plain-English explanations and what to do.">
+<meta property="og:title" content="MINI Recall Check by VIN, Model and Year | U.S. Recalls">
+<meta property="og:description" content="Check your MINI VIN at NHTSA for open recalls. Browse 18 recalls on file for 7 models (2018–2025), with campaign numbers and repair details.">
 <meta property="og:url" content="https://carrecalltracker.com/mini/">
 <meta property="og:image" content="https://carrecalltracker.com/static/og.png">
 <meta property="og:image:width" content="1200">
@@ -28,8 +28,11 @@
 
 <link rel="stylesheet" href="/static/style.css?v=20261231">
 <link rel="alternate" type="application/rss+xml" title="MINI recalls — Car Recall Tracker" href="/mini/feed.xml">
-<script src="/static/app.js?v=20261231" defer></script>
 
+
+
+<link rel="stylesheet" href="/static/make.css">
+<script src="/static/make.js" defer></script>
 
 </head>
 <body>
@@ -39,24 +42,51 @@
 <main id="main">
 
 <p class="crumb"><a href="/">Home</a> › MINI</p>
-<h1>MINI recalls by model</h1>
-<p class="lead">MINI has 18 NHTSA safety recalls covering 7 models from model years 2018–2025, 2 of them filed in the last 12 months.
-The most common problem areas are electrical system, air bags and seat belts.
-The MINI Countryman has the most recalls of any MINI model here (9).</p>
-<p>None of these recalls currently carries a do-not-drive or park-outside advisory. The most recent was filed on Dec 16, 2026: <a href="/recall/26v821000/">MINI Cooper, Clubman and Countryman Dashboard Display Recall</a>.</p>
-<p>Recall repairs are free at any franchised MINI dealer. A recall often covers only part of a model year, so pick your model below to read each recall in plain English, then confirm with your VIN at <a href="https://www.nhtsa.gov/recalls" rel="nofollow">nhtsa.gov/recalls</a>. New to recalls? Start with <a href="/articles/how-a-car-recall-happens/">how a car recall happens</a>.</p>
-<div class="contact"><p><strong>MINI</strong> — <a href="https://www.miniusa.com/owners/tools-support/recall.html" rel="nofollow noopener">official MINI recall lookup</a></p><p>Customer service: <a href="tel:+18662756464">1-866-275-6464</a></p></div>
-<p class="meta">Follow new MINI recalls by <a href="/mini/feed.xml">RSS</a>.</p>
-<ul class="grid"><li><a href="/mini/clubman/">Clubman</a>
-<small>3 recalls · 2018–2024</small></li><li><a href="/mini/cooper/">Cooper</a>
-<small>4 recalls · 2019–2020</small></li><li><a href="/mini/cooper-s/">Cooper S</a>
-<small>7 recalls · 2019–2025</small></li><li><a href="/mini/cooper-s-clubman/">Cooper S Clubman</a>
-<small>1 recall · 2020</small></li><li><a href="/mini/cooper-se/">Cooper SE</a>
-<small>3 recalls · 2022–2023</small></li><li><a href="/mini/countryman/">Countryman</a>
-<small>9 recalls · 2018–2025</small></li><li><a href="/mini/countryman-s-all4/">Countryman S ALL4</a>
+<h1>MINI recall check by VIN, model and year</h1>
+<p class="lead">We track 18 U.S. safety recalls for 7 MINI models across model years 2018–2025. <a href="#latest">See the latest MINI recalls</a>.</p>
+<section class="vin-check" aria-labelledby="vin-heading">
+<h2 id="vin-heading">Does my MINI have an open recall?</h2>
+<p>Use the 17-character VIN on your registration or at the lower left of the windshield. NHTSA checks for unrepaired recalls on that specific vehicle.</p>
+<div class="vin-options"><a class="official" href="https://www.nhtsa.gov/recalls">Check VIN at NHTSA <span aria-hidden="true">↗</span></a>
+<a href="https://www.miniusa.com/owners/tools-support/recall.html">MINI recall information <span aria-hidden="true">↗</span></a>
+<a href="tel:+18662756464">MINI support <span>1-866-275-6464</span></a></div>
+<p class="meta"><a href="/articles/vin-lookup-no-open-recalls/">Why can my VIN show zero when my model has a recall?</a></p>
+</section>
+
+<h2 id="models">Find your MINI model</h2>
+<div id="make-filter" hidden>
+<label>Model name<input id="model-filter" type="search" placeholder="Search models" autocomplete="off" maxlength="65"></label>
+<label>Model year<select id="make-year"><option value="">All years</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option><option>2020</option><option>2019</option><option>2018</option></select></label>
+<button type="button" class="btn" id="make-reset">Reset</button>
+</div>
+<p id="make-count" class="meta" role="status">Select a model to see the affected years, recall notices and remedies on file.</p>
+<ul class="grid" id="make-models"><li data-model="Clubman" data-listed="2018 2019 2022 2024"><a href="/mini/clubman/">Clubman<span class="sr"> recalls</span></a>
+<small>3 recalls · 2018–2024</small></li><li data-model="Cooper" data-listed="2019 2020"><a href="/mini/cooper/">Cooper<span class="sr"> recalls</span></a>
+<small>4 recalls · 2019–2020</small></li><li data-model="Cooper S" data-listed="2019 2020 2022 2024 2025"><a href="/mini/cooper-s/">Cooper S<span class="sr"> recalls</span></a>
+<small>7 recalls · 2019–2025</small></li><li data-model="Cooper S Clubman" data-listed="2020"><a href="/mini/cooper-s-clubman/">Cooper S Clubman<span class="sr"> recalls</span></a>
+<small>1 recall · 2020</small></li><li data-model="Cooper SE" data-listed="2022 2023"><a href="/mini/cooper-se/">Cooper SE<span class="sr"> recalls</span></a>
+<small>3 recalls · 2022–2023</small></li><li data-model="Countryman" data-listed="2018 2019 2020 2021 2022 2023 2024 2025"><a href="/mini/countryman/">Countryman<span class="sr"> recalls</span></a>
+<small>9 recalls · 2018–2025</small></li><li data-model="Countryman S ALL4" data-listed="2025"><a href="/mini/countryman-s-all4/">Countryman S ALL4<span class="sr"> recalls</span></a>
 <small>4 recalls · 2025</small></li></ul>
+<p class="meta">These are campaigns on file, including ones that may already be repaired. A missing year or model does not rule out a recall. <a href="/about/#editorial">How we collect the data</a></p>
+<h2 id="latest">Latest MINI recalls on file</h2>
+<p>We have 2 campaigns on file from the last 12 months. Each date is when NHTSA received the report.</p>
+<ul class="list recent-make"><li><div class="meta"><time datetime="2026-12-16">Dec 16, 2026</time> · 26V821000</div>
+<a href="/recall/26v821000/">MINI Cooper, Clubman and Countryman Dashboard Display Recall</a>
+<div class="meta">Clubman, Cooper S, Cooper SE, Countryman</div></li><li><div class="meta"><time datetime="2026-07-01">Jul 1, 2026</time> · 26V422000</div>
+<a href="/recall/26v422000/">BMW, Mini Integrated Brake System May Malfunction</a>
+<div class="meta">Cooper S, Countryman S ALL4</div></li><li><div class="meta"><time datetime="2025-09-17">Sep 17, 2025</time> · 25V616000</div>
+<a href="/recall/25v616000/">BMW X1, X2, Mini Countryman Seat Belt Retractor Damage</a>
+<div class="meta">Countryman S ALL4</div></li><li><div class="meta"><time datetime="2024-09-25">Sep 25, 2024</time> · 24V711000</div>
+<a href="/recall/24v711000/">Mini Countryman Front Structure Bolts Loose</a>
+<div class="meta">Countryman S ALL4</div></li><li><div class="meta"><time datetime="2024-09-18">Sep 18, 2024</time> · 24V697000</div>
+<a href="/recall/24v697000/">BMW and MINI Brake System Weld May Fail</a>
+<div class="meta">Cooper S, Countryman S ALL4</div></li></ul>
+<p><a href="/#vin-form">Look up a campaign number from your letter</a> · <a href="/mini/feed.xml">Follow MINI recalls by RSS</a> · <a href="/latest/">New recalls across all makes</a></p>
 <h2>MINI problem guides</h2>
+<p>The most frequent categories in our MINI records include electrical system, air bags, seat belts. A campaign may cover several models.</p>
 <ul class="list"><li><a href="/guides/mini-electrical-system-recalls/">MINI Electrical System Recalls Involving Battery Fires and Dashboard Failures</a> <small class="meta">· 5 recalls</small></li></ul>
+
 
 
 </main>

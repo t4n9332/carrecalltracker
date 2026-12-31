@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dodge Recalls by Model — Car Recall Tracker</title>
-<meta name="description" content="Every Dodge model with an open NHTSA safety recall, model years 2018–2026. Plain-English explanations and what to do.">
+<title>Dodge Recall Check by VIN, Model and Year | U.S. Recalls</title>
+<meta name="description" content="Check your Dodge VIN at NHTSA for open recalls. Browse 53 recalls on file for 7 models (2018–2026), with campaign numbers and repair details.">
 
 <link rel="canonical" href="https://carrecalltracker.com/dodge/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Car Recall Tracker">
-<meta property="og:title" content="Dodge Recalls by Model — Car Recall Tracker">
-<meta property="og:description" content="Every Dodge model with an open NHTSA safety recall, model years 2018–2026. Plain-English explanations and what to do.">
+<meta property="og:title" content="Dodge Recall Check by VIN, Model and Year | U.S. Recalls">
+<meta property="og:description" content="Check your Dodge VIN at NHTSA for open recalls. Browse 53 recalls on file for 7 models (2018–2026), with campaign numbers and repair details.">
 <meta property="og:url" content="https://carrecalltracker.com/dodge/">
 <meta property="og:image" content="https://carrecalltracker.com/static/og.png">
 <meta property="og:image:width" content="1200">
@@ -28,8 +28,11 @@
 
 <link rel="stylesheet" href="/static/style.css?v=20261231">
 <link rel="alternate" type="application/rss+xml" title="Dodge recalls — Car Recall Tracker" href="/dodge/feed.xml">
-<script src="/static/app.js?v=20261231" defer></script>
 
+
+
+<link rel="stylesheet" href="/static/make.css">
+<script src="/static/make.js" defer></script>
 
 </head>
 <body>
@@ -39,24 +42,55 @@
 <main id="main">
 
 <p class="crumb"><a href="/">Home</a> › Dodge</p>
-<h1>Dodge recalls by model</h1>
-<p class="lead">Dodge has 53 NHTSA safety recalls covering 7 models from model years 2018–2026, 6 of them filed in the last 12 months.
-The most common problem areas are rear camera, brakes and power train.
-The Dodge Durango has the most recalls of any Dodge model here (20).</p>
-<p>Of these, 0 have a do-not-drive advisory and 1 has a park-outside fire advisory — see the <a href="/do-not-drive/">do-not-drive</a> and <a href="/park-outside/">park-outside</a> lists. 2 can be fixed by an over-the-air software update (<a href="/articles/over-the-air-recalls/">how that works</a>). The most recent was filed on Nov 19, 2026: <a href="/recall/26v760000/">Dodge Durango Incorrect Powertrain Can Cause Power Loss</a>.</p>
-<p>Recall repairs are free at any franchised Dodge dealer. A recall often covers only part of a model year, so pick your model below to read each recall in plain English, then confirm with your VIN at <a href="https://www.nhtsa.gov/recalls" rel="nofollow">nhtsa.gov/recalls</a>. New to recalls? Start with <a href="/articles/how-a-car-recall-happens/">how a car recall happens</a>.</p>
-<div class="contact"><p><strong>Dodge</strong> — <a href="https://www.mopar.com/en-us/my-vehicle/recalls/search.html" rel="nofollow noopener">official Dodge recall lookup</a></p><p>Customer service: <a href="tel:+18008531403">1-800-853-1403</a></p></div>
-<p class="meta">Follow new Dodge recalls by <a href="/dodge/feed.xml">RSS</a>.</p>
-<ul class="grid"><li><a href="/dodge/challenger/">Challenger</a>
-<small>13 recalls · 2018–2023</small></li><li><a href="/dodge/charger/">Charger</a>
-<small>16 recalls · 2018–2026</small></li><li><a href="/dodge/charger-ev/">Charger EV</a>
-<small>3 recalls · 2024–2025</small></li><li><a href="/dodge/durango/">Durango</a>
-<small>20 recalls · 2018–2026</small></li><li><a href="/dodge/grand-caravan/">Grand Caravan</a>
-<small>5 recalls · 2018–2020</small></li><li><a href="/dodge/hornet/">Hornet</a>
-<small>7 recalls · 2023–2025</small></li><li><a href="/dodge/journey/">Journey</a>
+<h1>Dodge recall check by VIN, model and year</h1>
+<p class="lead">We track 53 U.S. safety recalls for 7 Dodge models across model years 2018–2026. <a href="#latest">See the latest Dodge recalls</a>.</p>
+<section class="vin-check" aria-labelledby="vin-heading">
+<h2 id="vin-heading">Does my Dodge have an open recall?</h2>
+<p>Use the 17-character VIN on your registration or at the lower left of the windshield. NHTSA checks for unrepaired recalls on that specific vehicle.</p>
+<div class="vin-options"><a class="official" href="https://www.nhtsa.gov/recalls">Check VIN at NHTSA <span aria-hidden="true">↗</span></a>
+<a href="https://www.mopar.com/en-us/my-vehicle/recalls/search.html">Dodge recall information <span aria-hidden="true">↗</span></a>
+<a href="tel:+18008531403">Dodge support <span>1-800-853-1403</span></a></div>
+<p class="meta"><a href="/articles/vin-lookup-no-open-recalls/">Why can my VIN show zero when my model has a recall?</a></p>
+</section>
+<details class="warn">
+<summary>1 Dodge campaign with do-not-drive or park-outside warnings</summary>
+<p>Check whether the notice applies to your VIN and follow the manufacturer’s instructions.</p>
+<ul class="list"><li><strong>Park outside</strong> · <a href="/recall/23v623000/">23V623000 — Dodge Hornet Loose Cable Can Cause Fire</a></li></ul>
+</details>
+<h2 id="models">Find your Dodge model</h2>
+<div id="make-filter" hidden>
+<label>Model name<input id="model-filter" type="search" placeholder="Search models" autocomplete="off" maxlength="65"></label>
+<label>Model year<select id="make-year"><option value="">All years</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option><option>2020</option><option>2019</option><option>2018</option></select></label>
+<button type="button" class="btn" id="make-reset">Reset</button>
+</div>
+<p id="make-count" class="meta" role="status">Select a model to see the affected years, recall notices and remedies on file.</p>
+<ul class="grid" id="make-models"><li data-model="Challenger" data-listed="2018 2019 2020 2021 2022 2023"><a href="/dodge/challenger/">Challenger<span class="sr"> recalls</span></a>
+<small>13 recalls · 2018–2023</small></li><li data-model="Charger" data-listed="2018 2019 2020 2021 2022 2023 2026"><a href="/dodge/charger/">Charger<span class="sr"> recalls</span></a>
+<small>16 recalls · 2018–2026</small></li><li data-model="Charger EV" data-listed="2024 2025"><a href="/dodge/charger-ev/">Charger EV<span class="sr"> recalls</span></a>
+<small>3 recalls · 2024–2025</small></li><li data-model="Durango" data-listed="2018 2019 2020 2021 2022 2023 2026"><a href="/dodge/durango/">Durango<span class="sr"> recalls</span></a>
+<small>20 recalls · 2018–2026</small></li><li data-model="Grand Caravan" data-listed="2018 2019 2020"><a href="/dodge/grand-caravan/">Grand Caravan<span class="sr"> recalls</span></a>
+<small>5 recalls · 2018–2020</small></li><li data-model="Hornet" data-listed="2023 2024 2025"><a href="/dodge/hornet/">Hornet<span class="sr"> recalls</span></a>
+<small>7 recalls · 2023–2025</small></li><li data-model="Journey" data-listed="2018 2019 2020"><a href="/dodge/journey/">Journey<span class="sr"> recalls</span></a>
 <small>7 recalls · 2018–2020</small></li></ul>
+<p class="meta">These are campaigns on file, including ones that may already be repaired. A missing year or model does not rule out a recall. <a href="/about/#editorial">How we collect the data</a></p>
+<h2 id="latest">Latest Dodge recalls on file</h2>
+<p>We have 6 campaigns on file from the last 12 months. Each date is when NHTSA received the report.</p>
+<ul class="list recent-make"><li><div class="meta"><time datetime="2026-11-19">Nov 19, 2026</time> · 26V760000 · B3D</div>
+<a href="/recall/26v760000/">Dodge Durango Incorrect Powertrain Can Cause Power Loss</a>
+<div class="meta">Durango</div></li><li><div class="meta"><time datetime="2026-10-22">Oct 22, 2026</time> · 26V701000 · A2D</div>
+<a href="/recall/26v701000/">Dodge Durango Tail Lights May Fail From Damaged Connections</a>
+<div class="meta">Durango</div></li><li><div class="meta"><time datetime="2026-08-13">Aug 13, 2026</time> · 26V531000 · 78D</div>
+<a href="/recall/26v531000/">Chrysler Pacifica Rearview Camera May Not Display</a>
+<div class="meta">Charger</div></li><li><div class="meta"><time datetime="2026-08-13">Aug 13, 2026</time> · 26V528000 · 61D</div>
+<a href="/recall/26v528000/">Dodge Durango Rear Spoiler Detachment Risk</a>
+<div class="meta">Durango</div></li><li><div class="meta"><time datetime="2026-08-06">Aug 6, 2026</time> · 26V510000 · 84D</div>
+<a href="/recall/26v510000/">Dodge Hornet, Alfa Romeo Tonale Seat Belts May Not Retract</a>
+<div class="meta">Hornet</div></li></ul>
+<p><a href="/#vin-form">Look up a campaign number from your letter</a> · <a href="/dodge/feed.xml">Follow Dodge recalls by RSS</a> · <a href="/latest/">New recalls across all makes</a></p>
 <h2>Dodge problem guides</h2>
+<p>The most frequent categories in our Dodge records include rear camera, brakes, power train. A campaign may cover several models.</p>
 <ul class="list"><li><a href="/guides/dodge-back-over-prevention-recalls/">Dodge Backup Camera and Pedestrian Warning Recalls Explained for Owners</a> <small class="meta">· 9 recalls</small></li><li><a href="/guides/dodge-power-train-recalls/">Dodge Power Train Recalls Involve Park Failures and Lost Power</a> <small class="meta">· 7 recalls</small></li><li><a href="/guides/dodge-electrical-system-recalls/">Dodge Electrical Recalls Cover Dashboard Warnings, Stalling, and Fire Risks</a> <small class="meta">· 6 recalls</small></li><li><a href="/guides/dodge-service-brakes-hydraulic-recalls/">Dodge Brake Recalls Cover Rollaway, Pedal Collapse, and Warning Failures</a> <small class="meta">· 5 recalls</small></li><li><a href="/guides/dodge-air-bags-recalls/">Dodge Air Bag Recalls Involving Curtain Airbags and Warning Labels</a> <small class="meta">· 3 recalls</small></li><li><a href="/guides/dodge-seats-recalls/">Dodge Seat Recalls Address Rear Seat Locks and Strikers</a> <small class="meta">· 3 recalls</small></li><li><a href="/guides/dodge-structure-recalls/">Dodge Durango Rear Spoiler Damage and Detachment Recall Guide</a> <small class="meta">· 3 recalls</small></li></ul>
+<p>2 campaigns on file with an <a href="/articles/over-the-air-recalls/">over-the-air software remedy</a>.</p>
 
 
 </main>
